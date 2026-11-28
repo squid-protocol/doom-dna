@@ -1,0 +1,12 @@
+{
+ "port": "gore",
+ "config": "behaviour_blind",
+ "variant": "S0",
+ "functions": 226,
+ "window": 23,
+ "draws": 200,
+ "outcome": "above the null throughout",
+ "corroboration_overall": 0.5575221238938053,
+ "contradiction_overall": 0.17256637168141592,
+ "null_corroboration_overall": 0.02544330775788576
+}

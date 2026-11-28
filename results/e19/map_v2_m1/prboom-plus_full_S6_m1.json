@@ -1,0 +1,12 @@
+{
+ "port": "prboom-plus",
+ "config": "full",
+ "variant": "S6",
+ "functions": 311,
+ "window": 31,
+ "draws": 200,
+ "outcome": "breakdown at rank 238 of 311 (77% of the list)",
+ "corroboration_overall": 0.4758842443729904,
+ "contradiction_overall": 0.3247588424437299,
+ "null_corroboration_overall": 0.022821719664791643
+}

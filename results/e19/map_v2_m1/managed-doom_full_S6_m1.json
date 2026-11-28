@@ -1,0 +1,12 @@
+{
+ "port": "managed-doom",
+ "config": "full",
+ "variant": "S6",
+ "functions": 316,
+ "window": 32,
+ "draws": 200,
+ "outcome": "breakdown at rank 208 of 316 (66% of the list)",
+ "corroboration_overall": 0.310126582278481,
+ "contradiction_overall": 0.47468354430379744,
+ "null_corroboration_overall": 0.015675438596491228
+}

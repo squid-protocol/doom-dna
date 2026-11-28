@@ -1,0 +1,12 @@
+{
+ "port": "managed-doom",
+ "config": "behaviour_blind",
+ "variant": "S0",
+ "functions": 316,
+ "window": 32,
+ "draws": 200,
+ "outcome": "breakdown at rank 132 of 316 (42% of the list)",
+ "corroboration_overall": 0.10126582278481013,
+ "contradiction_overall": 0.1930379746835443,
+ "null_corroboration_overall": 0.00793859649122807
+}
