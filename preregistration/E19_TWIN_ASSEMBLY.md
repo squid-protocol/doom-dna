@@ -1,84 +1,67 @@
-# E19 (DRAFT v1, 2026-11-28): how many functional twins can be certified at all, and how far does a tiered evidence assembly get
+# E19 (DRAFT v2, 2026-11-28): the evidence map: how coherent is the picture of functional twins when every kind of evidence is laid together
 
-**Status: DRAFT; two independent design reviews and a dated reconciliation before any assembler output is scored.** Builds on E12 (method ladder), E15 to E17 (lesion screens, call-count profiles), E18 (DoomGraph layers). Nothing in this file has been run as a test of the hypotheses below.
+**Status: DRAFT v2; independent design reviews of this version and a dated reconciliation before any map is built.** v1 (commit 14a48d3) framed this as a contest of assemblers scored against a truth set; two independent reviews (`results/e19/E19_review_claude.md`, `results/e19/E19_review_gemini.txt`) showed the truth set was built from the same evidence being assembled, so v1's accuracy claims could not be made. The owner reframed the study (below); v2 follows the reframing. Nothing here has been run.
 
-## Why
-Every method we have for pairing a port's functions with `chocolate-doom`'s fails somewhere different: fingerprints find nothing for Go, seeds and extension find almost nothing for Java, call-count profiles cover only the functions the 77 demos reach, names undercount renamed ports. E12 also showed that the ranking of methods depends on the truth used (Kendall tau 0.48 between two truths, prediction P7). Two questions follow, and they are answered separately:
+## The owner's framing (2026-11-28, verbatim, the focus every design choice must serve)
+"Scoring will be how easy was it and how confident are we. Like if we do that and then analyze the data are we left with a map that seems to be logical or does it leave us with holes and some evidence screaming NO for some data points. Like I wanna know if we take all the evidence and build a map is that map coherent or full of chaos after a certain point. Like if we end up with a 50 50 mix of low quality evidence for x percent of functions that is the finding. I just wanna know. For the top candidates the most confident data points cumulatively agree and then they fall apart by this level. Let's use agreement as a type of suggestive evidence."
 
-* **Part A (the ceiling):** even with the best evidence available in demo mode, how many of a port's functions can be *certified* as having a twin, how many certified as having none, and how many cannot be decided by any tier? That fraction is a result in itself: it says how hard twin-finding is under the most favourable conditions we can build.
-* **Part B (the assembly):** if the methods are treated as evidence with calibrated confidence and applied strictest first, each accepted pair removing its two functions from the pool and anchoring what follows (a scaffold), does the assembled result beat each method alone and the same evidence fused in one pass, with and without names?
+## What this study is and is not
+It **describes the internal coherence of the evidence**. It does **not** claim any method, arm or map is accurate, because no ground truth is available; agreement among families is **suggestive evidence** and is always shown next to a null (what agreement chance and structure alone would produce). The words "coherent" and "chaotic" are used only relative to that null and to a reference of faithful ports, with the numbers beside them.
 
-## Disclosures (the direction of the hypotheses is not blind)
-The authors know: E12's per-rung numbers on every port; E15's results on faithful ports; E17's Mocha analysis (run as exploratory output on 2026-11-28, lesion distance did not beat call counts on name-agree pairs, 6 usable strict pairs); a quick unregistered call-count calculation on 2026-11-28 (top-5 against the name key: gore 93%, Mocha 95%, managed-doom 96%, prboom-plus 99%; testable share of functions 71%, 45%, 40%, 48%). The gore lesion screen is still running and its outcome has **not** been read. Gore's lesion channel enters only after E17's gore analysis is frozen and read; until then gore runs without it, which is the pre-declared fallback, not a deviation.
+## Question
+Take every kind of evidence we hold for pairing a port's functions with `chocolate-doom`'s. (1) At the most confident end, do independent kinds of evidence agree, and how many of the functions are that clear? (2) Where, going down the confidence ordering, does agreement fall to what chance would give? (3) Where does evidence **contradict** (one kind says same, another says clearly different)? (4) Does the resulting map hang together (consistent neighbourhoods, no function claimed twice), or break up past some level? (5) What share of a port's functions end in each state: confirmed, suggested, conflicted, unsupported, unobservable?
 
-## Evidence families and channels (fixed now; nothing tuned on the test ports)
-Channels in the same family are **not independent** and are never counted as two votes:
+## Scope (two, never mixed)
+* **Instrumented scope (primary):** the functions in the files the demos exercise and for which the screen stores hold call counts and lesion outcomes (about 230 to 330 functions per port: gore 226, Mocha 258, managed-doom 332, prboom-plus 311; the `chocolate-doom` reference pool 202 with at least one demo reached). All three evidence families can speak here.
+* **Full-port scope (secondary):** every eligible function (at least 6 lines, E12's rule). The behaviour family is absent; **reach is an axis**, not a tier: a function is reached (runs in at least 5 of the demos both ports replay) or unreached, and the report is a table of states by reach. Percentages from the instrumented scope are **not** shares of a whole port and are never written as such.
 
-| family | channels | what it can see |
+## Ports
+Test ports with the most informative differences: `mochadoom` (Java), `gore` (Go). Reference points that show what a faithful port looks like: `managed-doom` (C#, behaviourally faithful), `prboom-plus` (C). Reference for all: `chocolate-doom`. There is no held-out/development split: nothing is fitted, so nothing can leak.
+
+## Evidence families (fixed now; channels within a family are not independent and never count as two votes)
+| family | channels | speaks about |
 |---|---|---|
-| text | **N** names (prefix-stripped, case-folded), **F** fingerprint twins (E12 F0 and F1c, pooled K = 25 cutoff) | the code as written |
-| structure | **G** fused Gromov-Wasserstein reciprocal hits (E12 G2), **S** the seed set, **X** extension from a scaffold (E12 E3c mechanics, scaffold supplied by the stage rather than by S) | call-graph shape plus per-function measurements |
-| behaviour | **C** clean call-count profile on the demos (log1p entries, mean L1 over co-reached demos; at least 5 demos reached), **L** lesion phenotype distance D (E15 definition; only where a lesion screen is frozen) | what the function does in the running game |
+| text | N prefix-stripped case-folded name; F fingerprint twins (E12 F0, F1c, pooled K = 25 cutoff) | the code as written (F reads identifier-bearing text, so it is not independent of N; reported both with and without N) |
+| structure | G fused Gromov-Wasserstein reciprocal hits (E12 G2); S seeds; X extension from the accepted scaffold | call-graph shape and per-function measurements (S derives from G, not from names: to be verified in the first review pass; if it uses name anchors, S is moved to the text family) |
+| behaviour | C clean call-count profile (log1p entries on the demos both replay, mean L1, at least 5 demos reached); L lesion phenotype distance D (E15 definition, only where a screen is frozen) | what the function does in the running game |
 
-Every channel produces, per (port function, reference function) candidate, a score and a rank; the assembler uses them only through the calibrated confidence below.
+**Gore's lesion channel** enters only after E17's gore analysis is frozen and read; until then gore has no L (pre-declared fallback, not a deviation).
 
-## Part A: the certifiability ceiling (descriptive; no pass or fail)
-For each port, every code function is placed in exactly one cell by the **strongest tier that decides it**. Tiers are cumulative evidence, not methods:
+## Per-pair evidence state (fixed rules, no fitting)
+For a candidate pair (port function i, reference function j) and family f:
+* **scorable:** f can score i (names exist; a fingerprint twin search ran; i has at least 5 reached demos for behaviour; the graph covers i).
+* **agrees:** j is f's reciprocal best hit for i and its score is beyond the 5th percentile of f's score for random cross-port pairs, matched on function size and reach (null drawn once per port from 20,000 random pairs; the cutoff is the f-specific rule fixed in the commit that registers this file).
+* **contradicts:** f is scorable for both i and j and its reciprocal best hit for i is a different function j' beyond the same 5th percentile cutoff, **and** j is outside f's top 5 candidates for i.
+* **silent:** none of the above.
+A pair's **agreement count** is the number of families that agree (0 to 3), its **contradiction count** the number that contradict.
 
-* **T0 name:** a unique prefix-stripped name partner exists in the reference.
-* **T1 reached:** the function runs in at least 5 of the demos both ports replay (the demo-mode requirement for any behavioural evidence); otherwise it is **unreachable by demos**.
-* **T2 behaviour-agrees:** T1 and the call-count profile is within the 5th percentile of the random cross-port distance, and (where a frozen lesion screen exists) lesion distance D is within its 5th percentile and the same call-profile class (E17's confirmation definition).
-* **T3 independent review:** a blinded two-rater model review (below) rates the pair "same" or "similar role".
-* **T4 substitution (exploratory, optional):** where the port builds and replays identically, swapping the candidate function for the reference function's compiled behaviour and replaying the demos gives identical digests. Reported only for the faithful C ports that make it possible; not required for any hypothesis.
+## The ordering and the confidence reading (fixed, not fitted)
+All candidate pairs are ordered by: agreement count (high first), then contradiction count (low first), then mean within-family percentile of the agreeing channels. There is no model, no development truth and no stage cutoff. "Confidence" is read off this ordering: top tier = at least two families agree and none contradict. The ordering is applied function by function (each port function's best-ranked pair) and one-to-one after the fact: ties for a reference function are resolved by the ordering; losers are reported as **claimed twice**, not silently dropped.
 
-Reported per port, with Wilson intervals: the share of functions **certified as twins** at each tier and at "any tier", **certified as having no twin** (reached, and no candidate in the pool is T2 or T3 consistent), **undecidable** (unreachable by demos and no review verdict), and the share where tiers **disagree**. Headline sentence, fixed now: "Of the N code functions in port P, X% can be certified as having a reference twin, Y% as having none, Z% cannot be decided by any tier we have." No threshold is registered for X; the point of Part A is to measure it.
+## What is measured (all descriptive; reported per port, per scope)
+* **M1 Agreement curve.** Pairs sorted by the ordering, in bins of 25. For each bin: mean agreement count, share with at least two families agreeing, share with any contradiction, and the same quantities for the nulls (M7). The **breakdown point** is the first bin after which the share with at least two families agreeing stays within the null's 95% band for three consecutive bins; reported with a function-cluster bootstrap interval. If there is no such bin, "no breakdown within the list" is the finding.
+* **M2 State breakdown.** Each port function ends in exactly one state: **confirmed** (best pair: at least two families agree, none contradict); **suggested** (one agrees, none contradict); **conflicted** (at least one agrees and at least one contradicts); **unsupported** (scorable by at least one family, none agrees); **unobservable** (no family scorable). Counts and file-clustered bootstrap intervals; the headline sentence, fixed now: "Of N functions in P, a% are confirmed, b% suggested, c% conflicted, d% unsupported, e% unobservable; agreement stays above chance down to rank k."
+* **M3 Conflicts as findings.** Every conflicted pair listed with the families that disagree and their scores; counts by family pair (for example text-agrees-behaviour-contradicts). The 40 strongest are audited (M6).
+* **M4 Map coherence.** (a) **Claimed twice:** share of port functions whose best reference function is also best for another port function. (b) **Neighbourhood consistency:** among confirmed and suggested pairs, for each, the share of the port function's mapped callees that are callees of the reference function, against the same statistic when the mapping is shuffled within size x reach strata and when the call graph is rewired preserving degrees (E12's rewiring). (c) Both reported by ordering tier, so the point where the map stops hanging together can be read off.
+* **M5 Independence of the families.** Pairwise association (phi) of the agree indicators across sampled candidate pairs, per port, against the faithful ports. If two families agree with each other far above what their individual rates predict, they are not independent evidence on that port, and agreement counts there are read with that caveat.
+* **M6 Audit of what the states mean (a calibration, not a truth).** A random function sample of 40 per state per port (stratified by state, so every state is covered; analysed with inverse-probability weights), each shown to two blinded model raters (Claude, Gemini) with the best pair, reporting the share rated SAME or SIMILAR per state. Blinding: user-defined identifiers renamed to positional tokens, language keywords, types and library calls kept, comments and strings removed. Calibration pairs per port: 20 near-miss negatives (same size, similar callee count) and, where one exists, 20 known translations (for Java and Go, synthetic or from non-test files); a rater below 0.90 on them invalidates its run. Labels: SAME, SIMILAR, DIFFERENT, CANNOT TELL; agreement as kappa and PABAK; **disagreements and CANNOT TELL are kept and reported**, never dropped; if more than 30% of a stratum is excluded the stratum is flagged. The review reads code like the text and structure families do, so it is **not independent of them** (independent of names and behaviour only); it is reported as one more suggestive source, and as a check that the states are not meaningless, never as the answer.
+* **M7 Nulls.** (i) Candidate lists shuffled within function-size x reach strata (200 draws); (ii) degree-preserving rewiring of the call graph for the structure family and for M4(b) (10 draws, as E12). The curve and every ratio in M1 to M5 are shown beside these.
+* **M8 With and without names.** M1, M2 and M4 re-run with N removed from the text family and with fingerprint twins recomputed with identifier tokens normalised, to show how far the map stands without the labels.
+* **M9 Reach.** The full-port table: state by reached or unreached, so the share the demos cannot speak about is visible and separate.
 
-## The independent review tier (T3 and truth set R)
-* **Sample:** pairs drawn from the **union** of every channel's proposals plus a random sample of non-proposed pairs (so recall and missed matches are estimable, not only precision); stratified by port, channel agreement and function size; target 300 pairs per held-out port (Mocha, gore), 150 per development port. Sampling seed and strata fixed in the commit that registers this file.
-* **Blinding:** the rater sees only the two function bodies with identifiers renamed to positional tokens (`f1`, `v1`, ...), string literals and comments removed, no file paths, no method labels, no scores. Where the language is not C-like the same rule applies. Names are therefore unavailable to the rater, which is stricter than E12's audit.
-* **Raters:** two independent model raters (Claude and Gemini), each rating every pair, prompts fixed in the commit. Label: SAME (same job), SIMILAR (same role, different job details), DIFFERENT, CANNOT TELL. A pair is in truth set R only if both raters agree on SAME or SIMILAR (R+) or on DIFFERENT (R-); disagreements and CANNOT TELL are reported and excluded.
-* **Calibration:** 40 pairs per port with known answers (20 identical-text pairs and 20 deliberately wrong shuffled pairs) are mixed in; a rater below 0.90 accuracy on them invalidates its run. Inter-rater agreement is reported as Cohen's kappa; **if kappa is below 0.60 the review tier is descriptive only** and no hypothesis below is judged against R.
-* **Human spot check:** the owner, or a person the owner names, adjudicates 30 pairs the raters disagreed on, reported but not used to alter any label.
+## Pre-declared readings (no pass or fail; the numbers are the result)
+* **Breakdown point** (M1) is reported as a rank and as a share of the port's functions.
+* A **coherent top** is described when, in the top tier, the contradiction share is below 0.05 and neighbourhood consistency is at least 0.25 above the rewired null; a **chaotic tail** when, past the breakdown point, the share with at least two families agreeing is within the null band and the contradiction share is above its top-tier value. These are descriptive labels attached to numbers, not thresholds of an experiment.
+* If most functions fall in **suggested or unsupported** on a port, that is the finding for that port ("low-quality evidence for most of it").
 
-## Part B: the assembler
-**Development ports:** `managed-doom`, `prboom-plus` (E15's two frozen ports) with `chocolate-doom` as reference. **Held-out test ports:** `mochadoom` (Java) and `gore` (Go). Calibration uses development ports only; the test ports are scored once.
-
-**Confidence.** A pair's confidence is a logistic model with one feature **per family** (the best channel score within the family, converted to a within-port percentile rank, plus whether it is the family's reciprocal best hit), plus a size term (E17's SFS size-aware term), fitted on development-port pairs against the *development truth* (name key where it is unambiguous, T2 elsewhere). The coefficients are written to `results/e19/confidence_frozen.json` before any test-port pair is scored.
-
-**Tiered procedure (stages and cutoffs fixed now):**
-1. **Stage 1 (certain):** accept a pair when it is a reciprocal best hit in at least two **different families** and its calibrated confidence is at least the value at which the development precision was 0.95. One-to-one: an accepted pair removes both functions from the pool.
-2. **Stage 2 (scaffolded):** with stage 1 as the scaffold, recompute structure scores restricted to the remaining pool (X channel, 1 hop from scaffold); accept pairs at confidence cutoff for development precision 0.85, again one-to-one.
-3. **Stage 3 (fill):** repeat with the cutoff for development precision 0.70, up to the rung's volume N.
-4. Every accepted pair is labelled with its stage; confidence is never raised by the stage.
-
-**Arms (each emits a strict one-to-one list; compared at matched volume N = 50, 100, 250 and at the full list):**
-
-| arm | description |
-|---|---|
-| S1 to S6 | each channel family alone: names (N), fingerprints (F), structure (G+S+X as E12 E3c), behaviour (C), lesion (L), SFS-score alone |
-| FLAT | all families fused in one pass by the same confidence model, no elimination, no scaffold |
-| PROG | the tiered procedure above |
-| PROG-noN | PROG without the name channel (names also withheld from the confidence model's features) |
-| PROG-noB | PROG without the behaviour family |
-| PROG-noT | PROG without the text family (names and fingerprints) |
-| SHUF | PROG with candidate lists shuffled within function-size x reach strata (chance control, 200 draws) |
-
-Names are never a **truth** for an arm that uses the name channel; arms are scored against every truth set that does not contain their own evidence (**leave-channel-out scoring**): an arm using C is not scored against T2; an arm using N is not scored against the name key; an arm using L is not scored against lesion-confirmed pairs. The R sets (review) are independent of all channels and score every arm.
-
-## Hypotheses (primary unless marked)
-* **H-1 (primary):** on each held-out port, PROG at N = 250 has precision at least 0.05 above the best single-family arm (S1 to S6, each scored against its leave-channel-out truth), with a function-clustered bootstrap interval for the difference entirely above 0, judged on **R+ / R-** (independent of all channels) and on the name key for arms that do not use N.
-* **H-2 (primary):** PROG exceeds FLAT in recall at precision >= 0.85 by at least 0.05 on at least one held-out port, interval above 0. If PROG does not beat FLAT, progressive elimination did not add information and the result is reported as such.
-* **H-3 (descriptive):** names-free: PROG-noN's recall at precision >= 0.85 as a fraction of PROG's, per held-out port. Pre-declared reading: at or above 0.80 is "names are not carrying the result".
-* **H-4 (descriptive, Part A):** the certifiable and undecidable shares per port as defined above, with intervals, reported before and after adding T3 to show what an independent reviewer adds beyond behaviour.
-* **H-5 (descriptive):** error propagation: among PROG stage-2 and stage-3 pairs, the share wrong when their nearest scaffold neighbour (in the call graph) is wrong versus right.
-* **H-6 (descriptive):** drop-one: precision and recall at N = 250 for PROG, PROG-noN, PROG-noB, PROG-noT, naming the family each port depends on most.
-* **Pre-declared null:** if H-1 fails on both ports, the evidence families are not independent enough for assembly to add anything on translations; Part A still stands.
+## Disclosures (direction is partly known)
+The authors know: E12's per-rung numbers on every port; E15; E17's Mocha analysis (run 2026-11-28 as exploratory output); and quick unregistered call-count numbers (top-5 against the name key: gore 93%, Mocha 95%, managed-doom 96%, prboom-plus 99%; the testable share of the **instrumented** functions: 71%, 45%, 40%, 48%). Not known: the gore lesion screen's outcomes; any M1 to M9 quantity.
 
 ## Limits
-Two held-out ports are two points. The call-count channel can only see functions the 77 demos reach (about 62% to 73% of a port's functions by the clean runs), so every arm using C or L is blind outside that region by construction. A model review is not ground truth; it is an independent reading that can be wrong where code looks alike but behaves differently, and Java and Go bodies compared with C are harder to read than C with C. Reference is `chocolate-doom` for every port, not `linuxdoom`; the E12 `linuxdoom`-based numbers are not comparable. Gore has 74 of 77 demos in its clean run (three fail in its own clean build); counts use the demos common to both.
+Agreement is not truth; shared mistakes look like agreement, and faithful ports agree on almost everything, so the reference ports are the upper end of the range and the test ports are read against them. The behaviour family exists only for the instrumented scope. The model review is a calibration of the states and shares text-and-structure blindness with the other families. Two test ports are two points. Reference is `chocolate-doom`, not `linuxdoom`; E12's numbers are not comparable.
 
 ## Stopping and amendments
-Nothing is scored until the review truth set R is complete and kappa is reported. If the confidence model's development fit has AUC below 0.70, the assembler is not run and the failure is reported. Any change after registration is a dated amendment with the reason; a defect found after a test port is scored is reported as a deviation and the arm is re-run, with both results shown.
+Nothing is built until the reviews of this version are reconciled and the `agrees` and `contradicts` cutoffs, the null draws and the sampling seeds are committed. A defect found after a map is built is reported as a deviation with both results shown.
 
 ## Deviation log
 (empty)
