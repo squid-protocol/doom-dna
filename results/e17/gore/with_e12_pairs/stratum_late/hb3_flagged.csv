@@ -1,0 +1,5 @@
+mocha,chocolate,tier,D
+Chase,A_Chase,seed,1.0
+DamageMobj,P_DamageMobj,seed,1.0
+GiveWeapon,P_GiveWeapon,xtwin,1.0
+Teleport,EV_Teleport,seed,1.0
