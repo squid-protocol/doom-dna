@@ -18,7 +18,7 @@ On both divergent ports, call-count profiles find the name-agree partner at leas
 Demos with a tic-0/1 start-state artifact or a missing digest are dropped (62 of 74 kept): 5 identical, 45 early divergence (tic 2 to 99), 12 late (tic >= 100). The identical stratum is too small to run.
 * early (45 demos): D top-5 0.761 against 0.889 for counts; counts-undecided pairs n = 22, D top-5 0.727.
 * late (12 demos): D top-5 0.648 against 0.833 for counts; one hub candidate in the top 5 of 29% of queries (hub flag); counts-undecided n = 30, D top-5 0.400.
-* by demo-id letter: b 0.891 vs 0.927; c, f, s, v similar order; the letter to registered-family mapping is NOT confirmed, so these are shown by letter only (`results/e17/gore/letter_*`).
+* by demo-id letter (D top-5 vs best call-count top-5; pairs in brackets): b 0.891 vs 0.927 (55); c 0.714 vs 0.736 (91); f 0.678 vs 0.826 (115); s 0.742 vs 0.817 (93); **v 0.804 vs 0.755 (102), the one letter where lesions are ahead**. Not tested for significance. The letter to registered-family mapping is NOT confirmed, so these are shown by letter only (`results/e17/gore/letter_*`).
 
 ## Other registered sections run on Mocha (descriptive)
 H-B2: 2 of 14 lesion-effect families within the registered 0.4 distance of chocolate-doom's profile (E15 had 11 families; 14 reproduced here). H-B4: the size-aware structural confidence score separates confirmed from unconfirmed pairs with AUC about 0.75 overall, about 0.58 within one of two tiers. H-B5 (E16 frozen scorer, Mocha lesions on chocolate-doom): right function in the top 5 for 85% of 732 cases against 3.6% by chance and 61% for the best fault-localization baseline (Metallaxis); this is exploratory.
