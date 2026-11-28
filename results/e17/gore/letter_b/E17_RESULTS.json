@@ -1,0 +1,282 @@
+{
+ "demos": 12,
+ "n_usable": {
+  "mocha": 59,
+  "chocolate_pool": 140
+ },
+ "pairs": {
+  "name_agree": 213,
+  "strict": 0,
+  "strict_narrow": 0,
+  "strict_ext": 0,
+  "rankable_loose": 55,
+  "rankable_strict": 0,
+  "rankable_strict_narrow": 0,
+  "rankable_strict_ext": 0
+ },
+ "transition": {
+  "usable": {
+   "usable": 54,
+   "hot": 0,
+   "inert": 0,
+   "<4": 1
+  },
+  "hot": {
+   "usable": 0,
+   "hot": 4,
+   "inert": 0,
+   "<4": 0
+  },
+  "inert": {
+   "usable": 0,
+   "hot": 0,
+   "inert": 10,
+   "<4": 1
+  },
+  "<4": {
+   "usable": 1,
+   "hot": 1,
+   "inert": 1,
+   "<4": 140
+  }
+ },
+ "match_demos": {
+  "n": 5,
+  "demos": [
+   "b0000",
+   "b0006",
+   "b0007",
+   "b0008",
+   "b0009"
+  ]
+ },
+ "missing_D": {
+  "matrix_rate": 0.5445520581113802,
+  "loose_pair_rate": 0.03636363636363636
+ },
+ "gates": {
+  "pc1f_top1": 0.35555555555555557,
+  "pc1f_top5": 0.7333333333333333,
+  "pc1f_n": 45,
+  "pc1g_ami": 0.5681855562543421,
+  "pc1f_pass": true,
+  "pc1g_pass": true
+ },
+ "d_top5_threshold": 0.36666666666666664,
+ "crash_hang": {
+  "share": 0.08648980772010988,
+  "crash_rows": 1677,
+  "hang_rows": 716,
+  "crash_only_lesions": 155,
+  "rows": 27668
+ },
+ "hub_tie": {
+  "hub_max_share_of_queries": 0.2542372881355932,
+  "tie_ge5_share": 0.0
+ },
+ "lofo": [],
+ "flags": [
+  "hub dominance (one candidate in the top-5 of 25% of queries)"
+ ],
+ "thresholds_note": "hub 25% and tie 20% are analysis-time operationalisations of 'hub or tie dominance' (the registration gives no number)",
+ "verdict": {
+  "strict": "INCONCLUSIVE for power (no usable pairs)",
+  "loose": "NOT PASSED (inconclusive: lift interval not within +-0.05; pass rule not met)",
+  "strict_ext (sensitivity)": "INCONCLUSIVE for power (no usable pairs)",
+  "strict_narrow (sensitivity)": "INCONCLUSIVE for power (no usable pairs)"
+ },
+ "H-B1": {
+  "strict": {
+   "n": 0
+  },
+  "loose": {
+   "n": 55,
+   "clusters": 55,
+   "metrics": {
+    "D": {
+     "n": 55,
+     "top1": 0.7454545454545455,
+     "top3": 0.8545454545454545,
+     "top5": 0.8909090909090909,
+     "mrr": 0.8130303030303031,
+     "mean_tie": 6.054545454545455
+    },
+    "D_kill": {
+     "n": 55,
+     "top1": 0.2,
+     "top3": 0.45454545454545453,
+     "top5": 0.5818181818181818,
+     "mrr": 0.37186504350795085,
+     "mean_tie": 6.254545454545455
+    },
+    "D_tic": {
+     "n": 55,
+     "top1": 0.38181818181818183,
+     "top3": 0.6,
+     "top5": 0.7272727272727273,
+     "mrr": 0.5419039748130657,
+     "mean_tie": 7.472727272727273
+    },
+    "D_class": {
+     "n": 55,
+     "top1": 0.32727272727272727,
+     "top3": 0.45454545454545453,
+     "top5": 0.45454545454545453,
+     "mrr": 0.42647847844371917,
+     "mean_tie": 11.927272727272728
+    },
+    "N0_l1_all": {
+     "n": 55,
+     "top1": 0.6,
+     "top3": 0.8545454545454545,
+     "top5": 0.9272727272727272,
+     "mrr": 0.7426767676767677,
+     "mean_tie": 3.0
+    },
+    "N0_cosine_all": {
+     "n": 55,
+     "top1": 0.12727272727272726,
+     "top3": 0.3090909090909091,
+     "top5": 0.43636363636363634,
+     "mrr": 0.28049295771511096,
+     "mean_tie": 6.818181818181818
+    },
+    "N0_spearman_all": {
+     "n": 55,
+     "top1": 0.05454545454545454,
+     "top3": 0.18181818181818182,
+     "top5": 0.2545454545454545,
+     "mrr": 0.18496933132850205,
+     "mean_tie": 15.018181818181818
+    },
+    "N0_jaccard_all": {
+     "n": 55,
+     "top1": 0.0,
+     "top3": 0.05454545454545454,
+     "top5": 0.05454545454545454,
+     "mrr": 0.057907647907647915,
+     "mean_tie": 44.32727272727273
+    },
+    "N0_l1_match": {
+     "n": 55,
+     "top1": 0.6545454545454545,
+     "top3": 0.7636363636363637,
+     "top5": 0.9272727272727272,
+     "mrr": 0.7575252525252525,
+     "mean_tie": 3.2
+    },
+    "N0_cosine_match": {
+     "n": 55,
+     "top1": 0.16363636363636364,
+     "top3": 0.43636363636363634,
+     "top5": 0.4727272727272727,
+     "mrr": 0.3051521668295861,
+     "mean_tie": 28.87272727272727
+    },
+    "N0_spearman_match": {
+     "n": 55,
+     "top1": 0.0,
+     "top3": 0.03636363636363636,
+     "top5": 0.09090909090909091,
+     "mrr": 0.0792472182989424,
+     "mean_tie": 40.43636363636364
+    },
+    "N0_jaccard_match": {
+     "n": 55,
+     "top1": 0.0,
+     "top3": 0.01818181818181818,
+     "top5": 0.01818181818181818,
+     "mrr": 0.03987012987012987,
+     "mean_tie": 49.018181818181816
+    },
+    "name_only": {
+     "n": 55,
+     "top1": 1.0,
+     "top3": 1.0,
+     "top5": 1.0,
+     "mrr": 1.0,
+     "mean_tie": 1.0
+    },
+    "e12_structural": {
+     "n": 55,
+     "top1": 0.0,
+     "top3": 0.0,
+     "top5": 0.0,
+     "mrr": 0.00714285714285714,
+     "mean_tie": 140.0
+    },
+    "combined": {
+     "n": 55,
+     "top1": 0.8727272727272727,
+     "top3": 0.9818181818181818,
+     "top5": 0.9818181818181818,
+     "mrr": 0.9214646464646465,
+     "mean_tie": 2.3454545454545452
+    }
+   },
+   "best_n0": "N0_l1_match",
+   "chance_top5": 0.03571428571428571,
+   "d_top5_ci": [
+    0.8909090909090909,
+    0.8,
+    0.9636363636363636
+   ],
+   "lift": [
+    -0.03636363636363636,
+    -0.14545454545454545,
+    0.07272727272727272
+   ],
+   "lift_combined_vs_n0": [
+    0.05454545454545454,
+    0.0,
+    0.12727272727272726
+   ],
+   "d_top5_on_n0_tied_or_missed": 0.7894736842105263,
+   "n_n0_tied_or_missed": 19,
+   "shuffled": {
+    "D": {
+     "mean": 0.20863636363636368,
+     "lo": 0.10863636363636364,
+     "hi": 0.32727272727272727
+    },
+    "N0_l1_match": {
+     "mean": 0.2135454545454545,
+     "lo": 0.10909090909090909,
+     "hi": 0.3090909090909091
+    }
+   }
+  },
+  "strict_ext (sensitivity)": {
+   "n": 0
+  },
+  "strict_narrow (sensitivity)": {
+   "n": 0
+  }
+ },
+ "did": {
+  "note": "no managed-doom store given"
+ },
+ "random_cross_port": {
+  "D05": 0.11492063492063488,
+  "D25": 0.2628260224057498,
+  "N0_l1_05": 0.34657359027997264,
+  "n_random": 9047
+ },
+ "H-B3": {
+  "threshold": 0.2628260224057498,
+  "strict_usable": 0,
+  "flagged": 0,
+  "share": NaN,
+  "audit_n": 0
+ },
+ "H-B4": {
+  "n": 0,
+  "note": "no usable E12 pairs",
+  "sfs_coef": {
+   "intercept": 0.0,
+   "b_tier": 1.0,
+   "b_logsize": -1.0,
+   "note": "NO frozen SFS file given: fallback tier minus log size"
+  }
+ }
+}
