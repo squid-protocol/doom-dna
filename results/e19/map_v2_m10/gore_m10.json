@@ -1,0 +1,3379 @@
+{
+ "port": "gore",
+ "meta": {
+  "classes": 10,
+  "unassigned_share": 0.04010441385856667,
+  "port_lesions": 4214,
+  "cap": 1.7920882140674608
+ },
+ "labelled_choc": 117,
+ "labelled_port": 115,
+ "port_functions": 226,
+ "reference_level_lesion_split_half": {
+  "functions": 117,
+  "same_family": 0.8034188034188035
+ },
+ "full|S0": {
+  "rated_pairs": 106,
+  "overall": {
+   "name": "all",
+   "n": 106,
+   "files": 1,
+   "same": 0.8301886792452831,
+   "wilson": [
+    0.7474800572950343,
+    0.889801264171514
+   ],
+   "null_mean": 0.6185141509433962,
+   "null_range": [
+    0.5566037735849056,
+    0.6886792452830188
+   ],
+   "analytic_expected": 0.2739880664408966,
+   "top2": 0.9528301886792453,
+   "inconclusive": true
+  },
+  "without_hot": {
+   "name": "without hot",
+   "n": 90,
+   "files": 1,
+   "same": 0.8111111111111111,
+   "wilson": [
+    0.7181618666315032,
+    0.8785884019061175
+   ],
+   "null_mean": 0.6012611111111109,
+   "null_range": [
+    0.5222222222222223,
+    0.6777777777777778
+   ],
+   "analytic_expected": 0.26324786324786326,
+   "top2": 0.9555555555555556,
+   "inconclusive": true
+  },
+  "by_state": [
+   {
+    "name": "confirmed",
+    "n": 81,
+    "files": 1,
+    "same": 0.8024691358024691,
+    "wilson": [
+     0.7029540686276727,
+     0.8745927951749901
+    ],
+    "null_mean": 0.6022283950617284,
+    "null_range": [
+     0.5308641975308642,
+     0.6790123456790124
+    ],
+    "analytic_expected": 0.25947029650733355,
+    "top2": 0.9629629629629629,
+    "inconclusive": true
+   },
+   {
+    "name": "confirmed-with-dissent",
+    "n": 8,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.6755843804891231,
+     1.0
+    ],
+    "null_mean": 0.6703125,
+    "null_range": [
+     0.375,
+     0.875
+    ],
+    "analytic_expected": 0.3151709401709402,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "split",
+    "n": 10,
+    "files": 1,
+    "same": 0.9,
+    "wilson": [
+     0.5958436145024278,
+     0.9821242504842788
+    ],
+    "null_mean": 0.64645,
+    "null_range": [
+     0.5,
+     0.8
+    ],
+    "analytic_expected": 0.2760683760683761,
+    "top2": 0.9,
+    "inconclusive": true
+   },
+   {
+    "name": "suggested",
+    "n": 7,
+    "files": 1,
+    "same": 0.8571428571428571,
+    "wilson": [
+     0.48686549668097007,
+     0.9743210440510253
+    ],
+    "null_mean": 0.7078571428571427,
+    "null_range": [
+     0.42857142857142855,
+     1.0
+    ],
+    "analytic_expected": 0.39194139194139194,
+    "top2": 0.8571428571428571,
+    "inconclusive": true
+   }
+  ],
+  "by_forming": [
+   {
+    "name": "G2",
+    "n": 4,
+    "files": 1,
+    "same": 0.75,
+    "wilson": [
+     0.3006360524426366,
+     0.9544139373553637
+    ],
+    "null_mean": 0.659,
+    "null_range": [
+     0.5,
+     1.0
+    ],
+    "analytic_expected": 0.28205128205128205,
+    "top2": 0.75,
+    "inconclusive": true
+   },
+   {
+    "name": "L",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 1.0,
+    "null_range": [
+     1.0,
+     1.0
+    ],
+    "analytic_expected": 0.1282051282051282,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "N",
+    "n": 6,
+    "files": 1,
+    "same": 0.8333333333333334,
+    "wilson": [
+     0.43649056343635395,
+     0.9699474141282697
+    ],
+    "null_mean": 0.5665,
+    "null_range": [
+     0.3333333333333333,
+     0.8333333333333334
+    ],
+    "analytic_expected": 0.32336182336182334,
+    "top2": 0.8333333333333334,
+    "inconclusive": true
+   },
+   {
+    "name": "C+N",
+    "n": 9,
+    "files": 1,
+    "same": 0.7777777777777778,
+    "wilson": [
+     0.4525833436728054,
+     0.9367762376877727
+    ],
+    "null_mean": 0.5792777777777778,
+    "null_range": [
+     0.3333333333333333,
+     0.7777777777777778
+    ],
+    "analytic_expected": 0.3181386514719848,
+    "top2": 0.7777777777777778,
+    "inconclusive": true
+   },
+   {
+    "name": "G2+L",
+    "n": 1,
+    "files": 1,
+    "same": 0.0,
+    "wilson": [
+     0.0,
+     0.7934567085261071
+    ],
+    "null_mean": 0.406,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 0.0,
+    "inconclusive": true
+   },
+   {
+    "name": "G2+N",
+    "n": 11,
+    "files": 1,
+    "same": 0.9090909090909091,
+    "wilson": [
+     0.6226353745137962,
+     0.9837682477371741
+    ],
+    "null_mean": 0.8257272727272725,
+    "null_range": [
+     0.6363636363636364,
+     1.0
+    ],
+    "analytic_expected": 0.35431235431235436,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "L+N",
+    "n": 3,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.43849391955098227,
+     1.0
+    ],
+    "null_mean": 1.0,
+    "null_range": [
+     1.0,
+     1.0
+    ],
+    "analytic_expected": 0.20227920227920226,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2+N",
+    "n": 16,
+    "files": 1,
+    "same": 0.75,
+    "wilson": [
+     0.5050123107060135,
+     0.8981809801576265
+    ],
+    "null_mean": 0.63796875,
+    "null_range": [
+     0.5,
+     0.75
+    ],
+    "analytic_expected": 0.327991452991453,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+L+N",
+    "n": 5,
+    "files": 1,
+    "same": 0.8,
+    "wilson": [
+     0.3755282641185388,
+     0.9637768390302125
+    ],
+    "null_mean": 0.46090000000000003,
+    "null_range": [
+     0.2,
+     0.8
+    ],
+    "analytic_expected": 0.18632478632478633,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "F+G2+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.518,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.15384615384615385,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "G2+L+N",
+    "n": 18,
+    "files": 1,
+    "same": 0.8333333333333334,
+    "wilson": [
+     0.6077750036164076,
+     0.9416352959953425
+    ],
+    "null_mean": 0.6619722222222222,
+    "null_range": [
+     0.5,
+     0.8333333333333334
+    ],
+    "analytic_expected": 0.26400759734093066,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+F+L+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.689,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.15384615384615385,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2+L+N",
+    "n": 29,
+    "files": 1,
+    "same": 0.8620689655172413,
+    "wilson": [
+     0.6944064228730067,
+     0.9450264914795217
+    ],
+    "null_mean": 0.5063103448275863,
+    "null_range": [
+     0.3793103448275862,
+     0.6551724137931034
+    ],
+    "analytic_expected": 0.219569702328323,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+F+G2+L+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.5075,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "names_differ_structure_agrees": {
+   "name": "structure agrees, names do not",
+   "n": 5,
+   "files": 1,
+   "same": 0.6,
+   "wilson": [
+    0.23071993220883708,
+    0.8823817688407467
+   ],
+   "null_mean": 0.6083999999999999,
+   "null_range": [
+    0.4,
+    0.8
+   ],
+   "analytic_expected": 0.3128205128205128,
+   "top2": 0.6,
+   "inconclusive": true
+  },
+  "names_agree": {
+   "name": "names agree",
+   "n": 100,
+   "files": 1,
+   "same": 0.84,
+   "wilson": [
+    0.7557955544110557,
+    0.8990479765052628
+   ],
+   "null_mean": 0.6152049999999999,
+   "null_range": [
+    0.55,
+    0.69
+   ],
+   "analytic_expected": 0.27350427350427353,
+   "top2": 0.97,
+   "inconclusive": true
+  },
+  "by_tier": [
+   {
+    "name": "seed",
+    "n": 17,
+    "files": 1,
+    "same": 0.7058823529411765,
+    "wilson": [
+     0.468664666737861,
+     0.8672020613444361
+    ],
+    "null_mean": 0.5066176470588235,
+    "null_range": [
+     0.35294117647058826,
+     0.6470588235294118
+    ],
+    "analytic_expected": 0.23076923076923078,
+    "top2": 0.8823529411764706,
+    "inconclusive": true
+   },
+   {
+    "name": "twin",
+    "n": 0
+   },
+   {
+    "name": "xtwin",
+    "n": 3,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.43849391955098227,
+     1.0
+    ],
+    "null_mean": 0.5715,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.24786324786324784,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext1",
+    "n": 56,
+    "files": 1,
+    "same": 0.8214285714285714,
+    "wilson": [
+     0.7015856902425105,
+     0.9000025025865582
+    ],
+    "null_mean": 0.6345,
+    "null_range": [
+     0.5535714285714286,
+     0.7142857142857143
+    ],
+    "analytic_expected": 0.273962148962149,
+    "top2": 0.9642857142857143,
+    "inconclusive": true
+   },
+   {
+    "name": "ext2",
+    "n": 15,
+    "files": 1,
+    "same": 0.8666666666666667,
+    "wilson": [
+     0.6211750079348376,
+     0.9626395301086407
+    ],
+    "null_mean": 0.6348333333333332,
+    "null_range": [
+     0.5333333333333333,
+     0.8
+    ],
+    "analytic_expected": 0.27464387464387463,
+    "top2": 0.9333333333333333,
+    "inconclusive": true
+   },
+   {
+    "name": "ext3",
+    "n": 0
+   },
+   {
+    "name": "no E12 tier",
+    "n": 15,
+    "files": 1,
+    "same": 0.9333333333333333,
+    "wilson": [
+     0.7018292244757601,
+     0.9881334113938051
+    ],
+    "null_mean": 0.6787333333333332,
+    "null_range": [
+     0.4666666666666667,
+     0.8666666666666667
+    ],
+    "analytic_expected": 0.3276353276353276,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "conflicts": [
+   {
+    "port_fid": 22,
+    "name": "a_Chase",
+    "partner": 10,
+    "fam_port": 9,
+    "fam_choc": 0,
+    "channels": [
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 86,
+    "name": "p_GivePower",
+    "partner": 168,
+    "fam_port": 0,
+    "fam_choc": 6,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 87,
+    "name": "p_TouchSpecialThing",
+    "partner": 169,
+    "fam_port": 0,
+    "fam_choc": 7,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 102,
+    "name": "p_TeleportMove",
+    "partner": 66,
+    "fam_port": 0,
+    "fam_choc": 5,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 104,
+    "name": "pit_CheckThing",
+    "partner": 68,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 116,
+    "name": "p_UseLines",
+    "partner": 80,
+    "fam_port": 3,
+    "fam_choc": 4,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 123,
+    "name": "p_PointOnLineSide",
+    "partner": 87,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 130,
+    "name": "p_SetThingPosition",
+    "partner": 94,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 132,
+    "name": "p_BlockThingsIterator",
+    "partner": 96,
+    "fam_port": 2,
+    "fam_choc": 5,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 135,
+    "name": "p_TraverseIntercepts",
+    "partner": 100,
+    "fam_port": 2,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 141,
+    "name": "p_XYMovement",
+    "partner": 112,
+    "fam_port": 2,
+    "fam_choc": 7,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 146,
+    "name": "p_RemoveMobj",
+    "partner": 117,
+    "fam_port": 5,
+    "fam_choc": 1,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   }
+  ]
+ },
+ "full|S5": {
+  "rated_pairs": 106,
+  "overall": {
+   "name": "all",
+   "n": 106,
+   "files": 1,
+   "same": 0.8301886792452831,
+   "wilson": [
+    0.7474800572950343,
+    0.889801264171514
+   ],
+   "null_mean": 0.618882075471698,
+   "null_range": [
+    0.5566037735849056,
+    0.6886792452830188
+   ],
+   "analytic_expected": 0.2739880664408966,
+   "top2": 0.9528301886792453,
+   "inconclusive": true
+  },
+  "without_hot": {
+   "name": "without hot",
+   "n": 90,
+   "files": 1,
+   "same": 0.8111111111111111,
+   "wilson": [
+    0.7181618666315032,
+    0.8785884019061175
+   ],
+   "null_mean": 0.6010833333333333,
+   "null_range": [
+    0.5222222222222223,
+    0.6777777777777778
+   ],
+   "analytic_expected": 0.26324786324786326,
+   "top2": 0.9555555555555556,
+   "inconclusive": true
+  },
+  "by_state": [
+   {
+    "name": "confirmed",
+    "n": 89,
+    "files": 1,
+    "same": 0.8202247191011236,
+    "wilson": [
+     0.72774687912431,
+     0.8862020403255917
+    ],
+    "null_mean": 0.6015337078651685,
+    "null_range": [
+     0.5280898876404494,
+     0.6741573033707865
+    ],
+    "analytic_expected": 0.2644770959377701,
+    "top2": 0.9662921348314607,
+    "inconclusive": true
+   },
+   {
+    "name": "confirmed-with-dissent",
+    "n": 5,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.5655085052479191,
+     1.0000000000000002
+    ],
+    "null_mean": 0.7812,
+    "null_range": [
+     0.6,
+     1.0
+    ],
+    "analytic_expected": 0.3743589743589744,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "split",
+    "n": 4,
+    "files": 1,
+    "same": 0.75,
+    "wilson": [
+     0.3006360524426366,
+     0.9544139373553637
+    ],
+    "null_mean": 0.499125,
+    "null_range": [
+     0.25,
+     0.75
+    ],
+    "analytic_expected": 0.2606837606837607,
+    "top2": 0.75,
+    "inconclusive": true
+   },
+   {
+    "name": "suggested",
+    "n": 8,
+    "files": 1,
+    "same": 0.875,
+    "wilson": [
+     0.5291051942301386,
+     0.9775830911367038
+    ],
+    "null_mean": 0.7703125,
+    "null_range": [
+     0.5,
+     1.0
+    ],
+    "analytic_expected": 0.32371794871794873,
+    "top2": 0.875,
+    "inconclusive": true
+   }
+  ],
+  "by_forming": [
+   {
+    "name": "G2",
+    "n": 4,
+    "files": 1,
+    "same": 0.75,
+    "wilson": [
+     0.3006360524426366,
+     0.9544139373553637
+    ],
+    "null_mean": 0.668,
+    "null_range": [
+     0.5,
+     1.0
+    ],
+    "analytic_expected": 0.28205128205128205,
+    "top2": 0.75,
+    "inconclusive": true
+   },
+   {
+    "name": "L",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 1.0,
+    "null_range": [
+     1.0,
+     1.0
+    ],
+    "analytic_expected": 0.1282051282051282,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "N",
+    "n": 4,
+    "files": 1,
+    "same": 0.75,
+    "wilson": [
+     0.3006360524426366,
+     0.9544139373553637
+    ],
+    "null_mean": 0.434375,
+    "null_range": [
+     0.0,
+     0.75
+    ],
+    "analytic_expected": 0.2670940170940171,
+    "top2": 0.75,
+    "inconclusive": true
+   },
+   {
+    "name": "C+N",
+    "n": 5,
+    "files": 1,
+    "same": 0.8,
+    "wilson": [
+     0.3755282641185388,
+     0.9637768390302125
+    ],
+    "null_mean": 0.7145,
+    "null_range": [
+     0.4,
+     1.0
+    ],
+    "analytic_expected": 0.36068376068376073,
+    "top2": 0.8,
+    "inconclusive": true
+   },
+   {
+    "name": "G2+L",
+    "n": 1,
+    "files": 1,
+    "same": 0.0,
+    "wilson": [
+     0.0,
+     0.7934567085261071
+    ],
+    "null_mean": 0.3985,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 0.0,
+    "inconclusive": true
+   },
+   {
+    "name": "G2+N",
+    "n": 13,
+    "files": 1,
+    "same": 0.9230769230769231,
+    "wilson": [
+     0.6668546607175265,
+     0.9862899336203037
+    ],
+    "null_mean": 0.8240000000000001,
+    "null_range": [
+     0.6923076923076923,
+     1.0
+    ],
+    "analytic_expected": 0.36686390532544383,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "L+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 1.0,
+    "null_range": [
+     1.0,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2+N",
+    "n": 20,
+    "files": 1,
+    "same": 0.75,
+    "wilson": [
+     0.5312949900419365,
+     0.888139947210597
+    ],
+    "null_mean": 0.59645,
+    "null_range": [
+     0.45,
+     0.75
+    ],
+    "analytic_expected": 0.3153846153846154,
+    "top2": 0.95,
+    "inconclusive": true
+   },
+   {
+    "name": "C+L+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.335,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.05982905982905983,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "F+G2+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.5045,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.15384615384615385,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "G2+L+N",
+    "n": 20,
+    "files": 1,
+    "same": 0.85,
+    "wilson": [
+     0.6395767041130426,
+     0.9476322080405041
+    ],
+    "null_mean": 0.6979249999999999,
+    "null_range": [
+     0.55,
+     0.85
+    ],
+    "analytic_expected": 0.24615384615384617,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+F+L+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.6835,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.15384615384615385,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2+L+N",
+    "n": 33,
+    "files": 1,
+    "same": 0.8484848484848485,
+    "wilson": [
+     0.6907978686153953,
+     0.9334964074203904
+    ],
+    "null_mean": 0.5036818181818181,
+    "null_range": [
+     0.36363636363636365,
+     0.6363636363636364
+    ],
+    "analytic_expected": 0.21937321937321935,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+F+G2+L+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.477,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "names_differ_structure_agrees": {
+   "name": "structure agrees, names do not",
+   "n": 5,
+   "files": 1,
+   "same": 0.6,
+   "wilson": [
+    0.23071993220883708,
+    0.8823817688407467
+   ],
+   "null_mean": 0.6141,
+   "null_range": [
+    0.4,
+    1.0
+   ],
+   "analytic_expected": 0.3128205128205128,
+   "top2": 0.6,
+   "inconclusive": true
+  },
+  "names_agree": {
+   "name": "names agree",
+   "n": 100,
+   "files": 1,
+   "same": 0.84,
+   "wilson": [
+    0.7557955544110557,
+    0.8990479765052628
+   ],
+   "null_mean": 0.6153099999999999,
+   "null_range": [
+    0.55,
+    0.68
+   ],
+   "analytic_expected": 0.27350427350427353,
+   "top2": 0.97,
+   "inconclusive": true
+  },
+  "by_tier": [
+   {
+    "name": "seed",
+    "n": 17,
+    "files": 1,
+    "same": 0.7058823529411765,
+    "wilson": [
+     0.468664666737861,
+     0.8672020613444361
+    ],
+    "null_mean": 0.5091764705882352,
+    "null_range": [
+     0.35294117647058826,
+     0.7058823529411765
+    ],
+    "analytic_expected": 0.23076923076923078,
+    "top2": 0.8823529411764706,
+    "inconclusive": true
+   },
+   {
+    "name": "twin",
+    "n": 0
+   },
+   {
+    "name": "xtwin",
+    "n": 3,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.43849391955098227,
+     1.0
+    ],
+    "null_mean": 0.555,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.24786324786324784,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext1",
+    "n": 56,
+    "files": 1,
+    "same": 0.8214285714285714,
+    "wilson": [
+     0.7015856902425105,
+     0.9000025025865582
+    ],
+    "null_mean": 0.6338928571428571,
+    "null_range": [
+     0.5535714285714286,
+     0.7142857142857143
+    ],
+    "analytic_expected": 0.273962148962149,
+    "top2": 0.9642857142857143,
+    "inconclusive": true
+   },
+   {
+    "name": "ext2",
+    "n": 15,
+    "files": 1,
+    "same": 0.8666666666666667,
+    "wilson": [
+     0.6211750079348376,
+     0.9626395301086407
+    ],
+    "null_mean": 0.6375666666666666,
+    "null_range": [
+     0.5333333333333333,
+     0.8
+    ],
+    "analytic_expected": 0.27464387464387463,
+    "top2": 0.9333333333333333,
+    "inconclusive": true
+   },
+   {
+    "name": "ext3",
+    "n": 0
+   },
+   {
+    "name": "no E12 tier",
+    "n": 15,
+    "files": 1,
+    "same": 0.9333333333333333,
+    "wilson": [
+     0.7018292244757601,
+     0.9881334113938051
+    ],
+    "null_mean": 0.6812666666666667,
+    "null_range": [
+     0.4666666666666667,
+     0.8666666666666667
+    ],
+    "analytic_expected": 0.3276353276353276,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "conflicts": [
+   {
+    "port_fid": 19,
+    "name": "p_LookForPlayers",
+    "partner": 7,
+    "fam_port": 9,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 22,
+    "name": "a_Chase",
+    "partner": 10,
+    "fam_port": 9,
+    "fam_choc": 0,
+    "channels": [
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 86,
+    "name": "p_GivePower",
+    "partner": 168,
+    "fam_port": 0,
+    "fam_choc": 6,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 87,
+    "name": "p_TouchSpecialThing",
+    "partner": 169,
+    "fam_port": 0,
+    "fam_choc": 7,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 102,
+    "name": "p_TeleportMove",
+    "partner": 66,
+    "fam_port": 0,
+    "fam_choc": 5,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 104,
+    "name": "pit_CheckThing",
+    "partner": 68,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 109,
+    "name": "ptr_SlideTraverse",
+    "partner": 73,
+    "fam_port": 7,
+    "fam_choc": 6,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 116,
+    "name": "p_UseLines",
+    "partner": 80,
+    "fam_port": 3,
+    "fam_choc": 4,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 123,
+    "name": "p_PointOnLineSide",
+    "partner": 87,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 130,
+    "name": "p_SetThingPosition",
+    "partner": 94,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 132,
+    "name": "p_BlockThingsIterator",
+    "partner": 96,
+    "fam_port": 2,
+    "fam_choc": 5,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 135,
+    "name": "p_TraverseIntercepts",
+    "partner": 100,
+    "fam_port": 2,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 141,
+    "name": "p_XYMovement",
+    "partner": 112,
+    "fam_port": 2,
+    "fam_choc": 7,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 146,
+    "name": "p_RemoveMobj",
+    "partner": 117,
+    "fam_port": 5,
+    "fam_choc": 1,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   }
+  ]
+ },
+ "c_only|S0": {
+  "rated_pairs": 105,
+  "overall": {
+   "name": "all",
+   "n": 105,
+   "files": 1,
+   "same": 0.8285714285714286,
+   "wilson": [
+    0.7452257441289754,
+    0.8887230401593851
+   ],
+   "null_mean": 0.6139619047619046,
+   "null_range": [
+    0.5428571428571428,
+    0.6857142857142857
+   ],
+   "analytic_expected": 0.27537647537647536,
+   "top2": 0.9523809523809523,
+   "inconclusive": true
+  },
+  "without_hot": {
+   "name": "without hot",
+   "n": 89,
+   "files": 1,
+   "same": 0.8089887640449438,
+   "wilson": [
+    0.7152254054284447,
+    0.8771814466723377
+   ],
+   "null_mean": 0.5955674157303371,
+   "null_range": [
+    0.5168539325842697,
+    0.6741573033707865
+   ],
+   "analytic_expected": 0.264765197349467,
+   "top2": 0.9550561797752809,
+   "inconclusive": true
+  },
+  "by_state": [
+   {
+    "name": "confirmed",
+    "n": 80,
+    "files": 1,
+    "same": 0.825,
+    "wilson": [
+     0.7274225612441251,
+     0.8927946101839012
+    ],
+    "null_mean": 0.6050999999999999,
+    "null_range": [
+     0.525,
+     0.6875
+    ],
+    "analytic_expected": 0.2707264957264957,
+    "top2": 0.975,
+    "inconclusive": true
+   },
+   {
+    "name": "confirmed-with-dissent",
+    "n": 9,
+    "files": 1,
+    "same": 0.8888888888888888,
+    "wilson": [
+     0.5649937852319399,
+     0.9801096286728695
+    ],
+    "null_mean": 0.5537222222222222,
+    "null_range": [
+     0.3333333333333333,
+     0.7777777777777778
+    ],
+    "analytic_expected": 0.28679962013295346,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "split",
+    "n": 6,
+    "files": 1,
+    "same": 0.8333333333333334,
+    "wilson": [
+     0.43649056343635395,
+     0.9699474141282697
+    ],
+    "null_mean": 0.6811666666666666,
+    "null_range": [
+     0.5,
+     0.8333333333333334
+    ],
+    "analytic_expected": 0.32336182336182334,
+    "top2": 0.8333333333333334,
+    "inconclusive": true
+   },
+   {
+    "name": "suggested",
+    "n": 10,
+    "files": 1,
+    "same": 0.8,
+    "wilson": [
+     0.49015684672072335,
+     0.9433190520193067
+    ],
+    "null_mean": 0.69875,
+    "null_range": [
+     0.5,
+     0.9
+    ],
+    "analytic_expected": 0.2735042735042735,
+    "top2": 0.8,
+    "inconclusive": true
+   }
+  ],
+  "by_forming": [
+   {
+    "name": "G2",
+    "n": 5,
+    "files": 1,
+    "same": 0.6,
+    "wilson": [
+     0.23071993220883708,
+     0.8823817688407467
+    ],
+    "null_mean": 0.6108,
+    "null_range": [
+     0.4,
+     1.0
+    ],
+    "analytic_expected": 0.3128205128205128,
+    "top2": 0.6,
+    "inconclusive": true
+   },
+   {
+    "name": "N",
+    "n": 9,
+    "files": 1,
+    "same": 0.8888888888888888,
+    "wilson": [
+     0.5649937852319399,
+     0.9801096286728695
+    ],
+    "null_mean": 0.714,
+    "null_range": [
+     0.5555555555555556,
+     0.8888888888888888
+    ],
+    "analytic_expected": 0.28300094966761635,
+    "top2": 0.8888888888888888,
+    "inconclusive": true
+   },
+   {
+    "name": "C+N",
+    "n": 14,
+    "files": 1,
+    "same": 0.7857142857142857,
+    "wilson": [
+     0.5241027622679172,
+     0.9242875166308363
+    ],
+    "null_mean": 0.5402142857142858,
+    "null_range": [
+     0.35714285714285715,
+     0.7857142857142857
+    ],
+    "analytic_expected": 0.27106227106227104,
+    "top2": 0.8571428571428571,
+    "inconclusive": true
+   },
+   {
+    "name": "G2+N",
+    "n": 29,
+    "files": 1,
+    "same": 0.8620689655172413,
+    "wilson": [
+     0.6944064228730067,
+     0.9450264914795217
+    ],
+    "null_mean": 0.7241896551724137,
+    "null_range": [
+     0.6206896551724138,
+     0.8275862068965517
+    ],
+    "analytic_expected": 0.2982611258473327,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+F+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.66,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.15384615384615385,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2+N",
+    "n": 45,
+    "files": 1,
+    "same": 0.8222222222222222,
+    "wilson": [
+     0.6866989315634587,
+     0.9070572107414617
+    ],
+    "null_mean": 0.5501222222222222,
+    "null_range": [
+     0.4444444444444444,
+     0.6666666666666666
+    ],
+    "analytic_expected": 0.25811965811965815,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "F+G2+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.4925,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.15384615384615385,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+F+G2+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.5135,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "names_differ_structure_agrees": {
+   "name": "structure agrees, names do not",
+   "n": 5,
+   "files": 1,
+   "same": 0.6,
+   "wilson": [
+    0.23071993220883708,
+    0.8823817688407467
+   ],
+   "null_mean": 0.6108,
+   "null_range": [
+    0.4,
+    1.0
+   ],
+   "analytic_expected": 0.3128205128205128,
+   "top2": 0.6,
+   "inconclusive": true
+  },
+  "names_agree": {
+   "name": "names agree",
+   "n": 100,
+   "files": 1,
+   "same": 0.84,
+   "wilson": [
+    0.7557955544110557,
+    0.8990479765052628
+   ],
+   "null_mean": 0.6141199999999999,
+   "null_range": [
+    0.54,
+    0.69
+   ],
+   "analytic_expected": 0.27350427350427353,
+   "top2": 0.97,
+   "inconclusive": true
+  },
+  "by_tier": [
+   {
+    "name": "seed",
+    "n": 17,
+    "files": 1,
+    "same": 0.7058823529411765,
+    "wilson": [
+     0.468664666737861,
+     0.8672020613444361
+    ],
+    "null_mean": 0.5060882352941177,
+    "null_range": [
+     0.35294117647058826,
+     0.7058823529411765
+    ],
+    "analytic_expected": 0.23076923076923078,
+    "top2": 0.8823529411764706,
+    "inconclusive": true
+   },
+   {
+    "name": "twin",
+    "n": 0
+   },
+   {
+    "name": "xtwin",
+    "n": 3,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.43849391955098227,
+     1.0
+    ],
+    "null_mean": 0.5553333333333332,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.24786324786324784,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext1",
+    "n": 55,
+    "files": 1,
+    "same": 0.8181818181818182,
+    "wilson": [
+     0.6966928866143076,
+     0.898124385519693
+    ],
+    "null_mean": 0.6267454545454545,
+    "null_range": [
+     0.5454545454545454,
+     0.7090909090909091
+    ],
+    "analytic_expected": 0.27661227661227655,
+    "top2": 0.9636363636363636,
+    "inconclusive": true
+   },
+   {
+    "name": "ext2",
+    "n": 15,
+    "files": 1,
+    "same": 0.8666666666666667,
+    "wilson": [
+     0.6211750079348376,
+     0.9626395301086407
+    ],
+    "null_mean": 0.6357666666666667,
+    "null_range": [
+     0.4666666666666667,
+     0.8
+    ],
+    "analytic_expected": 0.27464387464387463,
+    "top2": 0.9333333333333333,
+    "inconclusive": true
+   },
+   {
+    "name": "ext3",
+    "n": 0
+   },
+   {
+    "name": "no E12 tier",
+    "n": 15,
+    "files": 1,
+    "same": 0.9333333333333333,
+    "wilson": [
+     0.7018292244757601,
+     0.9881334113938051
+    ],
+    "null_mean": 0.6792666666666667,
+    "null_range": [
+     0.4666666666666667,
+     0.8666666666666667
+    ],
+    "analytic_expected": 0.3276353276353276,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "conflicts": [
+   {
+    "port_fid": 22,
+    "name": "a_Chase",
+    "partner": 10,
+    "fam_port": 9,
+    "fam_choc": 0,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 86,
+    "name": "p_GivePower",
+    "partner": 168,
+    "fam_port": 0,
+    "fam_choc": 6,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 87,
+    "name": "p_TouchSpecialThing",
+    "partner": 169,
+    "fam_port": 0,
+    "fam_choc": 7,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 102,
+    "name": "p_TeleportMove",
+    "partner": 66,
+    "fam_port": 0,
+    "fam_choc": 5,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 104,
+    "name": "pit_CheckThing",
+    "partner": 68,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 116,
+    "name": "p_UseLines",
+    "partner": 80,
+    "fam_port": 3,
+    "fam_choc": 4,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 123,
+    "name": "p_PointOnLineSide",
+    "partner": 87,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 130,
+    "name": "p_SetThingPosition",
+    "partner": 94,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 132,
+    "name": "p_BlockThingsIterator",
+    "partner": 96,
+    "fam_port": 2,
+    "fam_choc": 5,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 135,
+    "name": "p_TraverseIntercepts",
+    "partner": 100,
+    "fam_port": 2,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 141,
+    "name": "p_XYMovement",
+    "partner": 112,
+    "fam_port": 2,
+    "fam_choc": 7,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 146,
+    "name": "p_RemoveMobj",
+    "partner": 117,
+    "fam_port": 5,
+    "fam_choc": 1,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   }
+  ]
+ },
+ "c_only|S5": {
+  "rated_pairs": 105,
+  "overall": {
+   "name": "all",
+   "n": 105,
+   "files": 1,
+   "same": 0.8285714285714286,
+   "wilson": [
+    0.7452257441289754,
+    0.8887230401593851
+   ],
+   "null_mean": 0.6147285714285713,
+   "null_range": [
+    0.5523809523809524,
+    0.6857142857142857
+   ],
+   "analytic_expected": 0.27537647537647536,
+   "top2": 0.9523809523809523,
+   "inconclusive": true
+  },
+  "without_hot": {
+   "name": "without hot",
+   "n": 89,
+   "files": 1,
+   "same": 0.8089887640449438,
+   "wilson": [
+    0.7152254054284447,
+    0.8771814466723377
+   ],
+   "null_mean": 0.5963932584269663,
+   "null_range": [
+    0.5168539325842697,
+    0.6741573033707865
+   ],
+   "analytic_expected": 0.264765197349467,
+   "top2": 0.9550561797752809,
+   "inconclusive": true
+  },
+  "by_state": [
+   {
+    "name": "confirmed",
+    "n": 90,
+    "files": 1,
+    "same": 0.8444444444444444,
+    "wilson": [
+     0.755669687335892,
+     0.9050181099736166
+    ],
+    "null_mean": 0.6146888888888888,
+    "null_range": [
+     0.5333333333333333,
+     0.6888888888888889
+    ],
+    "analytic_expected": 0.2671415004748338,
+    "top2": 0.9777777777777777,
+    "inconclusive": true
+   },
+   {
+    "name": "confirmed-with-dissent",
+    "n": 4,
+    "files": 1,
+    "same": 0.75,
+    "wilson": [
+     0.3006360524426366,
+     0.9544139373553637
+    ],
+    "null_mean": 0.5995,
+    "null_range": [
+     0.5,
+     0.75
+    ],
+    "analytic_expected": 0.3418803418803419,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "split",
+    "n": 3,
+    "files": 1,
+    "same": 0.6666666666666666,
+    "wilson": [
+     0.2076549551264879,
+     0.9385096847238394
+    ],
+    "null_mean": 0.6666666666666665,
+    "null_range": [
+     0.6666666666666666,
+     0.6666666666666666
+    ],
+    "analytic_expected": 0.3048433048433048,
+    "top2": 0.6666666666666666,
+    "inconclusive": true
+   },
+   {
+    "name": "suggested",
+    "n": 8,
+    "files": 1,
+    "same": 0.75,
+    "wilson": [
+     0.40926987910258916,
+     0.9285223111419724
+    ],
+    "null_mean": 0.6033125,
+    "null_range": [
+     0.375,
+     0.875
+    ],
+    "analytic_expected": 0.32371794871794873,
+    "top2": 0.75,
+    "inconclusive": true
+   }
+  ],
+  "by_forming": [
+   {
+    "name": "G2",
+    "n": 5,
+    "files": 1,
+    "same": 0.6,
+    "wilson": [
+     0.23071993220883708,
+     0.8823817688407467
+    ],
+    "null_mean": 0.6164,
+    "null_range": [
+     0.4,
+     1.0
+    ],
+    "analytic_expected": 0.3128205128205128,
+    "top2": 0.6,
+    "inconclusive": true
+   },
+   {
+    "name": "N",
+    "n": 5,
+    "files": 1,
+    "same": 0.8,
+    "wilson": [
+     0.3755282641185388,
+     0.9637768390302125
+    ],
+    "null_mean": 0.5488999999999999,
+    "null_range": [
+     0.2,
+     0.8
+    ],
+    "analytic_expected": 0.3008547008547009,
+    "top2": 0.8,
+    "inconclusive": true
+   },
+   {
+    "name": "C+N",
+    "n": 6,
+    "files": 1,
+    "same": 0.8333333333333334,
+    "wilson": [
+     0.43649056343635395,
+     0.9699474141282697
+    ],
+    "null_mean": 0.6530833333333332,
+    "null_range": [
+     0.3333333333333333,
+     1.0
+    ],
+    "analytic_expected": 0.3105413105413105,
+    "top2": 0.8333333333333334,
+    "inconclusive": true
+   },
+   {
+    "name": "G2+N",
+    "n": 33,
+    "files": 1,
+    "same": 0.8787878787878788,
+    "wilson": [
+     0.7267415674973484,
+     0.9518391673241576
+    ],
+    "null_mean": 0.7461212121212121,
+    "null_range": [
+     0.6363636363636364,
+     0.8484848484848485
+    ],
+    "analytic_expected": 0.2937062937062937,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+F+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.6765,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.15384615384615385,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2+N",
+    "n": 53,
+    "files": 1,
+    "same": 0.8113207547169812,
+    "wilson": [
+     0.6864128355267498,
+     0.8941478805685044
+    ],
+    "null_mean": 0.5378301886792454,
+    "null_range": [
+     0.4339622641509434,
+     0.6415094339622641
+    ],
+    "analytic_expected": 0.25560393484921784,
+    "top2": 0.9811320754716981,
+    "inconclusive": true
+   },
+   {
+    "name": "F+G2+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.4965,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.15384615384615385,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+F+G2+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.5015,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "names_differ_structure_agrees": {
+   "name": "structure agrees, names do not",
+   "n": 5,
+   "files": 1,
+   "same": 0.6,
+   "wilson": [
+    0.23071993220883708,
+    0.8823817688407467
+   ],
+   "null_mean": 0.6164,
+   "null_range": [
+    0.4,
+    1.0
+   ],
+   "analytic_expected": 0.3128205128205128,
+   "top2": 0.6,
+   "inconclusive": true
+  },
+  "names_agree": {
+   "name": "names agree",
+   "n": 100,
+   "files": 1,
+   "same": 0.84,
+   "wilson": [
+    0.7557955544110557,
+    0.8990479765052628
+   ],
+   "null_mean": 0.614645,
+   "null_range": [
+    0.55,
+    0.69
+   ],
+   "analytic_expected": 0.27350427350427353,
+   "top2": 0.97,
+   "inconclusive": true
+  },
+  "by_tier": [
+   {
+    "name": "seed",
+    "n": 17,
+    "files": 1,
+    "same": 0.7058823529411765,
+    "wilson": [
+     0.468664666737861,
+     0.8672020613444361
+    ],
+    "null_mean": 0.5080294117647058,
+    "null_range": [
+     0.35294117647058826,
+     0.6470588235294118
+    ],
+    "analytic_expected": 0.23076923076923078,
+    "top2": 0.8823529411764706,
+    "inconclusive": true
+   },
+   {
+    "name": "twin",
+    "n": 0
+   },
+   {
+    "name": "xtwin",
+    "n": 3,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.43849391955098227,
+     1.0
+    ],
+    "null_mean": 0.5581666666666666,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.24786324786324784,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext1",
+    "n": 55,
+    "files": 1,
+    "same": 0.8181818181818182,
+    "wilson": [
+     0.6966928866143076,
+     0.898124385519693
+    ],
+    "null_mean": 0.6262636363636364,
+    "null_range": [
+     0.5454545454545454,
+     0.7090909090909091
+    ],
+    "analytic_expected": 0.27661227661227655,
+    "top2": 0.9636363636363636,
+    "inconclusive": true
+   },
+   {
+    "name": "ext2",
+    "n": 15,
+    "files": 1,
+    "same": 0.8666666666666667,
+    "wilson": [
+     0.6211750079348376,
+     0.9626395301086407
+    ],
+    "null_mean": 0.6398666666666666,
+    "null_range": [
+     0.5333333333333333,
+     0.8
+    ],
+    "analytic_expected": 0.27464387464387463,
+    "top2": 0.9333333333333333,
+    "inconclusive": true
+   },
+   {
+    "name": "ext3",
+    "n": 0
+   },
+   {
+    "name": "no E12 tier",
+    "n": 15,
+    "files": 1,
+    "same": 0.9333333333333333,
+    "wilson": [
+     0.7018292244757601,
+     0.9881334113938051
+    ],
+    "null_mean": 0.6795333333333333,
+    "null_range": [
+     0.4666666666666667,
+     0.8666666666666667
+    ],
+    "analytic_expected": 0.3276353276353276,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "conflicts": [
+   {
+    "port_fid": 19,
+    "name": "p_LookForPlayers",
+    "partner": 7,
+    "fam_port": 9,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 22,
+    "name": "a_Chase",
+    "partner": 10,
+    "fam_port": 9,
+    "fam_choc": 0,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 86,
+    "name": "p_GivePower",
+    "partner": 168,
+    "fam_port": 0,
+    "fam_choc": 6,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 87,
+    "name": "p_TouchSpecialThing",
+    "partner": 169,
+    "fam_port": 0,
+    "fam_choc": 7,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 102,
+    "name": "p_TeleportMove",
+    "partner": 66,
+    "fam_port": 0,
+    "fam_choc": 5,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 104,
+    "name": "pit_CheckThing",
+    "partner": 68,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 109,
+    "name": "ptr_SlideTraverse",
+    "partner": 73,
+    "fam_port": 7,
+    "fam_choc": 6,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 116,
+    "name": "p_UseLines",
+    "partner": 80,
+    "fam_port": 3,
+    "fam_choc": 4,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 123,
+    "name": "p_PointOnLineSide",
+    "partner": 87,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 130,
+    "name": "p_SetThingPosition",
+    "partner": 94,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 132,
+    "name": "p_BlockThingsIterator",
+    "partner": 96,
+    "fam_port": 2,
+    "fam_choc": 5,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 135,
+    "name": "p_TraverseIntercepts",
+    "partner": 100,
+    "fam_port": 2,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 141,
+    "name": "p_XYMovement",
+    "partner": 112,
+    "fam_port": 2,
+    "fam_choc": 7,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 146,
+    "name": "p_RemoveMobj",
+    "partner": 117,
+    "fam_port": 5,
+    "fam_choc": 1,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   }
+  ]
+ },
+ "behaviour_blind|S0": {
+  "rated_pairs": 105,
+  "overall": {
+   "name": "all",
+   "n": 105,
+   "files": 1,
+   "same": 0.8285714285714286,
+   "wilson": [
+    0.7452257441289754,
+    0.8887230401593851
+   ],
+   "null_mean": 0.6141523809523808,
+   "null_range": [
+    0.5428571428571428,
+    0.6857142857142857
+   ],
+   "analytic_expected": 0.27537647537647536,
+   "top2": 0.9523809523809523,
+   "inconclusive": true
+  },
+  "without_hot": {
+   "name": "without hot",
+   "n": 89,
+   "files": 1,
+   "same": 0.8089887640449438,
+   "wilson": [
+    0.7152254054284447,
+    0.8771814466723377
+   ],
+   "null_mean": 0.596247191011236,
+   "null_range": [
+    0.5168539325842697,
+    0.6741573033707865
+   ],
+   "analytic_expected": 0.264765197349467,
+   "top2": 0.9550561797752809,
+   "inconclusive": true
+  },
+  "by_state": [
+   {
+    "name": "confirmed",
+    "n": 72,
+    "files": 1,
+    "same": 0.8333333333333334,
+    "wilson": [
+     0.730890790978952,
+     0.9020072491467838
+    ],
+    "null_mean": 0.6105902777777779,
+    "null_range": [
+     0.5277777777777778,
+     0.6944444444444444
+    ],
+    "analytic_expected": 0.2788461538461538,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "split",
+    "n": 11,
+    "files": 1,
+    "same": 0.9090909090909091,
+    "wilson": [
+     0.6226353745137962,
+     0.9837682477371741
+    ],
+    "null_mean": 0.5482727272727272,
+    "null_range": [
+     0.2727272727272727,
+     0.8181818181818182
+    ],
+    "analytic_expected": 0.2867132867132867,
+    "top2": 0.9090909090909091,
+    "inconclusive": true
+   },
+   {
+    "name": "suggested",
+    "n": 22,
+    "files": 1,
+    "same": 0.7727272727272727,
+    "wilson": [
+     0.5655964393704065,
+     0.8987710920517964
+    ],
+    "null_mean": 0.65875,
+    "null_range": [
+     0.5454545454545454,
+     0.7727272727272727
+    ],
+    "analytic_expected": 0.25835275835275834,
+    "top2": 0.8181818181818182,
+    "inconclusive": true
+   }
+  ],
+  "by_forming": [
+   {
+    "name": "G2",
+    "n": 5,
+    "files": 1,
+    "same": 0.6,
+    "wilson": [
+     0.23071993220883708,
+     0.8823817688407467
+    ],
+    "null_mean": 0.6099999999999999,
+    "null_range": [
+     0.4,
+     1.0
+    ],
+    "analytic_expected": 0.3128205128205128,
+    "top2": 0.6,
+    "inconclusive": true
+   },
+   {
+    "name": "N",
+    "n": 23,
+    "files": 1,
+    "same": 0.8260869565217391,
+    "wilson": [
+     0.6286194521470433,
+     0.9302145964938723
+    ],
+    "null_mean": 0.605,
+    "null_range": [
+     0.4782608695652174,
+     0.7391304347826086
+    ],
+    "analytic_expected": 0.27573392790784096,
+    "top2": 0.8695652173913043,
+    "inconclusive": true
+   },
+   {
+    "name": "F+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.675,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.15384615384615385,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "G2+N",
+    "n": 74,
+    "files": 1,
+    "same": 0.8378378378378378,
+    "wilson": [
+     0.7375997655871838,
+     0.904730299570778
+    ],
+    "null_mean": 0.6198378378378379,
+    "null_range": [
+     0.5405405405405406,
+     0.7027027027027027
+    ],
+    "analytic_expected": 0.27385077385077383,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "F+G2+N",
+    "n": 2,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.34237195288961925,
+     1.0
+    ],
+    "null_mean": 0.489,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.2948717948717949,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "names_differ_structure_agrees": {
+   "name": "structure agrees, names do not",
+   "n": 5,
+   "files": 1,
+   "same": 0.6,
+   "wilson": [
+    0.23071993220883708,
+    0.8823817688407467
+   ],
+   "null_mean": 0.6099999999999999,
+   "null_range": [
+    0.4,
+    1.0
+   ],
+   "analytic_expected": 0.3128205128205128,
+   "top2": 0.6,
+   "inconclusive": true
+  },
+  "names_agree": {
+   "name": "names agree",
+   "n": 100,
+   "files": 1,
+   "same": 0.84,
+   "wilson": [
+    0.7557955544110557,
+    0.8990479765052628
+   ],
+   "null_mean": 0.6143600000000001,
+   "null_range": [
+    0.55,
+    0.69
+   ],
+   "analytic_expected": 0.27350427350427353,
+   "top2": 0.97,
+   "inconclusive": true
+  },
+  "by_tier": [
+   {
+    "name": "seed",
+    "n": 17,
+    "files": 1,
+    "same": 0.7058823529411765,
+    "wilson": [
+     0.468664666737861,
+     0.8672020613444361
+    ],
+    "null_mean": 0.5051764705882353,
+    "null_range": [
+     0.35294117647058826,
+     0.7058823529411765
+    ],
+    "analytic_expected": 0.23076923076923078,
+    "top2": 0.8823529411764706,
+    "inconclusive": true
+   },
+   {
+    "name": "twin",
+    "n": 0
+   },
+   {
+    "name": "xtwin",
+    "n": 3,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.43849391955098227,
+     1.0
+    ],
+    "null_mean": 0.551,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.24786324786324784,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext1",
+    "n": 55,
+    "files": 1,
+    "same": 0.8181818181818182,
+    "wilson": [
+     0.6966928866143076,
+     0.898124385519693
+    ],
+    "null_mean": 0.6269727272727273,
+    "null_range": [
+     0.5454545454545454,
+     0.7090909090909091
+    ],
+    "analytic_expected": 0.27661227661227655,
+    "top2": 0.9636363636363636,
+    "inconclusive": true
+   },
+   {
+    "name": "ext2",
+    "n": 15,
+    "files": 1,
+    "same": 0.8666666666666667,
+    "wilson": [
+     0.6211750079348376,
+     0.9626395301086407
+    ],
+    "null_mean": 0.6360666666666664,
+    "null_range": [
+     0.4666666666666667,
+     0.8
+    ],
+    "analytic_expected": 0.27464387464387463,
+    "top2": 0.9333333333333333,
+    "inconclusive": true
+   },
+   {
+    "name": "ext3",
+    "n": 0
+   },
+   {
+    "name": "no E12 tier",
+    "n": 15,
+    "files": 1,
+    "same": 0.9333333333333333,
+    "wilson": [
+     0.7018292244757601,
+     0.9881334113938051
+    ],
+    "null_mean": 0.6813666666666666,
+    "null_range": [
+     0.4666666666666667,
+     0.8666666666666667
+    ],
+    "analytic_expected": 0.3276353276353276,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "conflicts": [
+   {
+    "port_fid": 22,
+    "name": "a_Chase",
+    "partner": 10,
+    "fam_port": 9,
+    "fam_choc": 0,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 86,
+    "name": "p_GivePower",
+    "partner": 168,
+    "fam_port": 0,
+    "fam_choc": 6,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 87,
+    "name": "p_TouchSpecialThing",
+    "partner": 169,
+    "fam_port": 0,
+    "fam_choc": 7,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 102,
+    "name": "p_TeleportMove",
+    "partner": 66,
+    "fam_port": 0,
+    "fam_choc": 5,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 104,
+    "name": "pit_CheckThing",
+    "partner": 68,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 116,
+    "name": "p_UseLines",
+    "partner": 80,
+    "fam_port": 3,
+    "fam_choc": 4,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 123,
+    "name": "p_PointOnLineSide",
+    "partner": 87,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 130,
+    "name": "p_SetThingPosition",
+    "partner": 94,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 132,
+    "name": "p_BlockThingsIterator",
+    "partner": 96,
+    "fam_port": 2,
+    "fam_choc": 5,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 135,
+    "name": "p_TraverseIntercepts",
+    "partner": 100,
+    "fam_port": 2,
+    "fam_choc": 0,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 141,
+    "name": "p_XYMovement",
+    "partner": 112,
+    "fam_port": 2,
+    "fam_choc": 7,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 146,
+    "name": "p_RemoveMobj",
+    "partner": 117,
+    "fam_port": 5,
+    "fam_choc": 1,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   }
+  ]
+ },
+ "behaviour_blind|S5": {
+  "rated_pairs": 105,
+  "overall": {
+   "name": "all",
+   "n": 105,
+   "files": 1,
+   "same": 0.8285714285714286,
+   "wilson": [
+    0.7452257441289754,
+    0.8887230401593851
+   ],
+   "null_mean": 0.6138523809523808,
+   "null_range": [
+    0.5428571428571428,
+    0.6857142857142857
+   ],
+   "analytic_expected": 0.27537647537647536,
+   "top2": 0.9523809523809523,
+   "inconclusive": true
+  },
+  "without_hot": {
+   "name": "without hot",
+   "n": 89,
+   "files": 1,
+   "same": 0.8089887640449438,
+   "wilson": [
+    0.7152254054284447,
+    0.8771814466723377
+   ],
+   "null_mean": 0.5958089887640449,
+   "null_range": [
+    0.5168539325842697,
+    0.6741573033707865
+   ],
+   "analytic_expected": 0.264765197349467,
+   "top2": 0.9550561797752809,
+   "inconclusive": true
+  },
+  "by_state": [
+   {
+    "name": "confirmed",
+    "n": 85,
+    "files": 1,
+    "same": 0.8352941176470589,
+    "wilson": [
+     0.7423150301896174,
+     0.8992762963961264
+    ],
+    "null_mean": 0.610205882352941,
+    "null_range": [
+     0.5294117647058824,
+     0.6941176470588235
+    ],
+    "analytic_expected": 0.27269984917043744,
+    "top2": 0.9882352941176471,
+    "inconclusive": true
+   },
+   {
+    "name": "split",
+    "n": 2,
+    "files": 1,
+    "same": 0.5,
+    "wilson": [
+     0.09452865480086614,
+     0.9054713451991339
+    ],
+    "null_mean": 0.207,
+    "null_range": [
+     0.0,
+     0.5
+    ],
+    "analytic_expected": 0.23931623931623933,
+    "top2": 0.5,
+    "inconclusive": true
+   },
+   {
+    "name": "suggested",
+    "n": 18,
+    "files": 1,
+    "same": 0.8333333333333334,
+    "wilson": [
+     0.6077750036164076,
+     0.9416352959953425
+    ],
+    "null_mean": 0.6762777777777778,
+    "null_range": [
+     0.5,
+     0.8333333333333334
+    ],
+    "analytic_expected": 0.292022792022792,
+    "top2": 0.8333333333333334,
+    "inconclusive": true
+   }
+  ],
+  "by_forming": [
+   {
+    "name": "G2",
+    "n": 5,
+    "files": 1,
+    "same": 0.6,
+    "wilson": [
+     0.23071993220883708,
+     0.8823817688407467
+    ],
+    "null_mean": 0.6029,
+    "null_range": [
+     0.4,
+     0.8
+    ],
+    "analytic_expected": 0.3128205128205128,
+    "top2": 0.6,
+    "inconclusive": true
+   },
+   {
+    "name": "N",
+    "n": 11,
+    "files": 1,
+    "same": 0.8181818181818182,
+    "wilson": [
+     0.5230138624217553,
+     0.9486333993289995
+    ],
+    "null_mean": 0.6039545454545454,
+    "null_range": [
+     0.36363636363636365,
+     0.8181818181818182
+    ],
+    "analytic_expected": 0.3061383061383061,
+    "top2": 0.8181818181818182,
+    "inconclusive": true
+   },
+   {
+    "name": "F+N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.652,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.15384615384615385,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "G2+N",
+    "n": 86,
+    "files": 1,
+    "same": 0.8372093023255814,
+    "wilson": [
+     0.745101070539971,
+     0.9004795958773677
+    ],
+    "null_mean": 0.617872093023256,
+    "null_range": [
+     0.5348837209302325,
+     0.6976744186046512
+    ],
+    "analytic_expected": 0.27022460743390975,
+    "top2": 0.9883720930232558,
+    "inconclusive": true
+   },
+   {
+    "name": "F+G2+N",
+    "n": 2,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.34237195288961925,
+     1.0
+    ],
+    "null_mean": 0.50375,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.2948717948717949,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "names_differ_structure_agrees": {
+   "name": "structure agrees, names do not",
+   "n": 5,
+   "files": 1,
+   "same": 0.6,
+   "wilson": [
+    0.23071993220883708,
+    0.8823817688407467
+   ],
+   "null_mean": 0.6029,
+   "null_range": [
+    0.4,
+    0.8
+   ],
+   "analytic_expected": 0.3128205128205128,
+   "top2": 0.6,
+   "inconclusive": true
+  },
+  "names_agree": {
+   "name": "names agree",
+   "n": 100,
+   "files": 1,
+   "same": 0.84,
+   "wilson": [
+    0.7557955544110557,
+    0.8990479765052628
+   ],
+   "null_mean": 0.6144,
+   "null_range": [
+    0.54,
+    0.69
+   ],
+   "analytic_expected": 0.27350427350427353,
+   "top2": 0.97,
+   "inconclusive": true
+  },
+  "by_tier": [
+   {
+    "name": "seed",
+    "n": 17,
+    "files": 1,
+    "same": 0.7058823529411765,
+    "wilson": [
+     0.468664666737861,
+     0.8672020613444361
+    ],
+    "null_mean": 0.5057058823529411,
+    "null_range": [
+     0.35294117647058826,
+     0.6470588235294118
+    ],
+    "analytic_expected": 0.23076923076923078,
+    "top2": 0.8823529411764706,
+    "inconclusive": true
+   },
+   {
+    "name": "twin",
+    "n": 0
+   },
+   {
+    "name": "xtwin",
+    "n": 3,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.43849391955098227,
+     1.0
+    ],
+    "null_mean": 0.5531666666666666,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.24786324786324784,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext1",
+    "n": 55,
+    "files": 1,
+    "same": 0.8181818181818182,
+    "wilson": [
+     0.6966928866143076,
+     0.898124385519693
+    ],
+    "null_mean": 0.6267090909090909,
+    "null_range": [
+     0.5454545454545454,
+     0.7090909090909091
+    ],
+    "analytic_expected": 0.27661227661227655,
+    "top2": 0.9636363636363636,
+    "inconclusive": true
+   },
+   {
+    "name": "ext2",
+    "n": 15,
+    "files": 1,
+    "same": 0.8666666666666667,
+    "wilson": [
+     0.6211750079348376,
+     0.9626395301086407
+    ],
+    "null_mean": 0.6357666666666667,
+    "null_range": [
+     0.5333333333333333,
+     0.8
+    ],
+    "analytic_expected": 0.27464387464387463,
+    "top2": 0.9333333333333333,
+    "inconclusive": true
+   },
+   {
+    "name": "ext3",
+    "n": 0
+   },
+   {
+    "name": "no E12 tier",
+    "n": 15,
+    "files": 1,
+    "same": 0.9333333333333333,
+    "wilson": [
+     0.7018292244757601,
+     0.9881334113938051
+    ],
+    "null_mean": 0.6794999999999999,
+    "null_range": [
+     0.4666666666666667,
+     0.8666666666666667
+    ],
+    "analytic_expected": 0.3276353276353276,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "conflicts": [
+   {
+    "port_fid": 19,
+    "name": "p_LookForPlayers",
+    "partner": 7,
+    "fam_port": 9,
+    "fam_choc": 0,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 22,
+    "name": "a_Chase",
+    "partner": 10,
+    "fam_port": 9,
+    "fam_choc": 0,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 86,
+    "name": "p_GivePower",
+    "partner": 168,
+    "fam_port": 0,
+    "fam_choc": 6,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 87,
+    "name": "p_TouchSpecialThing",
+    "partner": 169,
+    "fam_port": 0,
+    "fam_choc": 7,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 102,
+    "name": "p_TeleportMove",
+    "partner": 66,
+    "fam_port": 0,
+    "fam_choc": 5,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 104,
+    "name": "pit_CheckThing",
+    "partner": 68,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 109,
+    "name": "ptr_SlideTraverse",
+    "partner": 73,
+    "fam_port": 7,
+    "fam_choc": 6,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 116,
+    "name": "p_UseLines",
+    "partner": 80,
+    "fam_port": 3,
+    "fam_choc": 4,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 123,
+    "name": "p_PointOnLineSide",
+    "partner": 87,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 130,
+    "name": "p_SetThingPosition",
+    "partner": 94,
+    "fam_port": 0,
+    "fam_choc": 2,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 132,
+    "name": "p_BlockThingsIterator",
+    "partner": 96,
+    "fam_port": 2,
+    "fam_choc": 5,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 135,
+    "name": "p_TraverseIntercepts",
+    "partner": 100,
+    "fam_port": 2,
+    "fam_choc": 0,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 141,
+    "name": "p_XYMovement",
+    "partner": 112,
+    "fam_port": 2,
+    "fam_choc": 7,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 146,
+    "name": "p_RemoveMobj",
+    "partner": 117,
+    "fam_port": 5,
+    "fam_choc": 1,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   }
+  ]
+ }
+}
