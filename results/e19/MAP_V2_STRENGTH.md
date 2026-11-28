@@ -61,6 +61,7 @@ For functions where at least two families agree on the registered partner: how m
 **Holds in all five views (and both evidence configurations where stated):**
 * For functions where two or more families agree, faint disagreement below the registered bar **never** outweighs the agreement: 0 of 92 to 187 such functions per port and view. (Dissent itself is not absent: for 50% to 75% of functions the registered partner carries some dissent and for 5% to 35% it exceeds 0.3; it is the registered contradictions, not sub-bar dissent, that matter where families agree.)
 * Gore is the most uniform: 216 to 219 of 226 functions are above the null in every view and evidence configuration; prboom-plus is above the null for 68% to 71% of its functions in every view.
+* **`strong-single` is common** (one family agrees and E is above the null): gore 33 to 72 functions, Mocha 59 to 76, managed-doom 37 to 118, prboom-plus 52 to 72, in every view. A single strong channel (typically names or call counts) often clears the independence null on its own, so 'above the null' by itself is not corroboration; it does not mean a second family agrees. Corroboration is the registered family count, not the tier.
 * Few functions are `thin-confirmed` (agreement that barely cleared the null): at most a handful per port in the views where it can be counted; the table gives the cells.
 
 **Depends on the view, so the range is the finding:**
