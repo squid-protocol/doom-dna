@@ -1,0 +1,17 @@
+{
+ "port": "mochadoom",
+ "config": "behaviour_blind",
+ "functions": 244,
+ "grid": {
+  "1,0": 109,
+  "1,1": 106,
+  "2,0": 29
+ },
+ "states": {
+  "suggested": 109,
+  "split": 106,
+  "confirmed": 29
+ },
+ "partner_out_of_scope": 70,
+ "no_partner": 0
+}

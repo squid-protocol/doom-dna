@@ -1,0 +1,17 @@
+{
+ "port": "managed-doom",
+ "config": "behaviour_blind",
+ "functions": 316,
+ "grid": {
+  "1,0": 223,
+  "1,1": 61,
+  "2,0": 32
+ },
+ "states": {
+  "suggested": 223,
+  "split": 61,
+  "confirmed": 32
+ },
+ "partner_out_of_scope": 184,
+ "no_partner": 0
+}

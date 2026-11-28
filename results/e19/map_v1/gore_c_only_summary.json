@@ -1,0 +1,21 @@
+{
+ "port": "gore",
+ "config": "c_only",
+ "functions": 226,
+ "grid": {
+  "1,0": 34,
+  "1,1": 22,
+  "1,2": 5,
+  "2,0": 88,
+  "2,1": 18,
+  "3,0": 59
+ },
+ "states": {
+  "split": 27,
+  "suggested": 34,
+  "confirmed": 147,
+  "confirmed-with-dissent": 18
+ },
+ "partner_out_of_scope": 1,
+ "no_partner": 0
+}

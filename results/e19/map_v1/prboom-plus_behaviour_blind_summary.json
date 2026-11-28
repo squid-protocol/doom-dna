@@ -1,0 +1,17 @@
+{
+ "port": "prboom-plus",
+ "config": "behaviour_blind",
+ "functions": 311,
+ "grid": {
+  "1,0": 140,
+  "1,1": 63,
+  "2,0": 108
+ },
+ "states": {
+  "suggested": 140,
+  "split": 63,
+  "confirmed": 108
+ },
+ "partner_out_of_scope": 68,
+ "no_partner": 0
+}
