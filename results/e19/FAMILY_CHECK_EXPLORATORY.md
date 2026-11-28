@@ -24,3 +24,15 @@ By E12 structure tier (pairs found by structure, whatever the names):
 Structure pairs where the names differ: Mocha 18 pairs, same family 0.17 (chance 0.16); gore 9 pairs, 0.44.
 
 Reading (descriptive): agreement with the family falls with the tier (seed highest, extension hops lower), a confidence ladder seen independently of the structure scores. Structure pairs that disagree with the names are at chance for Mocha, so they are mostly not same-role by this measure (or the families are too coarse to show it); gore's names-differ sample is 9. Limits: 14 coarse families (chance about 0.16); only functions with at least 8 classified lesions (89 and 123 labelled); most structure pairs also agree by name, so the independent test rests on a few pairs; the lesion data also feeds channel L (use as a validation layer, not a vote).
+
+## Robustness re-run after the Amendment 2 reviews (2026-11-28; `measure/exploratory_family_check_robustness.py`)
+Changes: standardisation on chocolate-doom only; classes fitted without the per-demo-family kill-rate columns (intrinsic symptom features only); gore on its 62 kept demos; chance matched on reach tertile of the true partner; with and without hot functions. Name-agree pairs only (structure tiers were not re-run).
+
+| port | variant | name-agree pairs | same family (95% Wilson) | reach-matched chance (range) |
+|---|---|---|---|---|
+| Mocha | fam_ columns kept | 52 | 0.96 (0.87-0.99) | 0.33 (0.21-0.44) |
+| Mocha | intrinsic only | 52 | 0.90 (0.79-0.96) | 0.32 (0.21-0.44) |
+| gore | fam_ columns kept | 97 | 0.90 (0.82-0.94) | 0.33 (0.26-0.41) |
+| gore | intrinsic only | 97 | 0.81 (0.73-0.88) | 0.24 (0.16-0.32) |
+
+Excluding hot functions changes the rates by at most 0.02. The agreement survives removing the reach-linked columns and the pooled standardisation; chance is higher than the uniform 0.16 once matched on reach, as the reviews predicted, and the gap is still large. Exploratory; Mocha and gore only.
