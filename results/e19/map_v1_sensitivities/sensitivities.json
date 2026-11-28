@@ -74,6 +74,21 @@
    "silent": 45
   }
  },
+ "gore|full|S5": {
+  "states": {
+   "split": 10,
+   "confirmed": 174,
+   "suggested": 29,
+   "confirmed-with-dissent": 13
+  },
+  "partner_out_of_scope": 0,
+  "no_partner": 0,
+  "g2": {
+   "contradict": 8,
+   "agree": 173,
+   "silent": 45
+  }
+ },
  "gore|behaviour_blind|S0": {
   "states": {
    "split": 39,
@@ -138,6 +153,20 @@
    "split": 8,
    "confirmed": 163,
    "suggested": 55
+  },
+  "partner_out_of_scope": 0,
+  "no_partner": 0,
+  "g2": {
+   "contradict": 8,
+   "agree": 174,
+   "silent": 44
+  }
+ },
+ "gore|behaviour_blind|S5": {
+  "states": {
+   "split": 8,
+   "confirmed": 164,
+   "suggested": 54
   },
   "partner_out_of_scope": 0,
   "no_partner": 0,
@@ -230,6 +259,23 @@
    "silent": 28
   }
  },
+ "mochadoom|full|S5": {
+  "states": {
+   "split": 101,
+   "suggested": 41,
+   "confirmed-with-dissent": 38,
+   "confirmed": 62,
+   "unsupported": 1,
+   "opposed": 1
+  },
+  "partner_out_of_scope": 0,
+  "no_partner": 0,
+  "g2": {
+   "contradict": 125,
+   "agree": 90,
+   "silent": 29
+  }
+ },
  "mochadoom|behaviour_blind|S0": {
   "states": {
    "suggested": 109,
@@ -302,6 +348,21 @@
   "g2": {
    "agree": 127,
    "contradict": 91,
+   "silent": 26
+  }
+ },
+ "mochadoom|behaviour_blind|S5": {
+  "states": {
+   "suggested": 110,
+   "split": 87,
+   "confirmed": 44,
+   "unsupported": 3
+  },
+  "partner_out_of_scope": 0,
+  "no_partner": 0,
+  "g2": {
+   "agree": 131,
+   "contradict": 87,
    "silent": 26
   }
  },
@@ -387,6 +448,22 @@
    "silent": 49
   }
  },
+ "managed-doom|full|S5": {
+  "states": {
+   "split": 118,
+   "suggested": 84,
+   "unsupported": 4,
+   "confirmed": 96,
+   "confirmed-with-dissent": 14
+  },
+  "partner_out_of_scope": 0,
+  "no_partner": 0,
+  "g2": {
+   "agree": 178,
+   "contradict": 89,
+   "silent": 49
+  }
+ },
  "managed-doom|behaviour_blind|S0": {
   "states": {
    "suggested": 223,
@@ -460,6 +537,21 @@
    "agree": 252,
    "silent": 40,
    "contradict": 24
+  }
+ },
+ "managed-doom|behaviour_blind|S5": {
+  "states": {
+   "suggested": 231,
+   "unsupported": 10,
+   "split": 16,
+   "confirmed": 59
+  },
+  "partner_out_of_scope": 0,
+  "no_partner": 0,
+  "g2": {
+   "agree": 259,
+   "silent": 41,
+   "contradict": 16
   }
  },
  "prboom-plus|full|S0": {
@@ -543,6 +635,21 @@
    "contradict": 40
   }
  },
+ "prboom-plus|full|S5": {
+  "states": {
+   "confirmed": 151,
+   "split": 50,
+   "suggested": 90,
+   "confirmed-with-dissent": 20
+  },
+  "partner_out_of_scope": 0,
+  "no_partner": 0,
+  "g2": {
+   "agree": 215,
+   "silent": 61,
+   "contradict": 35
+  }
+ },
  "prboom-plus|behaviour_blind|S0": {
   "states": {
    "suggested": 140,
@@ -615,6 +722,20 @@
    "agree": 225,
    "silent": 58,
    "contradict": 28
+  }
+ },
+ "prboom-plus|behaviour_blind|S5": {
+  "states": {
+   "confirmed": 126,
+   "suggested": 160,
+   "split": 25
+  },
+  "partner_out_of_scope": 0,
+  "no_partner": 0,
+  "g2": {
+   "agree": 230,
+   "silent": 60,
+   "contradict": 21
   }
  }
 }

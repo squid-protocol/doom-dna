@@ -3,6 +3,7 @@
   S2  out-of-scope ids are not eligible as partners j*(i) (structure may still contradict through them)
   S3  S1 and S2 together
   S4  structure restricted to the in-scope reference pool: G2's best hit and top five are the best of the 230 in-scope functions by the stored coupling sub-matrix (bar and median unchanged)
+  S5  S4 and, for names and fingerprints, an emitted partner outside the in-scope pool is ignored (silent): all static channels judge the same 230 candidates
 Usage (e11 venv): python e19_sensitivities.py <out_dir> [port ...]"""
 import sys, json
 from pathlib import Path
@@ -32,7 +33,9 @@ def partner_in_scope(channels, i):
         if best is None or key < best[0]: best = (key, ev)
     return best[1] if best else None
 def run(d, config, variant):
-    g2mode = {"S0": None, "S1": "silent_oos", "S2": None, "S3": "silent_oos", "S4": "in_scope_only"}[variant]; chs = with_g2(d, config, g2mode)
+    g2mode = {"S0": None, "S1": "silent_oos", "S2": None, "S3": "silent_oos", "S4": "in_scope_only", "S5": "in_scope_only"}[variant]; chs = with_g2(d, config, g2mode)
+    if variant == "S5":
+        chs = [ST.Channel(c.name, c.family, discrete=True, scorable=c.scorable, emitted=(lambda i, c=c: {j for j in c.emitted(i) if j >= 0})) if c.discrete else c for c in chs]
     pick = partner_in_scope if variant in ("S2", "S3") else ST.partner; per = {}; cs = {k: Counter() for k in ("N", "F", "G2", "C", "L")}
     for i in d.pf:
         ev = pick(chs, i); per[i] = (ev, ST.state(chs, i, ev))
@@ -44,7 +47,7 @@ def main():
     for p in ports:
         d = DD.PortData(p)
         for config in ("full", "behaviour_blind"):
-            for v in ("S0", "S1", "S2", "S3", "S4"):
+            for v in ("S0", "S1", "S2", "S3", "S4", "S5"):
                 per, cs = run(d, config, v); sc = Counter(st for _, st in per.values())
                 res[f"{p}|{config}|{v}"] = dict(states=dict(sc), partner_out_of_scope=sum(1 for ev, _ in per.values() if ev is not None and ev.j < 0), no_partner=sum(1 for ev, _ in per.values() if ev is None), g2={k: v_ for k, v_ in cs["G2"].items()})
                 print(p, config, v, dict(sc), "g2", dict(cs["G2"]), flush=True)
