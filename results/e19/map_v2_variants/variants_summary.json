@@ -1,0 +1,1467 @@
+{
+ "gore|full|S0": {
+  "states": {
+   "split": 32,
+   "suggested": 31,
+   "confirmed": 145,
+   "confirmed-with-dissent": 18
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "split": 26,
+   "suggested": 16,
+   "confirmed": 15,
+   "confirmed-with-dissent": 12
+  },
+  "states_without_oos_claim": {
+   "confirmed": 130,
+   "suggested": 15,
+   "confirmed-with-dissent": 6,
+   "split": 6
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 136,
+   "silent": 19,
+   "contradict": 3
+  },
+  "g2_when_forced_fallback": {
+   "contradict": 37,
+   "silent": 31
+  },
+  "g2_contradiction_rival": {
+   "rival_not_visible_or_out_of_scope": 37,
+   "rival_visible_to_behaviour": 3
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "gore|full|S1": {
+  "states": {
+   "suggested": 50,
+   "confirmed": 157,
+   "confirmed-with-dissent": 6,
+   "split": 13
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "suggested": 35,
+   "confirmed": 27,
+   "split": 7
+  },
+  "states_without_oos_claim": {
+   "confirmed": 130,
+   "suggested": 15,
+   "confirmed-with-dissent": 6,
+   "split": 6
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 136,
+   "silent": 19,
+   "contradict": 3
+  },
+  "g2_when_forced_fallback": {
+   "silent": 68
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 3
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "gore|full|S3": {
+  "states": {
+   "suggested": 50,
+   "confirmed": 157,
+   "confirmed-with-dissent": 6,
+   "split": 13
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "suggested": 35,
+   "confirmed": 27,
+   "split": 7
+  },
+  "states_without_oos_claim": {
+   "confirmed": 130,
+   "suggested": 15,
+   "confirmed-with-dissent": 6,
+   "split": 6
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 136,
+   "silent": 19,
+   "contradict": 3
+  },
+  "g2_when_forced_fallback": {
+   "silent": 68
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 3
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "gore|full|S5": {
+  "states": {
+   "split": 10,
+   "confirmed": 174,
+   "suggested": 29,
+   "confirmed-with-dissent": 13
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "split": 7,
+   "confirmed": 44,
+   "suggested": 11,
+   "confirmed-with-dissent": 7
+  },
+  "states_without_oos_claim": {
+   "confirmed": 130,
+   "suggested": 18,
+   "confirmed-with-dissent": 6,
+   "split": 3
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 136,
+   "silent": 22
+  },
+  "g2_when_forced_fallback": {
+   "contradict": 8,
+   "agree": 37,
+   "silent": 23
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 3,
+   "rival_not_visible_or_out_of_scope": 5
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "gore|full|S6": {
+  "states": {
+   "split": 63,
+   "suggested": 16,
+   "confirmed": 142,
+   "confirmed-with-dissent": 5
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "split": 26,
+   "suggested": 7,
+   "confirmed": 35,
+   "confirmed-with-dissent": 1
+  },
+  "states_without_oos_claim": {
+   "split": 37,
+   "suggested": 9,
+   "confirmed": 107,
+   "confirmed-with-dissent": 4
+  },
+  "g2_when_global_top1_in_scope": {
+   "contradict": 36,
+   "silent": 11,
+   "agree": 111
+  },
+  "g2_when_forced_fallback": {
+   "contradict": 24,
+   "silent": 20,
+   "agree": 24
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 60
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "gore|behaviour_blind|S0": {
+  "states": {
+   "split": 39,
+   "suggested": 61,
+   "confirmed": 126
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "split": 36,
+   "suggested": 33
+  },
+  "states_without_oos_claim": {
+   "confirmed": 126,
+   "suggested": 28,
+   "split": 3
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 136,
+   "silent": 19,
+   "contradict": 3
+  },
+  "g2_when_forced_fallback": {
+   "contradict": 36,
+   "silent": 31,
+   "agree": 1
+  },
+  "g2_contradiction_rival": {
+   "rival_not_visible_or_out_of_scope": 36,
+   "rival_visible_to_behaviour": 3
+  },
+  "partners_out_of_scope": 1,
+  "no_partner": 0
+ },
+ "gore|behaviour_blind|S1": {
+  "states": {
+   "suggested": 96,
+   "confirmed": 126,
+   "unsupported": 1,
+   "split": 3
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "suggested": 68,
+   "unsupported": 1
+  },
+  "states_without_oos_claim": {
+   "confirmed": 126,
+   "suggested": 28,
+   "split": 3
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 136,
+   "silent": 19,
+   "contradict": 3
+  },
+  "g2_when_forced_fallback": {
+   "silent": 67
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 3
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 1
+ },
+ "gore|behaviour_blind|S3": {
+  "states": {
+   "suggested": 96,
+   "confirmed": 126,
+   "unsupported": 1,
+   "split": 3
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "suggested": 68,
+   "unsupported": 1
+  },
+  "states_without_oos_claim": {
+   "confirmed": 126,
+   "suggested": 28,
+   "split": 3
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 136,
+   "silent": 19,
+   "contradict": 3
+  },
+  "g2_when_forced_fallback": {
+   "silent": 67
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 3
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 1
+ },
+ "gore|behaviour_blind|S5": {
+  "states": {
+   "split": 8,
+   "confirmed": 164,
+   "suggested": 54
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "split": 8,
+   "confirmed": 38,
+   "suggested": 23
+  },
+  "states_without_oos_claim": {
+   "confirmed": 126,
+   "suggested": 31
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 136,
+   "silent": 22
+  },
+  "g2_when_forced_fallback": {
+   "contradict": 8,
+   "agree": 38,
+   "silent": 22
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 3,
+   "rival_not_visible_or_out_of_scope": 5
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "gore|behaviour_blind|S6": {
+  "states": {
+   "split": 60,
+   "suggested": 39,
+   "confirmed": 127
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "split": 24,
+   "suggested": 20,
+   "confirmed": 25
+  },
+  "states_without_oos_claim": {
+   "split": 36,
+   "suggested": 19,
+   "confirmed": 102
+  },
+  "g2_when_global_top1_in_scope": {
+   "contradict": 35,
+   "silent": 11,
+   "agree": 112
+  },
+  "g2_when_forced_fallback": {
+   "contradict": 24,
+   "agree": 25,
+   "silent": 19
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 59
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "gore|report": {
+  "port": "gore",
+  "instrumented_total": 226,
+  "joined": 226,
+  "unjoined": 0,
+  "out_of_scope_share": {
+   "N": 0.0,
+   "F": 0.004424778761061947,
+   "G2": 0.3008849557522124
+  },
+  "any_out_of_scope_claim": 0.3053097345132743
+ },
+ "mochadoom|full|S0": {
+  "states": {
+   "split": 109,
+   "suggested": 41,
+   "confirmed-with-dissent": 47,
+   "confirmed": 47
+  },
+  "unjoined": 14,
+  "states_with_oos_claim": {
+   "split": 80,
+   "suggested": 33,
+   "confirmed-with-dissent": 32,
+   "confirmed": 8
+  },
+  "states_without_oos_claim": {
+   "split": 29,
+   "confirmed-with-dissent": 15,
+   "confirmed": 39,
+   "suggested": 8
+  },
+  "g2_when_global_top1_in_scope": {
+   "contradict": 36,
+   "agree": 44,
+   "silent": 11
+  },
+  "g2_when_forced_fallback": {
+   "contradict": 109,
+   "agree": 31,
+   "silent": 13
+  },
+  "g2_contradiction_rival": {
+   "rival_not_visible_or_out_of_scope": 123,
+   "rival_visible_to_behaviour": 22
+  },
+  "partners_out_of_scope": 35,
+  "no_partner": 0
+ },
+ "mochadoom|full|S1": {
+  "states": {
+   "suggested": 80,
+   "split": 39,
+   "unsupported": 29,
+   "confirmed": 79,
+   "confirmed-with-dissent": 15,
+   "opposed": 2
+  },
+  "unjoined": 14,
+  "states_with_oos_claim": {
+   "suggested": 72,
+   "unsupported": 29,
+   "confirmed": 40,
+   "opposed": 2,
+   "split": 10
+  },
+  "states_without_oos_claim": {
+   "split": 29,
+   "confirmed-with-dissent": 15,
+   "confirmed": 39,
+   "suggested": 8
+  },
+  "g2_when_global_top1_in_scope": {
+   "contradict": 36,
+   "agree": 44,
+   "silent": 11
+  },
+  "g2_when_forced_fallback": {
+   "silent": 133
+  },
+  "g2_contradiction_rival": {
+   "rival_not_visible_or_out_of_scope": 14,
+   "rival_visible_to_behaviour": 22
+  },
+  "partners_out_of_scope": 4,
+  "no_partner": 20
+ },
+ "mochadoom|full|S3": {
+  "states": {
+   "suggested": 80,
+   "split": 38,
+   "unsupported": 29,
+   "confirmed": 79,
+   "confirmed-with-dissent": 15,
+   "opposed": 3
+  },
+  "unjoined": 14,
+  "states_with_oos_claim": {
+   "suggested": 72,
+   "unsupported": 29,
+   "confirmed": 40,
+   "opposed": 3,
+   "split": 9
+  },
+  "states_without_oos_claim": {
+   "split": 29,
+   "confirmed-with-dissent": 15,
+   "confirmed": 39,
+   "suggested": 8
+  },
+  "g2_when_global_top1_in_scope": {
+   "contradict": 36,
+   "agree": 44,
+   "silent": 11
+  },
+  "g2_when_forced_fallback": {
+   "silent": 133
+  },
+  "g2_contradiction_rival": {
+   "rival_not_visible_or_out_of_scope": 14,
+   "rival_visible_to_behaviour": 22
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 20
+ },
+ "mochadoom|full|S5": {
+  "states": {
+   "split": 102,
+   "suggested": 40,
+   "confirmed-with-dissent": 38,
+   "confirmed": 62,
+   "unsupported": 1,
+   "opposed": 1
+  },
+  "unjoined": 14,
+  "states_with_oos_claim": {
+   "split": 73,
+   "suggested": 32,
+   "confirmed-with-dissent": 24,
+   "confirmed": 22,
+   "unsupported": 1,
+   "opposed": 1
+  },
+  "states_without_oos_claim": {
+   "split": 29,
+   "confirmed-with-dissent": 14,
+   "confirmed": 40,
+   "suggested": 8
+  },
+  "g2_when_global_top1_in_scope": {
+   "contradict": 33,
+   "agree": 46,
+   "silent": 12
+  },
+  "g2_when_forced_fallback": {
+   "contradict": 78,
+   "agree": 59,
+   "silent": 16
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 75,
+   "rival_not_visible_or_out_of_scope": 36
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "mochadoom|full|S6": {
+  "states": {
+   "split": 113,
+   "suggested": 33,
+   "confirmed": 63,
+   "confirmed-with-dissent": 33,
+   "unsupported": 1,
+   "opposed": 1
+  },
+  "unjoined": 14,
+  "states_with_oos_claim": {
+   "split": 79,
+   "suggested": 28,
+   "confirmed": 23,
+   "confirmed-with-dissent": 21,
+   "unsupported": 1,
+   "opposed": 1
+  },
+  "states_without_oos_claim": {
+   "split": 34,
+   "confirmed-with-dissent": 12,
+   "confirmed": 40,
+   "suggested": 5
+  },
+  "g2_when_global_top1_in_scope": {
+   "contradict": 39,
+   "agree": 44,
+   "silent": 8
+  },
+  "g2_when_forced_fallback": {
+   "contradict": 76,
+   "agree": 58,
+   "silent": 19
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 115
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "mochadoom|behaviour_blind|S0": {
+  "states": {
+   "suggested": 109,
+   "split": 106,
+   "confirmed": 29
+  },
+  "unjoined": 14,
+  "states_with_oos_claim": {
+   "suggested": 79,
+   "split": 74
+  },
+  "states_without_oos_claim": {
+   "suggested": 30,
+   "split": 32,
+   "confirmed": 29
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 49,
+   "contradict": 32,
+   "silent": 10
+  },
+  "g2_when_forced_fallback": {
+   "agree": 66,
+   "contradict": 74,
+   "silent": 13
+  },
+  "g2_contradiction_rival": {
+   "rival_not_visible_or_out_of_scope": 85,
+   "rival_visible_to_behaviour": 21
+  },
+  "partners_out_of_scope": 70,
+  "no_partner": 0
+ },
+ "mochadoom|behaviour_blind|S1": {
+  "states": {
+   "unsupported": 66,
+   "suggested": 117,
+   "split": 32,
+   "confirmed": 29
+  },
+  "unjoined": 14,
+  "states_with_oos_claim": {
+   "unsupported": 66,
+   "suggested": 87
+  },
+  "states_without_oos_claim": {
+   "suggested": 30,
+   "split": 32,
+   "confirmed": 29
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 49,
+   "contradict": 32,
+   "silent": 10
+  },
+  "g2_when_forced_fallback": {
+   "silent": 87
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 21,
+   "rival_not_visible_or_out_of_scope": 11
+  },
+  "partners_out_of_scope": 4,
+  "no_partner": 66
+ },
+ "mochadoom|behaviour_blind|S3": {
+  "states": {
+   "unsupported": 70,
+   "suggested": 113,
+   "split": 32,
+   "confirmed": 29
+  },
+  "unjoined": 14,
+  "states_with_oos_claim": {
+   "unsupported": 70,
+   "suggested": 83
+  },
+  "states_without_oos_claim": {
+   "suggested": 30,
+   "split": 32,
+   "confirmed": 29
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 49,
+   "contradict": 32,
+   "silent": 10
+  },
+  "g2_when_forced_fallback": {
+   "silent": 83
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 21,
+   "rival_not_visible_or_out_of_scope": 11
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 70
+ },
+ "mochadoom|behaviour_blind|S5": {
+  "states": {
+   "suggested": 110,
+   "split": 87,
+   "confirmed": 44,
+   "unsupported": 3
+  },
+  "unjoined": 14,
+  "states_with_oos_claim": {
+   "suggested": 78,
+   "split": 57,
+   "confirmed": 15,
+   "unsupported": 3
+  },
+  "states_without_oos_claim": {
+   "suggested": 32,
+   "split": 30,
+   "confirmed": 29
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 49,
+   "contradict": 30,
+   "silent": 12
+  },
+  "g2_when_forced_fallback": {
+   "agree": 82,
+   "contradict": 57,
+   "silent": 14
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 62,
+   "rival_not_visible_or_out_of_scope": 25
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "mochadoom|behaviour_blind|S6": {
+  "states": {
+   "suggested": 109,
+   "split": 93,
+   "confirmed": 39,
+   "unsupported": 3
+  },
+  "unjoined": 14,
+  "states_with_oos_claim": {
+   "suggested": 81,
+   "split": 57,
+   "confirmed": 12,
+   "unsupported": 3
+  },
+  "states_without_oos_claim": {
+   "suggested": 28,
+   "split": 36,
+   "confirmed": 27
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 47,
+   "contradict": 36,
+   "silent": 8
+  },
+  "g2_when_forced_fallback": {
+   "agree": 79,
+   "contradict": 57,
+   "silent": 17
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 93
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "mochadoom|report": {
+  "port": "mochadoom",
+  "instrumented_total": 258,
+  "joined": 244,
+  "unjoined": 14,
+  "out_of_scope_share": {
+   "N": 0.01639344262295082,
+   "F": 0.0,
+   "G2": 0.6270491803278688
+  },
+  "any_out_of_scope_claim": 0.6270491803278688
+ },
+ "managed-doom|full|S0": {
+  "states": {
+   "split": 136,
+   "suggested": 88,
+   "confirmed": 50,
+   "confirmed-with-dissent": 42
+  },
+  "unjoined": 16,
+  "states_with_oos_claim": {
+   "split": 118,
+   "suggested": 80,
+   "confirmed-with-dissent": 37,
+   "confirmed": 15
+  },
+  "states_without_oos_claim": {
+   "confirmed": 35,
+   "split": 18,
+   "confirmed-with-dissent": 5,
+   "suggested": 8
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 60,
+   "contradict": 4,
+   "silent": 5
+  },
+  "g2_when_forced_fallback": {
+   "contradict": 148,
+   "agree": 71,
+   "silent": 28
+  },
+  "g2_contradiction_rival": {
+   "rival_not_visible_or_out_of_scope": 148,
+   "rival_visible_to_behaviour": 4
+  },
+  "partners_out_of_scope": 80,
+  "no_partner": 0
+ },
+ "managed-doom|full|S1": {
+  "states": {
+   "suggested": 122,
+   "unsupported": 63,
+   "opposed": 7,
+   "split": 33,
+   "confirmed": 86,
+   "confirmed-with-dissent": 5
+  },
+  "unjoined": 16,
+  "states_with_oos_claim": {
+   "suggested": 114,
+   "unsupported": 63,
+   "opposed": 7,
+   "split": 15,
+   "confirmed": 51
+  },
+  "states_without_oos_claim": {
+   "confirmed": 35,
+   "split": 18,
+   "confirmed-with-dissent": 5,
+   "suggested": 8
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 60,
+   "contradict": 4,
+   "silent": 5
+  },
+  "g2_when_forced_fallback": {
+   "silent": 189
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 4
+  },
+  "partners_out_of_scope": 10,
+  "no_partner": 58
+ },
+ "managed-doom|full|S3": {
+  "states": {
+   "suggested": 118,
+   "unsupported": 66,
+   "opposed": 8,
+   "split": 33,
+   "confirmed": 86,
+   "confirmed-with-dissent": 5
+  },
+  "unjoined": 16,
+  "states_with_oos_claim": {
+   "suggested": 110,
+   "unsupported": 66,
+   "opposed": 8,
+   "split": 15,
+   "confirmed": 51
+  },
+  "states_without_oos_claim": {
+   "confirmed": 35,
+   "split": 18,
+   "confirmed-with-dissent": 5,
+   "suggested": 8
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 60,
+   "contradict": 4,
+   "silent": 5
+  },
+  "g2_when_forced_fallback": {
+   "silent": 186
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 4
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 61
+ },
+ "managed-doom|full|S5": {
+  "states": {
+   "split": 124,
+   "suggested": 81,
+   "unsupported": 1,
+   "confirmed": 96,
+   "confirmed-with-dissent": 14
+  },
+  "unjoined": 16,
+  "states_with_oos_claim": {
+   "split": 106,
+   "suggested": 73,
+   "unsupported": 1,
+   "confirmed": 59,
+   "confirmed-with-dissent": 11
+  },
+  "states_without_oos_claim": {
+   "confirmed": 37,
+   "split": 18,
+   "confirmed-with-dissent": 3,
+   "suggested": 8
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 60,
+   "contradict": 2,
+   "silent": 7
+  },
+  "g2_when_forced_fallback": {
+   "agree": 181,
+   "silent": 32,
+   "contradict": 34
+  },
+  "g2_contradiction_rival": {
+   "rival_not_visible_or_out_of_scope": 11,
+   "rival_visible_to_behaviour": 25
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "managed-doom|full|S6": {
+  "states": {
+   "split": 141,
+   "suggested": 73,
+   "unsupported": 4,
+   "confirmed": 89,
+   "confirmed-with-dissent": 9
+  },
+  "unjoined": 16,
+  "states_with_oos_claim": {
+   "split": 114,
+   "suggested": 68,
+   "unsupported": 4,
+   "confirmed": 56,
+   "confirmed-with-dissent": 8
+  },
+  "states_without_oos_claim": {
+   "confirmed": 33,
+   "split": 27,
+   "confirmed-with-dissent": 1,
+   "suggested": 5
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 53,
+   "contradict": 12,
+   "silent": 4
+  },
+  "g2_when_forced_fallback": {
+   "agree": 177,
+   "silent": 32,
+   "contradict": 38
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 50
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "managed-doom|behaviour_blind|S0": {
+  "states": {
+   "suggested": 223,
+   "split": 61,
+   "confirmed": 32
+  },
+  "unjoined": 16,
+  "states_with_oos_claim": {
+   "suggested": 191,
+   "split": 58,
+   "confirmed": 1
+  },
+  "states_without_oos_claim": {
+   "suggested": 32,
+   "confirmed": 31,
+   "split": 3
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 61,
+   "contradict": 3,
+   "silent": 5
+  },
+  "g2_when_forced_fallback": {
+   "agree": 175,
+   "contradict": 53,
+   "silent": 19
+  },
+  "g2_contradiction_rival": {
+   "rival_not_visible_or_out_of_scope": 53,
+   "rival_visible_to_behaviour": 3
+  },
+  "partners_out_of_scope": 184,
+  "no_partner": 0
+ },
+ "managed-doom|behaviour_blind|S1": {
+  "states": {
+   "unsupported": 174,
+   "suggested": 107,
+   "confirmed": 31,
+   "split": 4
+  },
+  "unjoined": 16,
+  "states_with_oos_claim": {
+   "unsupported": 174,
+   "suggested": 75,
+   "split": 1
+  },
+  "states_without_oos_claim": {
+   "suggested": 32,
+   "confirmed": 31,
+   "split": 3
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 61,
+   "contradict": 3,
+   "silent": 5
+  },
+  "g2_when_forced_fallback": {
+   "silent": 77
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 3
+  },
+  "partners_out_of_scope": 13,
+  "no_partner": 170
+ },
+ "managed-doom|behaviour_blind|S3": {
+  "states": {
+   "unsupported": 184,
+   "suggested": 97,
+   "confirmed": 31,
+   "split": 4
+  },
+  "unjoined": 16,
+  "states_with_oos_claim": {
+   "unsupported": 184,
+   "suggested": 65,
+   "split": 1
+  },
+  "states_without_oos_claim": {
+   "suggested": 32,
+   "confirmed": 31,
+   "split": 3
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 61,
+   "contradict": 3,
+   "silent": 5
+  },
+  "g2_when_forced_fallback": {
+   "silent": 65
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 3
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 182
+ },
+ "managed-doom|behaviour_blind|S5": {
+  "states": {
+   "suggested": 235,
+   "unsupported": 6,
+   "split": 16,
+   "confirmed": 59
+  },
+  "unjoined": 16,
+  "states_with_oos_claim": {
+   "suggested": 201,
+   "unsupported": 6,
+   "split": 15,
+   "confirmed": 28
+  },
+  "states_without_oos_claim": {
+   "suggested": 34,
+   "confirmed": 31,
+   "split": 1
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 60,
+   "contradict": 2,
+   "silent": 7
+  },
+  "g2_when_forced_fallback": {
+   "agree": 203,
+   "silent": 30,
+   "contradict": 14
+  },
+  "g2_contradiction_rival": {
+   "rival_not_visible_or_out_of_scope": 6,
+   "rival_visible_to_behaviour": 10
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "managed-doom|behaviour_blind|S6": {
+  "states": {
+   "suggested": 225,
+   "unsupported": 10,
+   "split": 31,
+   "confirmed": 50
+  },
+  "unjoined": 16,
+  "states_with_oos_claim": {
+   "suggested": 194,
+   "unsupported": 10,
+   "split": 21,
+   "confirmed": 25
+  },
+  "states_without_oos_claim": {
+   "suggested": 31,
+   "confirmed": 25,
+   "split": 10
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 53,
+   "contradict": 12,
+   "silent": 4
+  },
+  "g2_when_forced_fallback": {
+   "agree": 197,
+   "silent": 31,
+   "contradict": 19
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 31
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "managed-doom|report": {
+  "port": "managed-doom",
+  "instrumented_total": 332,
+  "joined": 316,
+  "unjoined": 16,
+  "out_of_scope_share": {
+   "N": 0.028481012658227847,
+   "F": 0.028481012658227847,
+   "G2": 0.7816455696202531
+  },
+  "any_out_of_scope_claim": 0.7911392405063291
+ },
+ "prboom-plus|full|S0": {
+  "states": {
+   "confirmed": 129,
+   "confirmed-with-dissent": 33,
+   "split": 71,
+   "suggested": 78
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "confirmed": 10,
+   "confirmed-with-dissent": 18,
+   "split": 51,
+   "suggested": 42
+  },
+  "states_without_oos_claim": {
+   "confirmed": 119,
+   "split": 20,
+   "suggested": 36,
+   "confirmed-with-dissent": 15
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 150,
+   "contradict": 16,
+   "silent": 33
+  },
+  "g2_when_forced_fallback": {
+   "silent": 15,
+   "contradict": 51,
+   "agree": 46
+  },
+  "g2_contradiction_rival": {
+   "rival_not_visible_or_out_of_scope": 53,
+   "rival_visible_to_behaviour": 14
+  },
+  "partners_out_of_scope": 52,
+  "no_partner": 0
+ },
+ "prboom-plus|full|S1": {
+  "states": {
+   "confirmed": 145,
+   "opposed": 7,
+   "unsupported": 37,
+   "suggested": 78,
+   "split": 29,
+   "confirmed-with-dissent": 15
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "confirmed": 26,
+   "opposed": 7,
+   "unsupported": 37,
+   "suggested": 42,
+   "split": 9
+  },
+  "states_without_oos_claim": {
+   "confirmed": 119,
+   "split": 20,
+   "suggested": 36,
+   "confirmed-with-dissent": 15
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 150,
+   "contradict": 16,
+   "silent": 33
+  },
+  "g2_when_forced_fallback": {
+   "silent": 80
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 14,
+   "rival_not_visible_or_out_of_scope": 2
+  },
+  "partners_out_of_scope": 8,
+  "no_partner": 32
+ },
+ "prboom-plus|full|S3": {
+  "states": {
+   "confirmed": 145,
+   "opposed": 7,
+   "unsupported": 41,
+   "split": 29,
+   "suggested": 74,
+   "confirmed-with-dissent": 15
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "confirmed": 26,
+   "opposed": 7,
+   "unsupported": 41,
+   "suggested": 38,
+   "split": 9
+  },
+  "states_without_oos_claim": {
+   "confirmed": 119,
+   "split": 20,
+   "suggested": 36,
+   "confirmed-with-dissent": 15
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 152,
+   "contradict": 14,
+   "silent": 33
+  },
+  "g2_when_forced_fallback": {
+   "silent": 76
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 12,
+   "rival_not_visible_or_out_of_scope": 2
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 36
+ },
+ "prboom-plus|full|S5": {
+  "states": {
+   "confirmed": 151,
+   "split": 50,
+   "suggested": 90,
+   "confirmed-with-dissent": 19,
+   "unsupported": 1
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "confirmed": 30,
+   "split": 33,
+   "suggested": 50,
+   "confirmed-with-dissent": 7,
+   "unsupported": 1
+  },
+  "states_without_oos_claim": {
+   "confirmed": 121,
+   "split": 17,
+   "suggested": 40,
+   "confirmed-with-dissent": 12
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 148,
+   "contradict": 9,
+   "silent": 42
+  },
+  "g2_when_forced_fallback": {
+   "agree": 67,
+   "silent": 22,
+   "contradict": 23
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 23,
+   "rival_not_visible_or_out_of_scope": 9
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "prboom-plus|full|S6": {
+  "states": {
+   "confirmed": 140,
+   "split": 92,
+   "suggested": 69,
+   "confirmed-with-dissent": 8,
+   "unsupported": 1,
+   "opposed": 1
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "confirmed": 26,
+   "split": 45,
+   "suggested": 45,
+   "confirmed-with-dissent": 4,
+   "unsupported": 1
+  },
+  "states_without_oos_claim": {
+   "confirmed": 114,
+   "split": 47,
+   "suggested": 24,
+   "confirmed-with-dissent": 4,
+   "opposed": 1
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 132,
+   "contradict": 45,
+   "silent": 22
+  },
+  "g2_when_forced_fallback": {
+   "agree": 63,
+   "silent": 19,
+   "contradict": 30
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 75
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "prboom-plus|behaviour_blind|S0": {
+  "states": {
+   "suggested": 140,
+   "split": 63,
+   "confirmed": 108
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "suggested": 71,
+   "split": 48,
+   "confirmed": 2
+  },
+  "states_without_oos_claim": {
+   "confirmed": 106,
+   "suggested": 69,
+   "split": 15
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 151,
+   "contradict": 16,
+   "silent": 32
+  },
+  "g2_when_forced_fallback": {
+   "silent": 12,
+   "contradict": 38,
+   "agree": 62
+  },
+  "g2_contradiction_rival": {
+   "rival_not_visible_or_out_of_scope": 40,
+   "rival_visible_to_behaviour": 14
+  },
+  "partners_out_of_scope": 68,
+  "no_partner": 0
+ },
+ "prboom-plus|behaviour_blind|S1": {
+  "states": {
+   "suggested": 125,
+   "unsupported": 60,
+   "confirmed": 106,
+   "split": 20
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "suggested": 56,
+   "unsupported": 60,
+   "split": 5
+  },
+  "states_without_oos_claim": {
+   "confirmed": 106,
+   "suggested": 69,
+   "split": 15
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 151,
+   "contradict": 16,
+   "silent": 32
+  },
+  "g2_when_forced_fallback": {
+   "silent": 57
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 14,
+   "rival_not_visible_or_out_of_scope": 2
+  },
+  "partners_out_of_scope": 10,
+  "no_partner": 55
+ },
+ "prboom-plus|behaviour_blind|S3": {
+  "states": {
+   "suggested": 119,
+   "unsupported": 66,
+   "confirmed": 106,
+   "split": 20
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "suggested": 50,
+   "unsupported": 66,
+   "split": 5
+  },
+  "states_without_oos_claim": {
+   "confirmed": 106,
+   "suggested": 69,
+   "split": 15
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 153,
+   "contradict": 14,
+   "silent": 32
+  },
+  "g2_when_forced_fallback": {
+   "silent": 51
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 12,
+   "rival_not_visible_or_out_of_scope": 2
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 61
+ },
+ "prboom-plus|behaviour_blind|S5": {
+  "states": {
+   "confirmed": 125,
+   "suggested": 157,
+   "split": 25,
+   "unsupported": 4
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "confirmed": 21,
+   "suggested": 80,
+   "unsupported": 4,
+   "split": 16
+  },
+  "states_without_oos_claim": {
+   "confirmed": 104,
+   "suggested": 77,
+   "split": 9
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 148,
+   "contradict": 9,
+   "silent": 42
+  },
+  "g2_when_forced_fallback": {
+   "agree": 77,
+   "silent": 23,
+   "contradict": 12
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 16,
+   "rival_not_visible_or_out_of_scope": 5
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "prboom-plus|behaviour_blind|S6": {
+  "states": {
+   "confirmed": 106,
+   "suggested": 133,
+   "split": 67,
+   "unsupported": 5
+  },
+  "unjoined": 0,
+  "states_with_oos_claim": {
+   "confirmed": 15,
+   "suggested": 75,
+   "unsupported": 4,
+   "split": 27
+  },
+  "states_without_oos_claim": {
+   "confirmed": 91,
+   "suggested": 58,
+   "split": 40,
+   "unsupported": 1
+  },
+  "g2_when_global_top1_in_scope": {
+   "agree": 132,
+   "contradict": 44,
+   "silent": 23
+  },
+  "g2_when_forced_fallback": {
+   "agree": 73,
+   "silent": 20,
+   "contradict": 19
+  },
+  "g2_contradiction_rival": {
+   "rival_visible_to_behaviour": 63
+  },
+  "partners_out_of_scope": 0,
+  "no_partner": 0
+ },
+ "prboom-plus|report": {
+  "port": "prboom-plus",
+  "instrumented_total": 311,
+  "joined": 311,
+  "unjoined": 0,
+  "out_of_scope_share": {
+   "N": 0.0,
+   "F": 0.05466237942122187,
+   "G2": 0.36012861736334406
+  },
+  "any_out_of_scope_claim": 0.3890675241157556
+ }
+}

@@ -1,0 +1,317 @@
+port_fid,name,size,reach,partner,a,c,state,oos_N,oos_F,oos_G2,channel_states
+0,AutoMap,50,77,,,,unsupported,0,0,1,
+1,Update,66,77,,,,unsupported,0,0,1,
+2,DoEvent,130,0,,,,unsupported,0,0,1,
+3,Open,4,0,,,,unsupported,0,0,1,
+4,Close,10,0,,,,unsupported,0,0,1,
+5,ToggleCheat,8,0,,,,unsupported,0,0,1,
+6,Clear,5,77,,,,unsupported,0,0,1,
+7,AddPoint,20,77,,,,unsupported,0,0,1,
+16,Clear,8,2,,,,unsupported,0,0,1,
+17,CeilingMove,4,1,,,,unsupported,0,0,1,
+18,Run,133,1,,,,unsupported,0,0,1,
+19,Cheat,7,77,,,,unsupported,0,0,1,
+20,DoEvent,13,0,,,,unsupported,0,0,1,
+21,CheckBuffer,44,0,,,,unsupported,0,0,1,
+22,GiveWeapons,31,0,,,,unsupported,0,0,1,
+23,FullAmmo,8,0,,,,unsupported,0,0,1,
+24,FullAmmoAndKeys,12,0,,,,unsupported,0,0,1,
+25,GodMode,16,0,,,,unsupported,0,0,1,
+26,NoClip,14,0,,,,unsupported,0,0,1,
+27,FullMap,4,0,,,,unsupported,0,0,1,
+28,ShowPowerUpList,5,0,,,,unsupported,0,0,1,
+29,DoPowerUp,24,0,,,,unsupported,0,0,1,
+30,ToggleInvulnerability,13,0,,,,unsupported,0,0,1,
+31,ToggleStrength,13,0,,,,unsupported,0,0,1,
+32,ToggleInvisibility,15,0,,,,unsupported,0,0,1,
+33,ToggleIronFeet,13,0,,,,unsupported,0,0,1,
+34,ToggleAllMap,13,0,,,,unsupported,0,0,1,
+35,ToggleInfrared,13,0,,,,unsupported,0,0,1,
+36,GiveChainsaw,6,0,,,,unsupported,0,0,1,
+37,KillMonsters,18,0,,,,unsupported,0,0,1,
+38,ChangeLevel,28,0,,,,unsupported,0,0,1,
+39,ChangeMusic,31,0,,,,unsupported,1,0,1,
+40,CheatInfo,6,77,,,,unsupported,0,0,1,
+41,MakeFrom,7,77,,,,unsupported,0,0,1,
+42,FireFlicker,4,13,218,1,0,suggested,0,0,1,"{""F"": ""unscorable"", ""G2"": ""silent"", ""N"": ""agree""}"
+43,Run,20,13,218,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+44,FloorMove,4,17,,,,unsupported,0,0,1,
+45,Run,50,17,,,,unsupported,0,0,1,
+46,GlowingLight,4,70,,,,unsupported,0,0,1,
+47,Run,25,70,,,,unsupported,0,0,1,
+48,Hitscan,7,77,,,,unsupported,0,0,1,
+49,AimTraverse,111,65,75,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+50,ShootTraverse,160,65,76,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+51,AimLineAttack,30,65,77,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+52,LineAttack,17,65,78,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+53,SpawnPuff,21,65,121,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+54,SpawnBlood,24,56,122,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+57,ItemPickup,4,77,189,1,0,suggested,0,0,0,"{""F"": ""unscorable"", ""G2"": ""agree"", ""N"": ""silent""}"
+58,GiveAmmo,103,68,163,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+59,GiveWeapon,64,32,164,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+60,GiveHealth,17,42,146,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+61,GiveArmor,15,17,166,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+62,GiveCard,10,4,167,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+63,GivePower,44,7,168,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+64,TouchSpecialThing,421,75,169,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+65,LightFlash,4,63,220,1,0,suggested,0,0,1,"{""F"": ""unscorable"", ""G2"": ""silent"", ""N"": ""agree""}"
+66,Run,18,63,218,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+67,LightingChange,4,77,189,1,0,suggested,0,0,0,"{""F"": ""unscorable"", ""G2"": ""agree"", ""N"": ""silent""}"
+68,SpawnFireFlicker,15,13,219,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+69,SpawnLightFlash,17,63,221,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+70,SpawnStrobeFlash,29,51,223,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+71,SpawnGlowingLight,13,70,228,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+72,FindMinSurroundingLight,20,75,199,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+73,GetNextSector,14,75,,,,unsupported,0,0,1,
+74,MapCollision,4,77,189,1,0,suggested,0,0,0,"{""F"": ""unscorable"", ""G2"": ""agree"", ""N"": ""silent""}"
+75,LineOpening,34,77,92,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+76,MapInteraction,6,77,,,,unsupported,0,0,1,
+77,InitUse,4,77,,,,unsupported,0,0,1,
+78,UseTraverse,30,74,79,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+79,UseLines,15,77,80,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+80,UseSpecialLine,458,67,211,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+81,CrossSpecialLine,452,63,200,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+82,ShootSpecialLine,45,58,201,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+83,Mobj,4,77,,,,unsupported,0,0,1,
+84,Run,76,77,,,,unsupported,0,0,1,
+85,SetState,30,77,,,,unsupported,0,0,1,
+86,GetTics,20,77,,,,unsupported,0,0,1,
+87,NightmareRespawn,65,11,114,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+88,UpdateFrameInterpolationInfo,7,77,,,,unsupported,0,0,1,
+89,DisableFrameInterpolationForOneFrame,4,10,,,,unsupported,0,0,1,
+90,GetInterpolatedX,11,0,,,,unsupported,0,0,1,
+91,GetInterpolatedY,11,0,,,,unsupported,0,0,1,
+92,GetInterpolatedZ,11,0,,,,unsupported,0,0,1,
+93,MobjInfo,49,77,,,,unsupported,0,0,1,
+94,MobjStateDef,21,77,,,,unsupported,0,0,1,
+95,MonsterBehavior,8,77,,,,unsupported,0,0,1,
+96,LookForPlayers,60,65,7,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+97,Look,66,65,,,,unsupported,0,0,1,
+98,Move,70,61,4,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+99,TryWalk,11,61,5,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+100,NewChaseDir,147,61,6,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+101,CheckMeleeRange,23,47,2,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+102,CheckMissileRange,80,59,3,1,1,split,0,0,0,"{""F"": ""silent"", ""G2"": ""contradict"", ""N"": ""agree""}"
+103,Chase,124,61,10,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+104,Pain,7,58,,,,unsupported,0,0,1,
+105,Scream,36,52,,,,unsupported,0,0,1,
+106,XScream,4,12,,,,unsupported,0,0,1,
+107,Fall,5,55,46,1,0,suggested,0,0,0,"{""F"": ""unscorable"", ""G2"": ""agree"", ""N"": ""silent""}"
+108,FaceTarget,20,58,,,,unsupported,0,0,1,
+109,PosAttack,20,45,,,,unsupported,0,0,1,
+110,SPosAttack,24,33,,,,unsupported,0,0,1,
+111,CPosAttack,20,9,,,,unsupported,0,0,1,
+112,CPosRefire,17,9,,,,unsupported,0,0,1,
+113,TroopAttack,22,38,,,,unsupported,0,0,1,
+114,SargAttack,15,18,,,,unsupported,0,0,1,
+115,HeadAttack,20,8,,,,unsupported,0,0,1,
+116,BruisAttack,20,9,,,,unsupported,0,0,1,
+117,SkullAttack,30,9,,,,unsupported,0,0,1,
+118,FatRaise,6,5,,,,unsupported,0,0,1,
+119,FatAttack1,17,5,,,,unsupported,0,0,1,
+120,FatAttack2,17,5,,,,unsupported,0,1,1,
+121,FatAttack3,20,4,,,,unsupported,0,0,1,
+122,BspiAttack,12,5,,,,unsupported,0,0,1,
+123,SpidRefire,17,7,,,,unsupported,0,0,1,
+124,CyberAttack,11,2,,,,unsupported,0,0,1,
+125,Explode,4,18,,,,unsupported,0,0,1,
+126,Metal,6,6,,,,unsupported,0,0,1,
+127,BabyMetal,6,7,,,,unsupported,0,0,1,
+128,Hoof,6,4,,,,unsupported,0,0,1,
+129,InitVile,4,77,,,,unsupported,0,0,1,
+130,VileCheck,49,9,27,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+131,VileChase,48,9,,,,unsupported,0,0,1,
+132,VileStart,4,5,,,,unsupported,0,0,1,
+133,StartFire,6,0,,,,unsupported,0,0,1,
+134,FireCrackle,6,4,,,,unsupported,0,0,1,
+135,Fire,26,5,,,,unsupported,0,0,1,
+136,VileTarget,20,5,,,,unsupported,0,0,1,
+137,VileAttack,31,4,,,,unsupported,0,0,1,
+138,SkelMissile,21,7,,,,unsupported,0,0,1,
+139,Tracer,83,7,,,,unsupported,0,0,1,
+140,SkelWhoosh,11,4,,,,unsupported,0,0,1,
+141,SkelFist,16,4,,,,unsupported,0,0,1,
+142,PainShootSkull,44,2,40,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+143,PainAttack,11,2,,,,unsupported,0,0,1,
+144,PainDie,8,0,,,,unsupported,0,0,1,
+145,InitBossDeath,5,77,,,,unsupported,0,0,1,
+146,BossDeath,173,1,,,,unsupported,0,0,1,
+147,KeenDie,24,0,,,,unsupported,0,0,1,
+148,InitBrain,7,77,,,,unsupported,0,0,1,
+149,BrainAwake,24,1,135,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+150,BrainPain,4,0,,,,unsupported,0,0,1,
+151,BrainScream,21,0,,,,unsupported,0,0,1,
+152,BrainExplode,17,0,,,,unsupported,0,0,1,
+153,BrainDie,4,0,,,,unsupported,0,0,1,
+154,BrainSpit,26,0,,,,unsupported,0,0,1,
+155,SpawnSound,5,0,,,,unsupported,0,0,1,
+156,SpawnFly,86,0,10,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+157,PathTraversal,16,77,194,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+158,AddLineIntercepts,50,77,97,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+159,AddThingIntercepts,55,65,99,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+160,InterceptVector,15,77,,,,unsupported,0,0,1,
+161,TraverseIntercepts,36,77,100,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+162,Platform,4,27,,,,unsupported,0,0,1,
+163,Run,88,27,,,,unsupported,0,0,1,
+164,PlayerBehavior,4,77,189,1,0,suggested,0,0,0,"{""F"": ""unscorable"", ""G2"": ""agree"", ""N"": ""silent""}"
+165,PlayerThink,180,77,6,0,0,unsupported,0,0,1,"{""F"": ""agree"", ""G2"": ""silent"", ""N"": ""contradict""}"
+166,MovePlayer,25,77,129,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+167,CalcHeight,68,77,128,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+168,Thrust,5,77,127,1,0,suggested,0,0,1,"{""F"": ""unscorable"", ""G2"": ""silent"", ""N"": ""agree""}"
+169,PlayerInSpecialSector,73,34,202,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+170,DeathThink,56,54,130,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+171,SetupPlayerSprites,12,77,161,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+172,BringUpWeapon,19,77,134,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+173,SetPlayerSprite,40,77,,,,unsupported,0,0,1,
+174,MovePlayerSprites,28,77,,,,unsupported,0,0,1,
+175,DropWeapon,7,54,137,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+176,PlayerScream,13,34,,,,unsupported,0,1,1,
+177,Clear,7,77,,,,unsupported,0,0,1,
+178,SectorAction,6,77,,,,unsupported,0,0,1,
+179,InitSectorChange,4,77,,,,unsupported,0,0,1,
+180,ThingHeightClip,33,62,71,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+181,CrushThing,56,62,,,,unsupported,0,0,1,
+182,ChangeSector,19,62,,,,unsupported,0,0,1,
+183,MovePlane,145,62,178,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+184,GetNextSector,14,61,192,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+185,FindLowestFloorSurrounding,22,30,193,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+186,FindHighestFloorSurrounding,22,9,194,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+187,FindLowestCeilingSurrounding,22,53,196,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+188,FindHighestCeilingSurrounding,22,0,197,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+189,FindSectorFromLineTag,14,42,198,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+190,DoLocalDoor,160,46,175,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+191,DoDoor,79,17,174,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+192,DoLockedDoor,61,1,173,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+193,FindNextHighestFloor,47,3,195,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+194,DoPlatform,107,27,183,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+195,ActivateInStasis,13,1,214,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+196,StopPlatform,14,0,187,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+197,AddActivePlatform,14,27,198,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+198,RemoveActivePlatform,15,24,185,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+199,DoFloor,175,16,180,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+200,BuildStairs,104,0,181,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+201,DoCeiling,79,1,183,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+202,AddActiveCeiling,12,1,184,1,0,suggested,0,1,0,"{""F"": ""contradict"", ""G2"": ""agree"", ""N"": ""agree""}"
+203,RemoveActiveCeiling,13,0,185,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+204,CheckActiveCeiling,17,0,,,,unsupported,0,0,1,
+205,ActivateInStasisCeiling,13,1,186,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+206,CeilingCrushStop,19,0,187,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+207,Teleport,106,10,229,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+208,TurnTagLightsOff,30,0,225,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+209,LightTurnOn,32,0,226,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+210,StartLightStrobing,17,0,224,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+211,DoDonut,76,1,205,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+212,SpawnDoorCloseIn30,15,0,176,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+213,SpawnDoorRaiseIn5Mins,18,0,177,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+214,Specials,24,77,,,,unsupported,0,0,1,
+217,ChangeSwitchTexture,68,15,210,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+218,StartButton,26,2,209,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+219,Update,67,77,,,,unsupported,0,0,1,
+220,StatusBar,19,77,,,,unsupported,0,0,1,
+221,Reset,14,77,,,,unsupported,0,0,1,
+222,Update,5,77,133,1,0,suggested,0,0,0,"{""F"": ""unscorable"", ""G2"": ""agree"", ""N"": ""silent""}"
+223,UpdateFace,164,77,,,,unsupported,0,0,1,
+224,CalcPainOffset,15,77,,,,unsupported,1,1,1,
+225,StrobeFlash,4,51,222,1,0,suggested,0,0,1,"{""F"": ""unscorable"", ""G2"": ""silent"", ""N"": ""agree""}"
+226,Run,18,51,,,,unsupported,0,1,1,
+227,ThingAllocation,8,77,,,,unsupported,0,0,1,
+228,InitSpawnMapThing,5,77,,,,unsupported,0,0,1,
+229,SpawnMapThing,135,77,120,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+230,SpawnPlayer,62,77,119,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+231,SpawnMobj,54,77,116,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+232,RemoveMobj,29,77,117,1,0,suggested,0,1,0,"{""F"": ""contradict"", ""G2"": ""agree"", ""N"": ""agree""}"
+233,GetMissileSpeed,19,41,,,,unsupported,0,0,1,
+234,CheckMissileSpawn,18,41,123,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+235,SpawnMissile,49,41,125,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+236,SpawnPlayerMissile,45,5,126,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+237,InitMultiPlayerRespawn,5,77,,,,unsupported,0,0,1,
+238,CheckSpot,88,26,,,,unsupported,1,0,1,
+239,DeathMatchSpawnPlayer,23,26,,,,unsupported,1,0,1,
+240,InitRespawnSpecials,7,77,,,,unsupported,0,0,1,
+241,RespawnSpecials,58,77,118,1,1,split,0,0,0,"{""F"": ""silent"", ""G2"": ""contradict"", ""N"": ""agree""}"
+242,ThingInteraction,6,77,,,,unsupported,0,0,1,
+243,KillMobj,94,57,170,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+244,DamageMobj,150,60,171,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+245,ExplodeMissile,20,41,111,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+246,InitRadiusAttack,4,77,,,,unsupported,0,0,1,
+247,DoRadiusAttack,38,21,,,,unsupported,0,0,1,
+248,RadiusAttack,23,22,,,,unsupported,0,0,1,
+249,ThingMovement,8,77,,,,unsupported,0,0,1,
+250,InitThingMovement,7,77,,,,unsupported,0,0,1,
+251,SetThingPosition,51,77,94,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+252,UnsetThingPosition,47,77,93,1,1,split,0,0,0,"{""F"": ""silent"", ""G2"": ""contradict"", ""N"": ""agree""}"
+253,CheckLine,77,77,67,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+254,CheckThing,101,77,68,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+255,CheckPosition,77,77,69,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+256,TryMove,76,77,70,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+257,XYMovement,143,77,112,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+258,ZMovement,119,75,113,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+259,InitSlideMovement,4,77,,,,unsupported,0,0,1,
+260,HitSlideLine,36,77,72,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+261,SlideTraverse,59,77,73,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+262,SlideMove,110,77,74,0,0,unsupported,0,1,1,"{""F"": ""contradict"", ""G2"": ""silent"", ""N"": ""agree""}"
+263,StairStep,7,77,,,,unsupported,0,0,1,
+264,InitTeleportMovement,4,77,,,,unsupported,0,0,1,
+265,StompThing,32,7,65,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+266,TeleportMove,57,10,66,2,0,confirmed,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""agree""}"
+267,Thinker,3,77,,,,unsupported,0,0,1,
+268,Run,3,0,,,,unsupported,0,0,1,
+269,UpdateFrameInterpolationInfo,3,77,,,,unsupported,0,0,1,
+270,Thinkers,6,77,,,,unsupported,0,0,1,
+271,InitThinkers,5,77,,,,unsupported,1,0,1,
+272,Add,7,77,,,,unsupported,0,0,1,
+273,Remove,4,77,,,,unsupported,1,0,1,
+274,Run,21,77,,,,unsupported,0,0,1,
+275,UpdateFrameInterpolationInfo,9,77,,,,unsupported,0,0,1,
+277,GetEnumerator,4,77,,,,unsupported,0,0,1,
+278,ThinkerEnumerator,5,77,,,,unsupported,0,0,1,
+279,MoveNext,15,77,,,,unsupported,0,0,1,
+281,Dispose,3,77,,,,unsupported,0,0,1,
+282,VerticalDoor,4,51,,,,unsupported,0,0,1,
+283,Run,143,51,,,,unsupported,0,0,1,
+284,VisibilityCheck,8,77,,,,unsupported,0,0,1,
+285,InterceptVector,15,65,,,,unsupported,0,0,1,
+286,CrossSubsector,125,65,107,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+287,CrossBspNode,40,65,108,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+288,CheckSight,30,65,109,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+289,WeaponBehavior,4,77,189,1,0,suggested,0,0,0,"{""F"": ""unscorable"", ""G2"": ""agree"", ""N"": ""silent""}"
+290,Light0,4,65,,,,unsupported,0,0,1,
+291,WeaponReady,52,77,,,,unsupported,0,0,1,
+292,CheckAmmo,89,65,135,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+293,RecursiveSound,54,65,0,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+294,NoiseAlert,8,65,1,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+295,FireWeapon,14,65,136,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+296,Lower,34,65,139,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+297,Raise,16,77,,,,unsupported,0,0,1,
+298,Punch,29,64,,,,unsupported,0,0,1,
+299,Saw,55,4,202,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+300,ReFire,17,65,,,,unsupported,0,0,1,
+301,BulletSlope,20,65,150,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+302,GunShot,15,65,151,1,0,suggested,0,0,1,"{""F"": ""silent"", ""G2"": ""silent"", ""N"": ""agree""}"
+303,FirePistol,17,65,,,,unsupported,0,0,1,
+304,Light1,4,65,,,,unsupported,0,0,1,
+305,FireShotgun,20,18,134,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+306,Light2,4,22,,,,unsupported,0,0,1,
+307,FireCGun,23,3,,,,unsupported,0,0,1,
+308,FireShotgun2,31,4,,,,unsupported,0,0,1,
+309,CheckReload,4,4,,,,unsupported,0,0,1,
+310,OpenShotgun2,4,4,,,,unsupported,0,0,1,
+311,LoadShotgun2,4,4,,,,unsupported,0,0,1,
+312,CloseShotgun2,5,4,,,,unsupported,0,0,1,
+313,GunFlash,9,4,,,,unsupported,0,0,1,
+314,FireMissile,6,4,,,,unsupported,0,0,1,
+315,FirePlasma,11,2,,,,unsupported,0,0,1,
+316,A_BFGsound,4,1,,,,unsupported,0,0,1,
+317,FireBFG,6,1,,,,unsupported,0,0,1,
+318,BFGSpray,37,1,118,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+319,WeaponInfo,15,77,,,,unsupported,0,0,1,
+320,World,75,77,125,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+321,Update,53,77,207,1,0,suggested,0,0,0,"{""F"": ""silent"", ""G2"": ""agree"", ""N"": ""silent""}"
+322,LoadThings,36,77,,,,unsupported,1,1,1,
+323,ExitLevel,5,1,,,,unsupported,1,0,1,
+324,SecretExitLevel,5,1,,,,unsupported,1,0,1,
+327,StopSound,4,77,,,,unsupported,0,0,1,
+328,GetNewValidCount,5,77,,,,unsupported,0,0,1,
+329,DoEvent,39,0,,,,unsupported,0,0,1,
+330,ChangeDisplayPlayer,9,0,,,,unsupported,0,0,1,
+331,SubstNullMobj,15,65,196,1,1,split,0,1,0,"{""F"": ""contradict"", ""G2"": ""agree"", ""N"": ""contradict""}"
