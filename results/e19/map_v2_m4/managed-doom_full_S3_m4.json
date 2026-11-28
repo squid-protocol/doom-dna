@@ -1,0 +1,19 @@
+{
+ "port": "managed-doom",
+ "config": "full",
+ "variant": "S3",
+ "functions": 316,
+ "eligible_pairs": 146,
+ "form_A_mean": 0.40515684847876626,
+ "form_B_mean": 0.7348028273809524,
+ "null_form_A_mean": 0.007072524896979421,
+ "null_form_A_range": [
+  NaN,
+  NaN
+ ],
+ "null_form_B_mean": 0.012801782349717858,
+ "share_windows_above_null_A": 0.6666666666666666,
+ "combined_outcome": "combined breakdown at rank 221 of 316 (70% of the list)",
+ "window": 32,
+ "draws": 200
+}

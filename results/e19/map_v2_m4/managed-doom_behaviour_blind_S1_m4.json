@@ -1,0 +1,19 @@
+{
+ "port": "managed-doom",
+ "config": "behaviour_blind",
+ "variant": "S1",
+ "functions": 316,
+ "eligible_pairs": 103,
+ "form_A_mean": 0.3560652939293716,
+ "form_B_mean": 0.8627976190476192,
+ "null_form_A_mean": 0.007283682749541376,
+ "null_form_A_range": [
+  NaN,
+  NaN
+ ],
+ "null_form_B_mean": 0.017925904284267772,
+ "share_windows_above_null_A": 0.4631578947368421,
+ "combined_outcome": "combined breakdown at rank 163 of 316 (52% of the list)",
+ "window": 32,
+ "draws": 200
+}
