@@ -6,3 +6,12 @@
 | gore | 996 | 7.88e-05 | 6.42e-05 | 704 | 166 | 0.215 | 1.127 |
 | managed-doom | 1285 | 3.87e-05 | 3.78e-05 | 180 | 239 | 0.000 | 0.891 |
 | prboom-plus | 2430 | 3.68e-05 | 3.28e-05 | 695 | 192 | 0.000 | 1.075 |
+
+## F (fingerprints) and L (lesions) added (2026-11-28)
+
+| port | F0: port functions | F0 median rank-1 distance | F0 decoy median | F1c: functions | F1c real | F1c decoy | L: port functions usable | L median rank-1 D | L scrambled-null median |
+|---|---|---|---|---|---|---|---|---|---|
+| mochadoom | 1751 | 0.355 | 0.379 | 1751 | 0.105 | 0.122 | 112 | 0.067 | 0.125 |
+| gore | 812 | 0.356 | 0.345 | 812 | 0.087 | 0.110 | 140 | 0.076 | 0.129 |
+| managed-doom | 947 | 0.312 | 0.327 | 947 | 0.095 | 0.116 | 136 | 0.047 | 0.125 |
+| prboom-plus | 2044 | 0.183 | 0.243 | 2044 | 0.074 | 0.111 | 160 | 0.084 | 0.134 |
