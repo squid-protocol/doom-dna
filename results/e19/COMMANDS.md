@@ -8,6 +8,7 @@ Reference for every run: `chocolate-doom` (scan `doom-e7-work/scans/704cb35f0/ch
 | C call counts | `measure/e19_channel_c.py` | `python measure/e19_channel_c.py <port> <out> --draws 200` | done for all four |
 | F fingerprints F0 and F1c (distance-graded, decoy null, K = 25 seeds 0..24) | `measure/e19_channel_f.py` | `python measure/e19_channel_f.py <port> <out> --k 25` | done for all four |
 | L lesion distance D (top-5 + scrambled-signature null) | `measure/e19_channel_l.py` | `python measure/e19_channel_l.py <port> <out> --draws 100` | done for all four (gore on the 62 demos kept by the E17 wrapper) |
+| pairwise null for the registered agree bar (G2, C, L) | `measure/e19_pair_null.py` | `python measure/e19_pair_null.py <port> <out>` then `... <port> <out> --lesion` | done for all four (20,000 random cross-port pairs per port and channel, seed 190, with sizes and reach for matching) |
 | S, X (descriptive sub-columns) | cached E12 matches in `doom-e7-work/gene-view/<port>__chocolate-doom.json` | read, not recomputed | available |
 
 ## Clarification of Amendment 1 section B (null implementation; dated 2026-11-28, no result read)
@@ -26,5 +27,8 @@ Permuting reference labels cannot change the rank-r scores of a fixed score matr
 * F: all 4 of E12's cached gore F0 twins are the rank-1 candidate. Real versus decoy median rank-1 distance (see `CHANNELS_SUMMARY.md`): F0 clearly below the decoy only for prboom-plus (0.183 vs 0.243), marginally for managed-doom and Mocha, not for gore (0.356 vs 0.345); F1c below the decoy for all four.
 * L: gore rank-1 candidate has the matching name for 56% of port functions (74% in the top 5; counts functions with no partner too), consistent with the E17 gore analysis; real D is far below the scrambled null on every port.
 
+## Direction of the agree bar
+Higher is closer for the G2 coupling (bar = 95th percentile of the pairwise null), lower is closer for the C and L distances (bar = 5th percentile). Per-port medians and tails are in `CHANNELS_SUMMARY.md`.
+
 ## Still to do before any map is built
-The identifier-normalised fingerprint run for M8 (a re-scan with identifiers normalised; scanner lens setting to be committed here); stratum definitions for the strengths; applying the 230-function instrumented-scope filter; then the amendment's computations. Nothing in E19 has been scored.
+The map analysis code (written, tested on synthetic data and frozen in a commit before it is run on real channels); the identifier-normalised fingerprint run for M8 (a re-scan with identifiers normalised; scanner lens setting to be committed here); stratum definitions for the strengths; applying the 230-function instrumented-scope filter; then the amendment's computations. Nothing in E19 has been scored.

@@ -15,3 +15,20 @@
 | gore | 812 | 0.356 | 0.345 | 812 | 0.087 | 0.110 | 140 | 0.076 | 0.129 |
 | managed-doom | 947 | 0.312 | 0.327 | 947 | 0.095 | 0.116 | 136 | 0.047 | 0.125 |
 | prboom-plus | 2044 | 0.183 | 0.243 | 2044 | 0.074 | 0.111 | 160 | 0.084 | 0.134 |
+
+## Pairwise nulls for the registered 'agrees' bar (20,000 random cross-port pairs per port and channel, seed 190)
+
+| port | channel | pairs | median score | 5th percentile | 95th percentile |
+|---|---|---|---|---|---|
+| mochadoom | G2 | 20000 | 4.36e-10 | 2.67e-16 | 6.21e-07 |
+| mochadoom | C | 20000 | 3.74 | 0.699 | 9.52 |
+| mochadoom | L | 20000 | 0.402 | 0.146 | 1 |
+| gore | G2 | 20000 | 1.04e-10 | 1.76e-17 | 1.28e-06 |
+| gore | C | 20000 | 3.64 | 0.617 | 9.3 |
+| gore | L | 20000 | 0.42 | 0.156 | 1 |
+| managed-doom | G2 | 20000 | 1.62e-10 | 1.13e-16 | 1.19e-06 |
+| managed-doom | C | 20000 | 3.46 | 0.586 | 9.26 |
+| managed-doom | L | 20000 | 0.397 | 0.147 | 1 |
+| prboom-plus | G2 | 20000 | 4.47e-11 | 1.8e-17 | 4e-07 |
+| prboom-plus | C | 20000 | 3.58 | 0.532 | 9.21 |
+| prboom-plus | L | 20000 | 0.408 | 0.16 | 1 |
