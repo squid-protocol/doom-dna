@@ -1,0 +1,969 @@
+{
+ "script": "demo/harness/e20/confirmatory_hosts.py",
+ "rule": "E20 step (iii), part 1: the CONFIRMATORY HOST LIST, defined deterministically (our code; no outcome of any kind, no partner proposal is read).\nAmendment 2 v2, step (iii) + E20 v2 owner rule. Chain, with counts at each step:\n  A. chocolate-doom screened scope (230 functions in the 16 simulation files)\n  B. minus E15-inert, minus reached by < 5 of the 77 demos, minus any instrumented callee not entered by >= 1 demo  -> the 'eligible' set frozen by draw_feasibility.py\n     (read from results/e20/feasibility_functions.json['eligible'], which that script wrote before any build; hot functions allowed)\n  C. minus the 20 feasibility hosts (feasibility_functions.json['draw'])\n  D. minus hosts that have an identical-text prboom-plus function (the E15 A3 'identical' list, screen/pb_identical_functions.json; the 48 near-identical are NOT excluded)",
+ "counts": {
+  "scope": 230,
+  "inert": 23,
+  "eligible_after_B": 150,
+  "dropped_in_B": {
+   "not_parsed": 0,
+   "inert": 23,
+   "reach_lt5": 53,
+   "callee_inactive": 4
+  },
+  "after_minus_feasibility_20": 130,
+  "identical_text_hosts_removed": 12,
+  "confirmatory_hosts": 118,
+  "near_identical_hosts_kept": 37,
+  "feasibility_hosts_also_identical": 1,
+  "files": 15,
+  "hot": 12,
+  "usable_e15": 104
+ },
+ "hosts": [
+  {
+   "name": "A_BruisAttack",
+   "file": "p_enemy",
+   "size": 319,
+   "reach": 9,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_CPosRefire",
+   "file": "p_enemy",
+   "size": 274,
+   "reach": 9,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_FaceTarget",
+   "file": "p_enemy",
+   "size": 278,
+   "reach": 58,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_FatAttack1",
+   "file": "p_enemy",
+   "size": 478,
+   "reach": 5,
+   "hot": true,
+   "usable": false
+  },
+  {
+   "name": "A_FatAttack2",
+   "file": "p_enemy",
+   "size": 490,
+   "reach": 5,
+   "hot": true,
+   "usable": false
+  },
+  {
+   "name": "A_Fire",
+   "file": "p_enemy",
+   "size": 518,
+   "reach": 5,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_FireShotgun",
+   "file": "p_pspr",
+   "size": 357,
+   "reach": 18,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_HeadAttack",
+   "file": "p_enemy",
+   "size": 309,
+   "reach": 8,
+   "hot": true,
+   "usable": false
+  },
+  {
+   "name": "A_Look",
+   "file": "p_enemy",
+   "size": 1002,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_Lower",
+   "file": "p_pspr",
+   "size": 577,
+   "reach": 65,
+   "hot": true,
+   "usable": false
+  },
+  {
+   "name": "A_Punch",
+   "file": "p_pspr",
+   "size": 567,
+   "reach": 64,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_Raise",
+   "file": "p_pspr",
+   "size": 325,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_ReFire",
+   "file": "p_pspr",
+   "size": 323,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_SPosAttack",
+   "file": "p_enemy",
+   "size": 438,
+   "reach": 33,
+   "hot": true,
+   "usable": false
+  },
+  {
+   "name": "A_SargAttack",
+   "file": "p_enemy",
+   "size": 403,
+   "reach": 18,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_Scream",
+   "file": "p_enemy",
+   "size": 546,
+   "reach": 52,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_SkelMissile",
+   "file": "p_enemy",
+   "size": 326,
+   "reach": 7,
+   "hot": true,
+   "usable": false
+  },
+  {
+   "name": "A_SpidRefire",
+   "file": "p_enemy",
+   "size": 274,
+   "reach": 7,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_Tracer",
+   "file": "p_enemy",
+   "size": 1456,
+   "reach": 7,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_TroopAttack",
+   "file": "p_enemy",
+   "size": 343,
+   "reach": 38,
+   "hot": true,
+   "usable": false
+  },
+  {
+   "name": "A_VileChase",
+   "file": "p_enemy",
+   "size": 1371,
+   "reach": 9,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_VileTarget",
+   "file": "p_enemy",
+   "size": 294,
+   "reach": 5,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "A_WeaponReady",
+   "file": "p_pspr",
+   "size": 1310,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "DecreaseAmmo",
+   "file": "p_pspr",
+   "size": 158,
+   "reach": 65,
+   "hot": false,
+   "usable": false
+  },
+  {
+   "name": "EV_DoFloor",
+   "file": "p_floor",
+   "size": 4495,
+   "reach": 16,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "EV_DoPlat",
+   "file": "p_plats",
+   "size": 2578,
+   "reach": 27,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "EV_Teleport",
+   "file": "p_telept",
+   "size": 1961,
+   "reach": 10,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "EV_VerticalDoor",
+   "file": "p_doors",
+   "size": 4330,
+   "reach": 46,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "PIT_AddLineIntercepts",
+   "file": "p_maputl",
+   "size": 1061,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "PIT_AddThingIntercepts",
+   "file": "p_maputl",
+   "size": 1147,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "PIT_ChangeSector",
+   "file": "p_map",
+   "size": 972,
+   "reach": 62,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "PIT_CheckThing",
+   "file": "p_map",
+   "size": 2320,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "PIT_RadiusAttack",
+   "file": "p_map",
+   "size": 674,
+   "reach": 21,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "PIT_VileCheck",
+   "file": "p_enemy",
+   "size": 774,
+   "reach": 9,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "PTR_AimTraverse",
+   "file": "p_map",
+   "size": 1865,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "PTR_ShootTraverse",
+   "file": "p_map",
+   "size": 3219,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "PTR_SlideTraverse",
+   "file": "p_map",
+   "size": 968,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "PTR_UseTraverse",
+   "file": "p_map",
+   "size": 549,
+   "reach": 74,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_AddActivePlat",
+   "file": "p_plats",
+   "size": 178,
+   "reach": 27,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_AimLineAttack",
+   "file": "p_map",
+   "size": 673,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_AproxDistance",
+   "file": "p_maputl",
+   "size": 105,
+   "reach": 73,
+   "hot": true,
+   "usable": false
+  },
+  {
+   "name": "P_BlockLinesIterator",
+   "file": "p_maputl",
+   "size": 502,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_BlockThingsIterator",
+   "file": "p_maputl",
+   "size": 396,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_BoxOnLineSide",
+   "file": "p_maputl",
+   "size": 752,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_BringUpWeapon",
+   "file": "p_pspr",
+   "size": 413,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_BulletSlope",
+   "file": "p_pspr",
+   "size": 354,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_ChangeSector",
+   "file": "p_map",
+   "size": 362,
+   "reach": 62,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_ChangeSwitchTexture",
+   "file": "p_switch",
+   "size": 1197,
+   "reach": 15,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_CheckAmmo",
+   "file": "p_pspr",
+   "size": 1853,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_CheckMeleeRange",
+   "file": "p_enemy",
+   "size": 455,
+   "reach": 47,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_CheckMissileRange",
+   "file": "p_enemy",
+   "size": 1092,
+   "reach": 59,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_CheckMissileSpawn",
+   "file": "p_mobj",
+   "size": 314,
+   "reach": 41,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_CheckPosition",
+   "file": "p_map",
+   "size": 1859,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_CheckSight",
+   "file": "p_sight",
+   "size": 1199,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_CrossBSPNode",
+   "file": "p_sight",
+   "size": 758,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_CrossSubsector",
+   "file": "p_sight",
+   "size": 2643,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_DamageMobj",
+   "file": "p_inter",
+   "size": 3209,
+   "reach": 60,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_DeathThink",
+   "file": "p_user",
+   "size": 1027,
+   "reach": 54,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_ExplodeMissile",
+   "file": "p_mobj",
+   "size": 273,
+   "reach": 41,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_FindHighestFloorSurrounding",
+   "file": "p_spec",
+   "size": 323,
+   "reach": 9,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_FindLowestCeilingSurrounding",
+   "file": "p_spec",
+   "size": 323,
+   "reach": 53,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_FireWeapon",
+   "file": "p_pspr",
+   "size": 266,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_GiveAmmo",
+   "file": "p_inter",
+   "size": 1648,
+   "reach": 68,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_GiveArmor",
+   "file": "p_inter",
+   "size": 204,
+   "reach": 17,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_GiveBody",
+   "file": "p_inter",
+   "size": 210,
+   "reach": 42,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_GiveWeapon",
+   "file": "p_inter",
+   "size": 1066,
+   "reach": 32,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_GunShot",
+   "file": "p_pspr",
+   "size": 215,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_HitSlideLine",
+   "file": "p_map",
+   "size": 945,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_InitPicAnims",
+   "file": "p_spec",
+   "size": 969,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_InterceptVector",
+   "file": "p_maputl",
+   "size": 1018,
+   "reach": 77,
+   "hot": false,
+   "usable": false
+  },
+  {
+   "name": "P_InterceptVector2",
+   "file": "p_sight",
+   "size": 353,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_KillMobj",
+   "file": "p_inter",
+   "size": 1980,
+   "reach": 57,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_LineOpening",
+   "file": "p_maputl",
+   "size": 589,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_LookForPlayers",
+   "file": "p_enemy",
+   "size": 950,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_MakeDivline",
+   "file": "p_maputl",
+   "size": 91,
+   "reach": 77,
+   "hot": true,
+   "usable": false
+  },
+  {
+   "name": "P_MobjThinker",
+   "file": "p_mobj",
+   "size": 1107,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_Move",
+   "file": "p_enemy",
+   "size": 1202,
+   "reach": 61,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_MovePlayer",
+   "file": "p_user",
+   "size": 583,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_MovePsprites",
+   "file": "p_pspr",
+   "size": 541,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_NewChaseDir",
+   "file": "p_enemy",
+   "size": 2104,
+   "reach": 61,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_NoiseAlert",
+   "file": "p_enemy",
+   "size": 101,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_PathTraverse",
+   "file": "p_maputl",
+   "size": 2662,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_PlayerInSpecialSector",
+   "file": "p_spec",
+   "size": 1181,
+   "reach": 34,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_PlayerThink",
+   "file": "p_user",
+   "size": 3330,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_PointOnDivlineSide",
+   "file": "p_maputl",
+   "size": 701,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_PointOnLineSide",
+   "file": "p_maputl",
+   "size": 520,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_RadiusAttack",
+   "file": "p_map",
+   "size": 544,
+   "reach": 22,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_RecursiveSound",
+   "file": "p_enemy",
+   "size": 844,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_RemoveMobj",
+   "file": "p_mobj",
+   "size": 564,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_SetMobjState",
+   "file": "p_mobj",
+   "size": 605,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_SetPsprite",
+   "file": "p_pspr",
+   "size": 664,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_SetThingPosition",
+   "file": "p_maputl",
+   "size": 1055,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_ShootSpecialLine",
+   "file": "p_spec",
+   "size": 598,
+   "reach": 58,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_SlideMove",
+   "file": "p_map",
+   "size": 2077,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_SpawnBlood",
+   "file": "p_mobj",
+   "size": 315,
+   "reach": 56,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_SpawnLightFlash",
+   "file": "p_lights",
+   "size": 506,
+   "reach": 63,
+   "hot": true,
+   "usable": false
+  },
+  {
+   "name": "P_SpawnMapThing",
+   "file": "p_mobj",
+   "size": 2375,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_SpawnMissile",
+   "file": "p_mobj",
+   "size": 811,
+   "reach": 41,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_SpawnPlayer",
+   "file": "p_mobj",
+   "size": 1238,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_SpawnPlayerMissile",
+   "file": "p_mobj",
+   "size": 977,
+   "reach": 5,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_SpawnPuff",
+   "file": "p_mobj",
+   "size": 298,
+   "reach": 65,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_SpawnStrobeFlash",
+   "file": "p_lights",
+   "size": 625,
+   "reach": 51,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_TeleportMove",
+   "file": "p_map",
+   "size": 1512,
+   "reach": 10,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_ThingHeightClip",
+   "file": "p_map",
+   "size": 621,
+   "reach": 62,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_Thrust",
+   "file": "p_user",
+   "size": 155,
+   "reach": 77,
+   "hot": true,
+   "usable": false
+  },
+  {
+   "name": "P_TraverseIntercepts",
+   "file": "p_maputl",
+   "size": 830,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_TryMove",
+   "file": "p_map",
+   "size": 1476,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_TryWalk",
+   "file": "p_enemy",
+   "size": 112,
+   "reach": 61,
+   "hot": true,
+   "usable": false
+  },
+  {
+   "name": "P_UnsetThingPosition",
+   "file": "p_maputl",
+   "size": 865,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_UpdateSpecials",
+   "file": "p_spec",
+   "size": 1456,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_UseLines",
+   "file": "p_map",
+   "size": 392,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_XYMovement",
+   "file": "p_mobj",
+   "size": 2609,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "P_ZMovement",
+   "file": "p_mobj",
+   "size": 3375,
+   "reach": 75,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "T_FireFlicker",
+   "file": "p_lights",
+   "size": 288,
+   "reach": 13,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "T_MovePlane",
+   "file": "p_floor",
+   "size": 2793,
+   "reach": 62,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "T_PlatRaise",
+   "file": "p_plats",
+   "size": 1601,
+   "reach": 27,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "T_VerticalDoor",
+   "file": "p_doors",
+   "size": 2392,
+   "reach": 51,
+   "hot": false,
+   "usable": true
+  },
+  {
+   "name": "getNextSector",
+   "file": "p_spec",
+   "size": 150,
+   "reach": 77,
+   "hot": false,
+   "usable": true
+  }
+ ]
+}
