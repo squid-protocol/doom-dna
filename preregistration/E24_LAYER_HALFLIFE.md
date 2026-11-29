@@ -1,92 +1,178 @@
-# DOOM-E24 (DRAFT v1, 2026-11-29): layer half-life, E8 with every identity layer
+# DOOM-E24: layer half-life, E8 with every identity layer
 
-**Status: DRAFT, unregistered.** It needs two independent design reviews and a dated reconciliation before registration. No E24 quantity is computed before registration.
-* **Builds on:** E8 (`preregistration/E8_HALF_LIFE.md` and its amendments: snapshots, lineages, the growth confound), E22 (layer monitor, comment arm, `name_hyb`) and E23 (call vocabulary, fields).
-* **Framework:** `docs/notes/FUNCTION_IDENTITY_LAYERS.md`.
+**Status: RECONCILED (v2, 2026-11-29); becomes REGISTERED by the commit that adds this file in this form, before any E24 retention, reach or cutoff is computed.**
+* **Reviews:** v1 (commit in history) had two independent reviews, a Claude subagent (`results/e24/E24_review_claude.md`) and Gemini `gemini-4-neon-high` (`results/e24/E24_review_gemini.md`), reconciled in section K.
+* **Feasibility:** a counts-only table (section C) was computed from snapshot metadata before this version. It reads no layer value.
+* **Builds on:** E8 and its amendments, E22 (monitor, comment arm, `name_hyb`) and E23 (call vocabulary, fields).
 
 ## A. Why, and what is already known (disclosure)
-E22 found a **stability order** across ports: body shape is lost first, then code text, then comments, while names barely move. E23 added fields and call vocabulary. Both were measured **at one moment per port** (its pinned head). The explanation offered is pressure: a layer erodes only when something forces it to change (the compiler for code, idioms for shape, naming conventions for names), and nothing forces a comment to change.
+E22 and E23 found a **stability order across ports**: body shape is lost first, then code text, then fields and comments; names barely move. Call vocabulary erodes fast in C but survives translation. The explanation offered is pressure: each layer erodes only when something forces it to change. Those orders were measured at one moment per port. E24 asks whether **each layer decays over time inside a port's history**, in that order.
 
-A cross-port snapshot cannot show that erosion happens **over time inside one port**. E24 looks back through each port's history and asks whether each layer decays at its own rate, in the order the snapshot suggests.
-
-Known before this design:
-* **E8 (names and structure over the same snapshots):**
-  * names decayed about as much as structure: a median fall of 0.11 against 0.09;
-  * the structure trend vanished once repository growth (function count) was controlled, because one-to-one matching gets crowded;
-  * fork dates were recovered for 2 of 3 same-language pairs;
-  * controls behaved.
-* **The E22 and E23 values at the heads,** which are the E7 pins, and so the f = 1 snapshots.
-* **The exploratory isotonic-decay run** in `followups/comment-and-temporal-evidence` (structure only).
+Known before this design, so the predictions are informed:
+* **E8:** names fell by a median 0.11 and structure by 0.09, and the structure trend vanished once function count was controlled. E8's `snapshots.csv` already holds name survival and code-text reach (`text_end`) for every snapshot.
+* **E22 and E23:** the values at the heads, which are the f = 1 snapshots.
+* **The exploratory isotonic-decay run** (structure only).
+* **This version's feasibility table** (section C).
 
 ## B. Questions
-1. Within a port's history, does each layer's retention of linuxdoom's functions fall with age, and how much?
-2. Is the order of decay the same as the cross-port stability order? In particular, do comments decay more slowly than code text, and names more slowly than comments?
+1. In a port's history, does each layer's hold on linuxdoom's functions fall with age, and by how much?
+2. Do comments decay more slowly than code text, and names more slowly than comments, as the snapshot across ports suggests?
 3. Does the answer survive E8's growth confound?
-4. Can each layer date a fork (E8's part b), and which does it best?
 
-## C. Corpus (E8's, unchanged)
-* **Snapshots:** E8's 281 scans (engine `704cb35f0`), with each snapshot's exported source (`doom-e7-work/halflife/snaps/<tag>/_export`). Plans: calendar fractions {1, 1/2, 1/4, 1/8, 1/16, 1/32, 0} as primary, E8's commit-count plan as a sensitivity, and E8's yearly fork grids for part (b).
-* **Primary sample:** E8's 11 independent lineages: chocolate-doom, woof, prboom-plus, doomretro, eternity, odamex, gzdoom, srb2, fastdoom, edge-classic, inter-doom.
-* **Children** (crispy-doom, nugget-doom, dsda-doom) are analysed on their post-fork segment only.
-* **Translations with history** (mochadoom, kocoa-doom, managed-doom) are descriptive.
-* **Controls:** helion, rust-doom, freedoom, curl, nginx, libuv.
-* **Usable snapshot:** E8's rule (at least 100 eligible functions, not underpowered). A lineage is scored only if it has at least 4 usable calendar snapshots.
-* **Reference:** linuxdoom 1.10 at its pin (R1), fixed.
+## C. Corpus and snapshot rules (fixed now)
+* **Snapshots:** E8's calendar plan (fractions 1, 1/2 … 1/32 and 0) and E8's scans (engine `704cb35f0`) with their exported source.
+* **Usable snapshots:** duplicates by commit are collapsed first. A snapshot is **excluded** if any of these hold (all metadata, no layer value):
+  * it is underpowered (E8);
+  * its exact-duplicate share is above 0.25;
+  * its C or C++ language share differs from the lineage head's by 10 points or more.
+* **The feasibility table** (counts only; computed before this version):
 
-## D. Layers (each as registered in E22 or E23, unchanged)
-| layer | definition | source |
+| lineage | distinct usable | excluded: duplicates / language shift | kept | scored |
+|---|---|---|---|---|
+| chocolate-doom | 7 | 0 / 0 | 7 | yes |
+| woof | 6 | 0 / 0 | 6 | yes |
+| prboom-plus | 6 | 1 / 0 | 5 | yes |
+| doomretro | 6 | 0 / 0 | 6 | yes |
+| eternity | 7 | 0 / 4 | 3 | no |
+| odamex | 6 | 0 / 0 | 6 | yes |
+| gzdoom | 7 | 1 / 0 | 6 | yes |
+| srb2 | 7 | 0 / 0 | 7 | yes |
+| fastdoom | 4 | 1 / 3 | 0 | no |
+| edge-classic | 6 | 2 / 3 | 3 | no |
+| inter-doom | 7 | 0 / 0 | 7 | yes |
+
+  **8 lineages are scored** (at least 4 kept distinct snapshots). The other three are descriptive.
+* **Children, translations and controls:** children (crispy-doom, nugget-doom, dsda-doom), translations with history (mochadoom, kocoa-doom, managed-doom) and controls (helion, rust-doom, curl, nginx, libuv) are descriptive. freedoom is dropped: it has 1 usable snapshot.
+* **Test code** is excluded for every layer (E23's rule).
+* **Fork dating is not part of E24.** E8 covered it, and pairwise child-against-parent matching needs code that is not built.
+
+## D. Layers, with snapshot-invariant settings (fixed now)
+**Nominators.** Only **N, T, B and C** nominate partners: E22's four-layer rule, unchanged. **V and F are measured, never nominators,** which avoids a name-derived voting bloc.
+
+**Anchors for each layer's partner (leave-layer-out, independent of names where it matters):**
+
+| layer | partner nominated by | why |
 |---|---|---|
-| N name | `name_hyb` (Amendment 1); the E12 key as a sensitivity | E22 |
-| T code text | arbiter tokens, Jaccard at the pair at least 0.6 | E22 monitor F-2 |
-| B body shape | F0 fingerprint distance with the pooled K = 25 cutoff per snapshot; unobservable for a snapshot with over 10,000 functions (gzdoom) or where F0 emits under 5% | E22 monitor F-1 |
-| C comments | the E22 comment arm (masking, decoys, cutoff) run on the snapshot | E22 |
-| V call vocabulary | the E23 arm (3-item minimum, at least 2 shared, subsystem decoys) | E23 |
-| F fields | the E23 arm | E23 |
+| N | T, B, C (names never anchor names, and V and F, which are name-built, are excluded) | so that names cannot anchor themselves |
+| T | N, B, C | |
+| B | N, T, C | |
+| C | N, T, B | |
+| V | T, B, C | V is name-built, so N may not anchor it |
+| F | N, T, B, C | |
 
-**Wiring is not measured:** its E22 null was too weak to read.
+**Per-layer settings:**
+* **N:** `name_hyb`; the E12 key as a sensitivity.
+* **T:** E9 arbiter tokens, kept if Jaccard at the pair is at least 0.6.
+  * Observable where P is C or C++, the same language family as linuxdoom.
+  * A pure-C sensitivity drops odamex and gzdoom.
+* **B:** F0 distance kept at or below a **lineage-pooled cutoff**. The real and decoy (K = 25) twin distances are pooled over the lineage's kept snapshots, and E7 Amendment 2's q-value at 0.01 gives one cutoff per lineage.
+  * Unobservable for any snapshot over 10,000 functions.
+  * Unobservable if the lineage-pooled F0 emits under 5% of eligible functions at the head.
+* **C:** the E22 comment arm, with three frozen pieces:
+  * **The masker** uses linuxdoom's function names plus the regex rules only, with the control vocabulary as in E22. Snapshot function names are never used, so a port's growth cannot change how linuxdoom's comments are masked.
+  * **IDF** is fitted once per lineage, on linuxdoom's documents plus the head snapshot's documents, and applied to every snapshot.
+  * **The cutoff** is lineage-pooled the same way as B: the cosines of real and decoy reciprocal best hits, pooled over kept snapshots, to one q-value cutoff.
+* **V and F:** the E23 arms, with the same frozen IDF and lineage-pooled cutoff.
+  * **V adds a registered C standard library drop list,** the fix for E23's C1 failure: `printf fprintf sprintf snprintf vsprintf vsnprintf vfprintf puts fputs fopen fclose fread fwrite fseek ftell fflush fgets fgetc feof ferror rewind remove rename malloc calloc realloc free memcpy memmove memset memcmp strcpy strncpy strcat strncat strcmp strncmp strcasecmp strncasecmp strlen strchr strrchr strstr strdup strtol strtoul atoi atof exit abort qsort bsearch vastart vaend vaarg vacopy assert`.
+  * The E23-unchanged V is a sensitivity.
 
-## E. Measures per snapshot
-1. **Retention at the chosen partner (primary).** For each eligible linuxdoom function f:
-   * **The partner:** g\* is chosen in the snapshot by E22's rule (each of N, T, B, C, V and F nominates its own passing partner; plurality; ties ambiguous).
-   * **A layer's state:** kept, changed, conflict or unobservable at g\*.
-   * **Retention of layer L:** the share kept on **strict rows for L**, those whose g\* is nominated by at least 2 layers other than L.
+**An empty pooled cutoff** makes that layer unobservable for the whole lineage, not zero, since no snapshot then separates real from decoy. **Below a non-empty cutoff, a layer that fails is "changed".** That is decay, not missing data.
 
-   Because this asks whether f's partner still carries the layer, rather than how many one-to-one matches survive, it is less exposed to E8's crowding confound.
-2. **Reach (secondary, E8-style).** The share of linuxdoom's eligible functions for which layer L's own matcher emits a partner at its own cutoff. Reported, and known to be crowding-sensitive.
-3. **Anchored share.** The share of linuxdoom's functions with any g\*, reported as context.
+## E. Measure: a fixed cohort (primary)
+**The cohort.** For each lineage and layer L, the cohort is the set of linuxdoom eligible functions f that, **at the lineage's earliest kept snapshot**:
+* have a partner nominated by at least 2 of L's anchor layers agreeing;
+* have L observable at that partner.
 
-## F. Hypotheses and tests (scored on lineages with at least 4 usable calendar snapshots)
-For each lineage and layer, the **amplitude** is `Δ_L = retention(earliest usable) − retention(head)`, and the **trend** is Kendall tau-b between age in years and retention. Function-level bootstrap per snapshot, as in E8; time points are never resampled.
+**At each later kept snapshot,** f's partner is chosen by L's anchors (plurality; ties are ambiguous). L is then:
+* **kept** if it passes at that partner;
+* **lost** if it fails, or if no partner exists (**bound A: unanchored counts as lost**);
+* or the unanchored are dropped from that snapshot (**bound B**).
+
+**Retention** is the share of the cohort kept. Two quantities are reported per snapshot as context: the anchor-source mix, and the share of cohort functions whose partner is the same port function as at the previous snapshot.
+
+**Secondary measures:**
+* **Reach:** the share of linuxdoom functions observable for L whose own matcher emits a passing partner at the pooled cutoff, with unanchored counted as lost.
+* **Continuous similarity:** cosine, Jaccard or distance at the partner, before any threshold.
+
+## F. Hypotheses and tests (8 scored lineages)
+**Decay statistic.** For each lineage and layer L, `D_L = −(Theil-Sen slope of retention on age in years) × (lineage span in years)`: the decline over the lineage's history implied by its trend, using every kept snapshot. For a paired comparison of two layers, the slope uses **only the snapshots where both layers are observable**.
+
+**Intervals:** a function-level bootstrap with 2,000 draws, resampling cohort functions **jointly across all of a lineage's snapshots**, clustered by linuxdoom source file.
+
+**Tests use the per-lineage point estimates:** one-sided exact Wilcoxon signed-rank across lineages, **Holm-corrected over P1 and P2.**
 
 **Primary:**
-* **P1 (comments outlast code text over time):** across scored lineages where both are observable at 4 or more snapshots, `Δ_T − Δ_C > 0`, by a one-sided Wilcoxon signed-rank test at p < 0.05. P1 needs at least 8 such lineages; otherwise it is untestable.
-* **P2 (names outlast comments over time):** `Δ_C − Δ_N > 0`, by the same test and rule.
+* **P1 (comments outlast code text):** `D_T − D_C > 0`.
+* **P2 (names outlast comments):** `D_C − D_N > 0`.
+
+**What counts as passing:** each needs at least 8 lineages where both layers are observable at 4 or more kept snapshots, otherwise it is **untestable**. It passes only if it passes under **both** bound A and bound B. Holm is computed separately under each bound.
+
+**Power (stated now):** with 8 lineages, the exact one-sided Wilcoxon reaches p < 0.025 (the first Holm step) only when at most about one lineage goes the other way with a small difference. A failed P1 or P2 therefore cannot show that the layers decay alike.
 
 **Secondary:**
-* **S1:** the median trend tau is at most −0.3 for T and C, and is in (−0.3, 0.3] for N.
-* **S2 (growth control):** P1 and P2 repeated with each lineage's retention adjusted for log eligible functions. The per-lineage slope of retention on age, controlling for log function count, enters the Wilcoxon test in place of Δ.
-* **S3 (the order agrees with the snapshot):** the per-lineage ordering of the median Δ over B, T, C, V, F and N, compared with the order E22 and E23 found across ports. Reported as Kendall tau between the two orderings, with no threshold.
+* **S1, relative scale:** P1 and P2 repeated on `D_L / retention(earliest)`, and on the log-odds change.
+* **S2, growth:**
+  * **Collinearity:** `r(age, log eligible functions)` is reported per lineage. If |r| > 0.9, a per-lineage partial slope is declared unidentifiable.
+  * **Downsampling control:** each later snapshot's candidate port functions are subsampled to the earliest snapshot's function count (10 draws, seed 240) before matching; P1 and P2 are recomputed on the mean.
+  * **Pooled model:** a mixed model `retention ~ age + log n_obs_L + (1 | lineage)` per layer, with the age coefficients compared.
+  * **Note:** the paired difference `D_T − D_C` already cancels any size effect common to both layers.
+* **S3, ordering:** the median D over the layers observable in 8 or more lineages, ordered and compared with the order across ports from E22 and E23. Reported as Kendall tau, with no threshold.
 
 **Descriptive:**
-* functional form (exponential against two-phase; burst share);
-* the commit-count sensitivity;
-* the E12 key for N;
-* fork dating per layer on E8's child and parent grids (crispy/chocolate, nugget/woof, dsda/prboom-plus, kocoa/mocha), using E8's change-point rule and its plus-or-minus one year criterion;
-* translations with history;
-* controls (no layer's retention above its shuffled-partner null at any snapshot).
-
-**Null per snapshot:** g\* shuffled within the snapshot's size deciles (25 draws), as in E22. A retention is meaningful only above it.
+* **Sensitivities:** dropping the earliest kept snapshot; per-snapshot cutoffs and IDF; the E12 name key; E23-unchanged V; E22 strict masking (name subwords dropped) for C.
+* **Other ports:** eternity, fastdoom and edge-classic, children (post-fork segment), translations, and the share of unobservable comments over age.
+* **Controls:** reach and false pairs per 1,000 eligible functions, unrelated programs and rewrites kept separate. The tolerated level is at most 1 per 1,000 in at least 90% of control snapshots.
 
 ## G. Limits
-* **Same rows E8 used:** the same 11 lineages, so power is modest, and the same import-date caveat (a first commit is not a copy date).
-* **The layer cutoffs are refitted per snapshot:** decoys scale with the snapshot, so a cutoff change is part of the measurement.
-* **Partners are re-chosen per snapshot:** g\* may move between snapshots. That is a feature, since the question is whether f is still recognisable, but it is reported (the share of functions whose g\* is the same function across adjacent snapshots).
-* **Body shape** is unobservable in gzdoom and in many Boom-family snapshots. **Code text** is observable in C ports only.
-* **Not blind:** E8 results and the head-snapshot layer values are known.
+* **8 lineages:** low power, as stated above. The import-date caveat remains: a first commit is not a copy date.
+* **Cohort definition:** the cohort is defined at the earliest kept snapshot, which may already be diverged (odamex, gzdoom). The floor-limited layers there are flagged by the relative-scale sensitivity.
+* **Nominators:** partners are re-chosen per snapshot by fixed anchor sets. Bound A and bound B bracket the effect of losing anchors.
+* **Pooled cutoffs** remove the per-snapshot size effect of the decoys, but not crowding in reciprocal best hits. The downsampling control addresses that.
+* **Not blind:** E8 curves and the head values are known.
 
 ## H. Order of work
-1. Reviews, reconciliation, registration.
-2. Freeze a snapshot runner reusing the frozen E22 and E23 code, with paths parametrised to snapshot exports. Smoke test on two chocolate-doom snapshots, reporting counts only.
-3. Run all usable snapshots (2 cores; per-snapshot rows written to disk as they finish).
-4. Freeze the analysis code, then run it.
-5. Write the report.
+1. Register (this commit).
+2. Write the snapshot runner (frozen E22 and E23 code, paths set to snapshot exports, the settings of section D) and the analysis code, and freeze both.
+3. Smoke test on two chocolate-doom snapshots, reporting counts only: cohort sizes, observable layers, the anchor mix.
+4. **A counts-only layer-observability table** for the 8 lineages: for each layer, whether the pooled cutoff is non-empty and the number of snapshots where it is observable. It decides P1 and P2 testability **before any retention is read.**
+5. Run all kept snapshots with 2 cores, writing rows to disk as they finish.
+6. Run the analysis.
+7. Write the report.
+
+## K. Reconciliation of the two reviews (2026-11-29)
+**Both reviews found (adopted):**
+* **Strict rows on a shifting population, with survivorship (Claude 2, Gemini 1).** Replaced by a fixed cohort with bounds A and B.
+* **Per-snapshot cutoffs and IDF bring growth back (Claude 3, Gemini 1).** Replaced by lineage-pooled cutoffs and a frozen IDF and masker.
+* **P2 decided by construction, and name circularity (Claude 1, Gemini 4).** N is anchored only by T, B and C; V and F never nominate.
+* **Endpoint Δ and early artefacts (Claude 4 and 5, Gemini 3).**
+  * A Theil-Sen slope over the snapshots both layers share replaces the endpoints.
+  * Exclusion rules come from metadata: duplicates, language shift, and duplicate commits collapsed.
+  * Dropping the earliest snapshot is a sensitivity.
+* **Testability and power (Claude 6, Gemini 2).**
+  * T is defined exactly (C and C++, with a pure-C sensitivity).
+  * The feasibility table comes first, and Holm correction is applied.
+  * The power statement is written out.
+  * A counts-only observability step runs before any retention.
+* **Growth control (Claude 8, Gemini 5).** A collinearity rule, a downsampling control, a pooled model, and the sign fixed (D defined as decline).
+* **The partner rule (Claude 9).** E22's four nominators, unchanged.
+* **V's libc defect (Claude 10, Gemini 4).** A registered libc drop, with E23-unchanged as a sensitivity.
+* **Fork dating (Claude 13, Gemini 6).** Removed from E24.
+* **Controls (Claude 14, Gemini 7).** Reach-based, with a tolerance.
+* **Bootstrap (Claude 12, Gemini 7).** Joint function resampling, clustered by file.
+* **Disclosure (Claude 15, Gemini 7).** E8's `text_end` curves.
+
+**Adopted from Claude only:**
+* The relative and log-odds sensitivity.
+* The share of partners that stay the same.
+* Strict masking as a sensitivity.
+* The share of unobservable comments over age.
+
+**Adopted from Gemini only:**
+* The frozen comment masker.
+* Continuous similarity reported.
+* Uniform test-code exclusion.
+* Explicit coding of an empty cutoff as against a failure below it.
+
+**Declined or limited:**
+* **Gemini's "empty cutoff means retention 0".** With pooled cutoffs, an empty cutoff means no snapshot separates real from decoy, so the layer is unobservable for that lineage. Below a non-empty cutoff, failing is counted as decay.
+* **Claude's file-restricted candidate pool.** Replaced by the downsampling control, which needs no rename tracking.
