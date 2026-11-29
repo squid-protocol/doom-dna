@@ -1,70 +1,130 @@
-# DOOM-E25 (DRAFT v1, 2026-11-29): are the layers distinct? Double dissociation against an instrument-error floor
+# DOOM-E25: are the layers distinct? Reader-verified double dissociation
 
-**Status: DRAFT, unregistered.** It needs two independent design reviews and a dated reconciliation before registration. No E25 quantity is computed before registration.
-* **Builds on:** E22 (layer monitor rows at the chosen partner g\*, `name_hyb`), E23 (call vocabulary and fields) and E24 (fixed cohorts over time).
-* **Paper section it serves:** 4b of "Function Identity Has Layers".
+**Status: RECONCILED (v2, 2026-11-29); becomes REGISTERED by the commit that adds this file in this form, before any row is sampled or rated.**
+* **Reviews:** v1 had two independent reviews, both by Claude subagents (`results/e25/E25_review_claude_a.md` and `E25_review_claude_b.md`, the second on a different model, Sonnet). The registered practice is one Claude and one Gemini reviewer; Gemini's quota was exhausted (`results/e25/E25_gemini_quota.txt`), and the owner's standing rule is not to wait hours for a Gemini reset. The reconciliation is in section K.
+* **Feasibility:** a counts-only table (section C) was taken from E22's stored states before this version.
 
 ## A. Why, and what is already known (disclosure)
-The paper's central claim is that a function's identity has **distinct** layers. Different decay rates alone do not show that: one underlying signal read through instruments of different sensitivity would also decay at different rates. Distinctness needs a **double dissociation**: on the same functions, at the same partner, layer A kept while B is lost, **and** B kept while A is lost, each more often than instrument error alone produces.
+The paper's central claim is that a function's identity has **distinct** layers. Different decay rates do not show that. One underlying signal, say "how much the function changed", read through layer-specific thresholds would also produce cases where one layer is kept and another lost. But it produces them in **one direction only**: if code text has the lower threshold, "comments kept, code lost" can occur and "code kept, comments lost" cannot.
 
-Examples are already known, so the hypotheses are informed:
-* Mocha keeps comments 0.96 against code text 0.19.
-* dartdoom keeps fields 0.83 and calls 0.62 against comments 0.07.
-* doomretro's rewrite keeps comments 0.33 against code text 0.05.
+So **reader-confirmed cases in both directions**, on functions that really are the same routine, refute any one-signal explanation without needing a model of instrument error.
 
-Also known: E22's per-layer state tables, E23's retention at g\*, E24's curves, and that names rarely change on rows other layers anchor (E22 M2).
+Known before this design:
+* **Examples:**
+  * Mocha keeps comments 0.96 against code text 0.19. It is a translation: code text is unobservable there, so it bears on D3 only.
+  * dartdoom keeps fields 0.83 against comments 0.07 (D3).
+  * doomretro, as read with E24's lineage-pooled cutoffs, a different instrument (descriptive only).
+* **Cell counts for D1** (section C).
+* **E22's finding** that names are rarely lost on rows that other layers anchor.
 
 ## B. Question
-For each pair of layers, do both "one kept, the other lost" cells exceed what measurement error produces on functions that have not changed at all?
+For a pair of layers A and B, are there functions that are verifiably the same routine in which A is unchanged while B changed, **and** others in which B is unchanged while A changed?
 
-## C. Data (fixed now)
-**Rows:** E22 layer-monitor rows with a chosen partner g\* (`name_hyb` key), for the 35 programs of E22.
+## C. Rows, cells and feasibility (fixed now)
+**Rows:** E22 layer-monitor rows with a chosen partner g\* (`name_hyb`).
+* **Excluded programs:** mood and puredoom (duplicate-copy artefacts), chocolate-doom (the development port), the unrelated controls, Quake and rust-doom.
 
-**States per row:**
-* **N, T, B and C** are the E22 states as stored.
-* **V and F** are recomputed at the same g\* with the frozen E23 arms. Kept means a cosine at or above the program's E23 cutoff with at least 2 shared items. Unobservable means a set under 3 items, or an empty cutoff.
+**Leave-pair-out:** a row is used for pair (A, B) only if g\* has a nominator outside {A, B}. The analysis is split by whether A or B was among the nominators. Rows with at least 2 outside nominators are a sensitivity analysis.
 
-**Binary:**
-* **Kept** = kept.
-* **Lost** = changed or conflict.
-* Unobservable rows are dropped for any pair that involves that layer.
+**States:**
+* **Primary:** kept, or changed.
+* **Conflict:** excluded from the primary analysis; a sensitivity analysis includes it as changed.
+* **Unobservable:** dropped.
 
-**Leave-pair-out anchoring:** for a pair (A, B), only rows whose g\* has at least one nominator outside {A, B} are used, so neither layer of the pair certified the partner.
+**Fields (F) at g\*,** by the frozen E23 arm:
+* **Kept:** both sets have at least 3 items, at least 2 items are shared, and the cosine is at or above the program's E23 cutoff.
+* **Changed:** observable and below that.
+* **Conflict:** F's own best partner passes and differs from g\*.
+* **Unobservable:** an empty cutoff or a set under 3 items.
 
-**Identical rows (the instrument-error floor):** rows where the port function's span equals linuxdoom's after normalising line endings and trailing whitespace, **and** its attached comment lines (E22 attachment) are the same. On such a row nothing has changed, so every "lost" state there is instrument error. Examples of instrument error: masking that depends on the port's names, a cutoff, call-graph resolution in a different program, field extraction.
+**Lineages**, fixed now, for clustering:
+* vanilla-generic: doomgeneric, sdl-doom, doom-ascii, doom-wasm;
+* chocolate: crispy-doom, inter-doom;
+* boom: prboom-plus, dsda-doom, woof, nugget-doom;
+* mocha: mochadoom, kocoa-doom;
+* every other program is its own lineage.
 
-## D. Measures
-For an ordered pair "A over B":
-* **Dissociation:** `diss(A>B) = P(B lost | A kept)` on non-identical rows.
-* **The floor:** `floor(A>B) = P(B lost | A kept)` on identical rows, pooled over programs.
-* **The excess:** `excess(A>B) = diss(A>B) − floor(A>B)`.
+**Feasibility for D1, counts only, from the stored E22 states:**
 
-**Interval:** a program-cluster bootstrap (2,000 draws, seed 250), resampling programs and recomputing both rates.
+| cell | rows | programs | lineages |
+|---|---|---|---|
+| comments kept, code text changed | 600 | 15 | 8 |
+| code text kept, comments changed | 354 | 14 | 7 |
 
-**Co-variation:** phi(A, B) on non-identical rows, against a within-program shuffle of B's states (200 draws, seed 251).
+**Testability:** a direction is testable if its cell has at least 20 rows from at least 3 lineages. For D3 this is computed from F's states after registration and before sampling, counts only.
 
-## E. Predictions
-**Primary**, Holm-corrected over the three pairs:
-* **D1 (comments against code text):** the excess's 95% lower bound is above 0 in **both** directions.
-* **D2 (comments against names):** the same.
-* **D3 (fields against comments):** the same.
+## D. Pairs
+* **D1, primary:** comments (C) against code text (T).
+* **D3, primary:** fields (F) against comments (C).
+* **D2, descriptive only:** comments against names. It is declared untestable in advance: E22 found 0 to 29 name-lost rows per program, so it moves to the known-answer benchmark.
 
-**Testability:** each direction needs at least 20 rows with A kept on non-identical rows, and the floor at least 50 identical rows with A kept; otherwise that pair is untestable.
+## E. The reader audit
+**Sampling:** for each testable direction, 40 rows from its cell, spread round-robin over lineages (seed 252).
+
+**Calibration items:** 8 rows from the "both kept" cell and 8 from the "both changed" cell, so the readers' sense of "same" and "changed" can be checked.
+
+**Readers:**
+* Two independent model readers: a Claude subagent and Gemini.
+* If Gemini is unavailable when the audit runs, a second Claude reader on a different model takes its place, and this is recorded.
+* Each item shows both functions **in full, unmasked**: code with its attached header and body comments, cut at 120 lines each.
+* Items are shuffled, and readers are not told which cell an item came from.
+
+**Questions per item (each answered SAME, CHANGED or UNSURE; or NONE where no comments):**
+1. **Q0:** Is B's function the same routine as A's (same role and logic, allowing translation and edits)?
+2. **Q-code:** Ignoring comments, is the code essentially the same (allowing whitespace, renamed locals and trivial edits)?
+3. **Q-comment:** Ignoring the code, are the comments essentially the same in wording?
+4. **Q-fields (D3 items only):** Do the two functions read and write essentially the same struct fields?
+
+**A confirmed dissociation in direction "A kept, B changed":** both readers say Q0 SAME, A's question SAME, and B's question CHANGED.
+
+**Calibration check (reported):** on "both kept" items, both readers say SAME on both layer questions in at least 70% of items; on "both changed" items, CHANGED on both in at least 50%. If either fails, that pair's audit is flagged.
+
+## F. Predictions
+A pair is **distinct** if **both** directions pass. This is an intersection-union test, so no correction is needed within a pair. Bonferroni over the two primary pairs uses 97.5% Wilson intervals.
+
+A direction **passes** if all of these hold:
+* its confirmed share is at least 0.5;
+* its 97.5% Wilson lower bound is at least 0.3;
+* it has at least 10 confirmed rows, from at least 3 lineages.
+
+* **D1:** comments and code text are distinct.
+* **D3:** fields and comments are distinct.
 
 **Descriptive:**
-* the full matrix of excesses over all pairs of N, T, B, C, V and F;
-* phi against its null;
-* the same 2×2 counts on E24's cohorts at each snapshot (dissociation over time);
-* by class.
+* the D2 counts;
+* every pair's cell counts and E22 state rates, split by lineage and nominator set;
+* reader agreement (kappa per question);
+* the sensitivities (conflict counted as changed; 2 or more outside nominators).
 
-## F. Limits
-* **Selection:** rows exist only where g\* exists. Leave-pair-out anchoring reduces self-certification but keeps the selection.
-* **Identical rows** come from close forks only, so the floor is measured there and assumed elsewhere.
-* **D2 may be untestable:** names are rarely lost on rows that other layers anchor.
-* **Not blind:** the dissociation examples above are known.
+## G. Limits
+* **The rows:** results apply to functions whose chosen partner exists.
+* **The readers:** model readers judge "essentially the same", which is a human-level notion, not an instrument.
+* **The calibration items** test the readers, not the instruments.
+* **Lineages are few** (7 to 8 for D1). Confirmed rows are required from at least 3.
+* **D2** is left to the known-answer benchmark.
 
-## G. Order of work
-1. Reviews, reconciliation, registration.
-2. Freeze the code: V and F states at g\*, the identical-row test, the measures. Smoke test with counts only: identical rows, rows per pair.
-3. Run.
-4. Report.
+## H. Order of work
+1. Register (this commit).
+2. Freeze the code: F at g\*, cells, the sampler, the packet builder and the scorer. The D3 feasibility counts are committed before sampling.
+3. Draw the samples and commit the keys.
+4. Rate.
+5. Score.
+6. Report, and fill section 4b of the paper.
+
+## K. Reconciliation of the two reviews (2026-11-29)
+**Both reviews found (adopted):**
+* **The identical-row floor is zero by construction (A1, B1).** It is dropped; no instrument-error model is used.
+* **The excess test cannot rule out a single signal with layer-specific thresholds (A2, B3).** Reader-verified cases in **both** directions refute any one-signal threshold explanation directly.
+* **D2 is untestable (A4, B5).** It is descriptive only, and testability now rests on the dissociation cell, not the conditioning cell.
+* **The program set (A3, B2).** mood, puredoom, controls and chocolate are excluded, and the programs feeding each pair are named from counts.
+* **F at g\* is under-specified (A6, B7).** It now uses 3 items, at least 2 shared, and a conflict state.
+* **Conflict comes from voting (A7).** It is excluded from the primary analysis and included as changed in a sensitivity.
+* **Leave-pair-out and selection (A8, B4).** The analysis is split by nominator set, rows with 2 or more outside nominators are a sensitivity, and the scope is stated.
+* **Clustering (A9, B8).** Lineages are fixed, at least 3 are required, and the intersection-union rule is stated.
+* **The phi shuffle (A10, B9).** Dropped.
+* **The motivating examples (A5, B10).** Each is mapped to its pair, and the doomretro instrument is labelled.
+
+**Declined, or met another way:**
+* **A latent factor or IRT model as primary (A2, B3).** Fitting one needs layer noise rates that cannot be estimated here. Reader verification answers the same question, one signal or two, without them.
+* **A perturbation benchmark (B1).** That is the separate known-answer benchmark, and D2 moves there.
+* **The E23 audit rates as a floor (B2).** Not needed once there is no floor.

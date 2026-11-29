@@ -63,3 +63,7 @@ These experiments close the open questions documented in `RESULTS.md` and `artic
 ## `DOOM-E24`: Layer half-life, E8 with every identity layer (REGISTERED 2026-11-29)
 * **Question:** within each port's history, how fast does each identity layer (name, code text, body shape, comments, call vocabulary, fields) lose its hold on linuxdoom's functions? Do comments outlast code text, and names outlast comments, over time as well as across ports?
 * **Full protocol:** [E24_LAYER_HALFLIFE.md](E24_LAYER_HALFLIFE.md). Reviews are in `results/e24/`. The branch stacks on E23.
+
+## `DOOM-E25`: Are the layers distinct? Reader-verified double dissociation (REGISTERED 2026-11-29)
+* **Question:** for comments against code text, and fields against comments, are there functions verified to be the same routine in which one layer is unchanged while the other changed, in both directions?
+* **Full protocol:** [E25_LAYER_DISSOCIATION.md](E25_LAYER_DISSOCIATION.md). Reviews are in `results/e25/`.
