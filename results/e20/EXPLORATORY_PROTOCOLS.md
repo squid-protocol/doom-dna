@@ -1,0 +1,32 @@
+# E20 exploratory phase: FAIL-audit and text-audit protocols (frozen with the analysis code, before any exploratory swap is run)
+
+Governing text: `preregistration/E20_EXPLORATORY_PHASE.md` (with E20_SWAP_TEST v2, Amendments 1 v2 and 2 v2). Everything here is descriptive; nothing is a confirmatory test. Code: `demo/harness/e20/exploratory_plan.py`, `run_exploratory.py`, `analyse_exploratory.py`, `audit_sheet.py`, `synth_validate_exploratory.py`. The binder and glue rules are the ones frozen at bb6c814 and are not edited.
+
+## 1. Column-diff FAIL diagnosis protocol (labels are never changed)
+Applies to every FAIL of a method-chosen pair (reported for all FAILs in aggregate as well).
+1. The runner stores, for the first divergent tic of the first failing demo, the tic and the **bitmask of every digest column that differs** (the engine's own in-engine comparison against the host's clean digest; columns 1..18 as listed below; column 0 = game tic is not compared; the player's angle is skipped while the reference player is dead, as in E15). Column map: 1 level time, 2 PRNG index, 3 menu-RNG index, 4-6 player x y z, 7 angle, 8 health, 9 armor, 10 ready weapon, 11-14 ammo, 15 number of map objects, 16 map-object hash, 17 sector hash, 18 key mask.
+2. A divergence is classed by the set of differing columns: **RNG index only** (2, 3 only: the swapped body consumes the random-number stream differently, with nothing else changed yet); **world state only** (15, 16, 17 only); **player state only** (4-14, 18 only); **RNG and world**; **mixed**. Crash, hang and length changes are classed by their kind and have no mask.
+3. Reported: counts per class and per column for method-chosen FAILs, the first-divergence tic quantiles, and the **glue-suspect list**: method-chosen pairs whose text is near-identical (token similarity >= 0.90) yet FAIL (they should pass unless hidden state or glue interferes). Each glue-suspect FAIL is read once by the analyst (diff of the generated alternate against the host body) and tagged `glue`, `hidden state`, `real difference` or `unclear` in the results file; **the label stays FAIL**.
+4. No FAIL is re-run, re-built or relabelled; a FAIL is "not interchangeable under this glue on these demos".
+
+## 2. Text-audit protocol (passing decoys, unfound passers; interleaved with method-chosen passes)
+1. **Items** (`audit_sheet.py make`): every PASSING decoy (strict, wrong-body, within-engine); every PASSING method-chosen pair that is not near-identical; four seeded anchors from the near-identical passing method pairs; every **unfound passer** of the recall subset (a passing donor proposed by no channel, taken from the channel tags in the plan). One sheet, **shuffled** (seed 20260430), so decoys, method passes and unfound passers are interleaved.
+2. **Blinding.** An item shows only the two function bodies, in random order as FUNC_A / FUNC_B with the two function names replaced by those tokens. No channel, host name, file, role, similarity, outcome or kind appears. The key (sheet id to alternate id, kind, which side is the host) is written to a separate file and **is not opened until every verdict is recorded**.
+3. **Question and verdicts.** "Do FUNC_A and FUNC_B compute the same thing for the same inputs, with the same effects on the state they touch, up to naming, layout and refactoring?" Verdict `equivalent` / `different` / `unclear`, with a one-line reason. Read the text only (no running, no outside lookup of the functions' names). `equivalent` requires that every path and every effect can be matched; a difference that the demos could simply not exercise still makes the pair `different`.
+4. **Who audits.** One model (Claude) did it, once, in one pass; there is no second rater and no inter-rater agreement. This is stated in the results.
+5. **Use.** Raw decoy rates are reported first. Decoys audited `equivalent` are reported as missing-twin findings and as a **sensitivity** (decoy rate and the strong-versus-decoy contrast recomputed with them reclassified), never in place of the raw numbers. Unfound passers audited `equivalent` or `different` are tabulated (a `different` passer is a pass that the demos cannot distinguish from a twin: a limit of the label).
+6. After the verdicts are recorded, `audit_sheet.py apply` un-shuffles them to alternate ids and the analysis is re-run with `--verdicts`.
+
+## 3. Pre-stated in-flight and stopping rules for the run
+* Controls first (identity and no-op stub on every host). **Stop and report** if the identity-swap pass rate over attempted hosts is below 95%, or the stub fails to fail (PASSES) on more than 50% of hosts.
+* Hosts whose identity swap does not PASS are dropped (no further swaps run for them), counted and listed.
+* Pause and report if crash plus hang exceeds 15% of the first 500 swap jobs for tooling reasons (the driver writes `.PAUSED` and exits with status 3 at that point; with fewer than 500 non-stub alternates the check is informational at the end).
+* Hang timeout 6x the clean run time (15 s floor, 150 s cap); load governor 14; nice 10; at most 6 workers; a runtime executed-counter of zero on any completed demo makes the swap VOID, never PASS.
+* No rule, binder, shim or analysis edit after the freeze commit. If a defect is found, it is logged and fixed in a new commit **and both the run before and after are reported**.
+
+## 4. What the plan contains (deviations from the status record, disclosed)
+* The status record says "about 270" method-proposed bound pairs; the sealed coverage file holds 55 bound, donor-eligible method-proposed pairs (331 proposed pair rows in all, of which 80 donor-ineligible); the plan uses exactly those 55. The "about 270" figure is not supported by the sealed file.
+* The exclusion list was rebuilt by script from the frozen channel sources and checked against the stored flag of every one of the 851 sealed rows (no mismatch is allowed; the plan script asserts it).
+* Wrong-body and within-engine decoys (for the per-kind rates) are drawn at most 1 per host with at most 2 uses per donor function, after a binding test (generation and compilation only).
+* Intent-to-treat frame = donor-eligible proposed pairs; proposals whose donor is not reached by 5 conformant demos are counted separately and are not binding failures.
+* The S4 frame has one donor (prboom-plus), so every SFS row is in-sample for SFS; lesion D, call counts, fingerprints and names were not fitted on swap labels.
