@@ -1,0 +1,12 @@
+# E20 data-generation note: lesion screens of the swap-study donor engines (2026-11-28)
+
+**Status:** launch record for **data generation only**. No analysis is registered here; **no lesion outcome from these screens is read until an analysis that uses them is registered and its code frozen by commit.** Counts-only health checks (crash plus hang share, row counts, throughput) are allowed and recorded.
+
+## Why
+`E20_SWAP_TEST.md` v2 limits donor channels to those that exist: crispy-doom, woof and dsda-doom have **no lesion screens and no E19 call counts**, so for them only the name, structure and fingerprint channels can be scored against swap labels. Screening the donor engines with the same lesion machinery as E15 supplies the lesion channel (and the call-count channel from the clean profile) for the swap-study donors, so every channel can be scored on every donor where that is meaningful.
+
+## What
+Engines, in priority order: **crispy-doom** (direct fork of the host), **woof** and **dsda-doom** (Boom-family candidates for the Boom donor slot), **doomgeneric** (linuxdoom-descended; the identical-text positive-control donor). Same lesion kinds, ids, exclusions (index lesions never generated; shift lesions excluded from primary analyses), the same 16 simulation source files where they exist under the same names, the same 77 demos and the same runner as E15; each lesion is compared with **that engine's own clean digest** (self-differential), early abort as in E15, hang rule 6x clean time (15 s floor). Built with the C schemata engine (`build_c.py` pattern as used for chocolate-doom and prboom-plus) and validated before any screen: zero-lesion replay identical to the engine's own clean digests, classical-rebuild equivalence on 20 lesions, clean digest determinism, profile counters. One engine screened at a time under the box load governor.
+
+## Rules
+Every build and screen is blind (no outcome read). In-flight rule: pause an engine's screen and archive unread if crash plus hang exceeds 15% of the first 500 jobs and the cause is tooling (not deterministic lesion crashes as in the Mocha case, which is judged by exit code and function concentration). Launch is gated on the E20 pass-2 swap runner having finished and on box load; status is written to `results/e20/lesion_channels_status.md` by a driver, which resumes after any interruption. This note is **not** a hypothesis registration and does not change any E20 gate.
