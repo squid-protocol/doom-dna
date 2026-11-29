@@ -1,0 +1,78 @@
+{
+ "program": "room4doom",
+ "cls": "RW",
+ "eligible": 3292,
+ "stat_test_functions": 196,
+ "V_primary": {
+  "layer": "V",
+  "minsz": 3,
+  "ref_obs": 316,
+  "port_obs": 2210,
+  "ambiguous": 16,
+  "cutoff": 0.6635798742394148,
+  "identical_decoys": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.5078453653754275,
+   "0.1": 0.43625490490637286
+  },
+  "decoy_emitted_mean": 0.04,
+  "entrapment": {
+   "emitted": 7,
+   "quake": 0
+  },
+  "n_emitted": 9
+ },
+ "V_s2": {
+  "layer": "V",
+  "minsz": 2,
+  "ref_obs": 432,
+  "port_obs": 2567,
+  "ambiguous": 21,
+  "cutoff": null,
+  "identical_decoys": 25,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.7008524483453431,
+   "0.1": 0.5087786763769571
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "F_primary": {
+  "layer": "F",
+  "minsz": 3,
+  "ref_obs": 310,
+  "port_obs": 1420,
+  "ambiguous": 59,
+  "cutoff": 0.7827810260160374,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.6131957182919914,
+   "0.1": 0.5379940659473238
+  },
+  "decoy_emitted_mean": 0.24,
+  "entrapment": {
+   "emitted": 38,
+   "quake": 2
+  },
+  "n_emitted": 35
+ },
+ "F_s2": {
+  "layer": "F",
+  "minsz": 2,
+  "ref_obs": 379,
+  "port_obs": 1816,
+  "ambiguous": 118,
+  "cutoff": null,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.6936403965235441,
+   "0.1": 0.5969912742837632
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ }
+}

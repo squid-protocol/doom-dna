@@ -1,0 +1,15 @@
+ref_row,ref_name,port_row,port_name,port_file,cosine,shared,ref_size,port_size,margin_ref,margin_port,ratio
+679,W_GetNumForName,1021,W_GetNumForName,tools/oracle/probes/music/stubs.c,1.0,2,2,2,0.599126,0.190936,0.6363636363636364
+654,ST_Start,842,st-start,src/doom/st_stuff.c.ss,1.0,3,3,3,0.787475,0.751291,0.5454545454545454
+31,AM_Drawer,37,am-drawer,src/doom/am_map.sls,0.995437,8,8,9,0.799529,0.812697,0.5555555555555556
+80,F_Drawer,91,f-drawer,src/doom/f_finale.c.ss,0.991021,5,5,6,0.708147,0.62236,0.2702702702702703
+30,AM_changeWindowScale,43,am-change-window-scale,src/doom/am_map.sls,0.990034,5,5,6,0.61806,0.383847,0.5
+572,R_DrawViewBorder,744,r-draw-view-border,src/doom/r_draw.c.ss,0.976061,2,2,3,0.520667,0.336327,0.48484848484848486
+701,WI_Drawer,888,wi-drawer,src/doom/wi_stuff.c.ss,0.975063,5,5,7,0.975063,0.975063,0.36363636363636365
+703,WI_Start,889,wi-start,src/doom/wi_stuff.c.ss,0.973915,5,5,7,0.771738,0.604993,0.46153846153846156
+32,AM_Start,35,am-start,src/doom/am_map.sls,0.96481,4,4,6,0.744533,0.752285,0.6
+27,AM_Ticker,28,am-ticker,src/doom/am_map.sls,0.957505,3,3,5,0.759813,0.662556,0.4782608695652174
+585,R_RenderPlayerView,772,r-render-player-view,src/doom/r_main.c.ss,0.937931,9,9,11,0.852867,0.803414,0.6896551724137931
+531,P_Ticker,694,p-ticker,src/doom/p_tick.c.ss,0.871943,4,4,8,0.691416,0.871943,0.4827586206896552
+333,A_TroopAttack,442,melee-or-missile,src/doom/p_enemy.c.ss,0.861458,5,6,6,0.102546,0.047309,0.55
+16,AM_Responder,22,am-responder,src/doom/am_map.sls,0.856093,9,11,14,0.645241,0.596544,0.5934959349593496

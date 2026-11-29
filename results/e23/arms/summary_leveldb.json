@@ -1,0 +1,70 @@
+{
+ "program": "leveldb",
+ "cls": "UN",
+ "eligible": 499,
+ "stat_test_functions": 354,
+ "V_primary": {
+  "layer": "V",
+  "minsz": 3,
+  "ref_obs": 316,
+  "port_obs": 325,
+  "ambiguous": 48,
+  "cutoff": null,
+  "identical_decoys": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": 0.4870733028656896
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "V_s2": {
+  "layer": "V",
+  "minsz": 2,
+  "ref_obs": 432,
+  "port_obs": 407,
+  "ambiguous": 68,
+  "cutoff": null,
+  "identical_decoys": 25,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "F_primary": {
+  "layer": "F",
+  "minsz": 3,
+  "ref_obs": 310,
+  "port_obs": 91,
+  "ambiguous": 6,
+  "cutoff": null,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.46339514655724234,
+   "0.1": 0.46339514655724234
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "F_s2": {
+  "layer": "F",
+  "minsz": 2,
+  "ref_obs": 379,
+  "port_obs": 142,
+  "ambiguous": 50,
+  "cutoff": null,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 1.0000000000000004,
+   "0.1": 1.0000000000000004
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ }
+}

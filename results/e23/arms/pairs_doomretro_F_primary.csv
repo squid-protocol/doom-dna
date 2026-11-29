@@ -1,0 +1,16 @@
+ref_row,ref_name,port_row,port_name,port_file,cosine,shared,ref_size,port_size,margin_ref,margin_port,ratio
+426,P_LineOpening,1430,P_LineOpening,src/p_maputl.c,1.0,5,5,5,0.474467,0.413488,1.0
+344,A_SkelMissile,1218,A_SkelMissile,src/p_enemy.c,1.0,7,7,7,0.169524,0.235956,0.9411764705882353
+463,P_BringUpWeapon,1503,P_BringUpWeapon,src/p_pspr.c,1.0,6,6,6,0.458574,0.431815,0.9411764705882353
+336,A_FaceTarget,1202,A_FaceTarget,src/p_enemy.c,1.0,5,5,5,0.140607,0.267079,0.8666666666666667
+303,T_VerticalDoor,1145,T_VerticalDoor,src/p_doors.c,1.0,8,8,8,0.111925,0.173582,0.8343558282208589
+700,WI_checkForAccelerate,2236,WI_CheckForAccelerate,src/wi_stuff.c,1.0,3,3,3,0.462395,0.623109,0.7586206896551724
+329,A_SkullAttack,1217,A_SkullAttack,src/p_enemy.c,1.0,11,11,11,0.05529,0.046106,0.75
+130,HUlib_eraseTextLine,617,HUlib_EraseTextLine,src/hu_lib.c,1.0,4,4,4,0.518132,0.518132,0.6875
+527,P_ChangeSwitchTexture,1685,P_ChangeSwitchTexture,src/p_switch.c,1.0,6,6,6,0.523227,0.4351,0.65625
+317,P_RecursiveSound,1163,P_RecursiveSound,src/p_enemy.c,1.0,8,8,8,0.622042,0.495259,0.6444444444444445
+690,WI_drawOnLnode,2218,WI_DrawOnLnode,src/wi_stuff.c,1.0,7,7,7,0.293513,0.293513,0.6222222222222222
+143,HUlib_initTextLine,623,HUlib_InitTextLine,src/hu_lib.c,1.0,4,4,4,0.405528,0.24704,0.5714285714285714
+466,A_Raise,1504,A_Raise,src/p_pspr.c,1.0,3,3,3,0.526751,0.564226,0.5
+440,P_SetMobjState,1445,P_SetMobjState,src/p_mobj.c,1.0,6,6,6,0.289929,0.6067,0.48484848484848486
+495,P_LoadSegs,1603,P_LoadSegs_V4,src/p_setup.c,1.0,12,12,12,0.057922,0.547562,0.2900763358778626
