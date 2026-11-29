@@ -1,0 +1,14 @@
+rank,cosine,ref_program,ref_row,ref_fid,ref_name,ref_loc,ref_leak,port_row,port_fid,port_name,port_loc,port_file
+1,1.000000,linuxdoom,545,546,R_ClipPassWallSegment,43,name,5325,5326,R_clipPassWallSegment,50,source/r_bsp.cpp
+2,1.000000,linuxdoom,48,49,AM_minOutWindowScale,6,prose,857,858,AM_minOutWindowScale,6,source/am_map.cpp
+3,1.000000,linuxdoom,69,70,D_QuitNetGame,21,name,1358,1359,D_QuitNetGame,19,source/d_net.cpp
+4,1.000000,linuxdoom,181,182,I_SetSfxVolume,9,prose,6148,6149,I_SetSfxVolume,10,source/sdl/i_sound.cpp
+5,1.000000,linuxdoom,352,353,P_NoiseAlert,9,name,4181,4182,P_NoiseAlert,8,source/p_enemy.cpp
+6,1.000000,linuxdoom,681,682,W_LumpLength,7,name,6548,6549,WadDirectory::lumpLength,6,source/w_wad.cpp
+7,1.000000,linuxdoom,427,428,PIT_AddThingIntercepts,59,name,5209,5210,PIT_AddThingIntercepts,69,source/p_trace.cpp
+8,1.000000,linuxdoom,345,346,P_TryWalk,10,name,4189,4190,P_TryWalk,7,source/p_enemy.cpp
+9,1.000000,linuxdoom,109,110,G_DeathMatchSpawnPlayer,23,name,2716,2717,G_DeathMatchSpawnPlayer,30,source/g_game.cpp
+10,1.000000,linuxdoom,322,323,A_KeenDie,28,name,340,341,A_KeenDie,21,source/a_doom.cpp
+11,1.000000,linuxdoom,83,84,F_CastResponder,19,name,2538,2539,F_CastResponder,43,source/f_finale.cpp
+12,1.000000,linuxdoom,470,471,P_SetupPsprites,12,name,4799,4800,P_SetupPsprites,11,source/p_pspr.cpp
+13,1.000000,linuxdoom,429,430,P_AproxDistance,11,name,4502,4503,P_AproxDistance,8,source/p_maputl.cpp

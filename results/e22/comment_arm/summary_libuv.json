@@ -1,0 +1,96 @@
+{
+ "program": "libuv",
+ "class": "UN",
+ "functions": 3776,
+ "eligible": 2745,
+ "functions_with_lines": 1262,
+ "banners": 129,
+ "stat_blocks_file_level": 5,
+ "stat_headers": 199,
+ "stat_blocks_boiler": 315,
+ "stat_lines_unattached": 1119,
+ "stat_lines_on_ineligible": 59,
+ "leak_ref_docs": {
+  "name": 292,
+  "prose": 142
+ },
+ "primary": {
+  "ref_docs": 434,
+  "port_docs": 1044,
+  "ambiguous": 20,
+  "rbh": 142,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "entrapment": {
+  "emitted": 0,
+  "quake_ref": 0
+ },
+ "unmasked": {
+  "ref_docs": 457,
+  "port_docs": 1078,
+  "ambiguous": 17,
+  "rbh": 152,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 6,
+  "decoy_emitted_mean": 0.0
+ },
+ "strict": {
+  "ref_docs": 427,
+  "port_docs": 1035,
+  "ambiguous": 17,
+  "rbh": 136,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "codekept": {
+  "ref_docs": 435,
+  "port_docs": 1044,
+  "ambiguous": 19,
+  "rbh": 145,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "fullgap": {
+  "ref_docs": 452,
+  "port_docs": 1082,
+  "ambiguous": 14,
+  "rbh": 145,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ }
+}

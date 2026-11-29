@@ -1,0 +1,10 @@
+rank,cosine,ref_program,ref_row,ref_fid,ref_name,ref_loc,ref_leak,port_row,port_fid,port_name,port_loc,port_file
+1,0.895551,linuxdoom,456,457,A_Saw,43,name,422,423,aSaw,38,lib/doom/play/p_pspr.dart
+2,0.871767,linuxdoom,504,505,P_DivlineSide,46,name,455,456,_divlineSide,19,lib/doom/play/p_sight.dart
+3,0.862876,linuxdoom,304,305,EV_DoLockedDoor,55,name,238,239,evDoLockedDoor,35,lib/doom/play/p_doors.dart
+4,0.852331,linuxdoom,383,384,P_GiveArmor,16,name,324,325,pGiveArmor,7,lib/doom/play/p_inter.dart
+5,0.822287,linuxdoom,396,397,PIT_CheckThing,92,name,344,345,_pitCheckThing,54,lib/doom/play/p_map.dart
+6,0.818542,linuxdoom,152,153,HU_Init,21,prose,120,121,huInit,7,lib/doom/hud/hu_stuff.dart
+7,0.806095,linuxdoom,460,461,A_BFGSpray,31,name,427,428,aBFGSpray,21,lib/doom/play/p_pspr.dart
+8,0.793750,linuxdoom,381,382,P_GivePower,43,name,321,322,pGivePower,27,lib/doom/play/p_inter.dart
+9,0.786825,linuxdoom,303,304,T_VerticalDoor,136,name,237,238,tVerticalDoor,90,lib/doom/play/p_doors.dart

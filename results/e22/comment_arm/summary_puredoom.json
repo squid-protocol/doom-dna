@@ -1,0 +1,111 @@
+{
+ "program": "puredoom",
+ "class": "VF",
+ "functions": 1565,
+ "eligible": 1261,
+ "functions_with_lines": 1006,
+ "banners": 188,
+ "stat_blocks_boiler": 57,
+ "stat_headers": 937,
+ "stat_lines_unattached": 7145,
+ "stat_blocks_file_level": 2,
+ "stat_lines_on_ineligible": 177,
+ "leak_ref_docs": {
+  "name": 273,
+  "prose": 162
+ },
+ "primary": {
+  "ref_docs": 435,
+  "port_docs": 781,
+  "ambiguous": 432,
+  "rbh": 2,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.9999999999999997,
+   "0.1": 0.9999999999999997
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "entrapment": {
+  "emitted": 0,
+  "quake_ref": 0
+ },
+ "unmasked": {
+  "ref_docs": 457,
+  "port_docs": 817,
+  "ambiguous": 452,
+  "rbh": 4,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.9999999999999999,
+   "0.1": 0.9999999999999999
+  },
+  "single_doc_files": 6,
+  "decoy_emitted_mean": 0.0
+ },
+ "strict": {
+  "ref_docs": 427,
+  "port_docs": 765,
+  "ambiguous": 424,
+  "rbh": 2,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.9999999999999999,
+   "0.1": 0.9999999999999999
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "codekept": {
+  "ref_docs": 436,
+  "port_docs": 783,
+  "ambiguous": 433,
+  "rbh": 2,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": 1.0000000000000002,
+   "0.1": 1.0000000000000002
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "fullgap": {
+  "ref_docs": 453,
+  "port_docs": 792,
+  "ambiguous": 427,
+  "rbh": 18,
+  "cutoff": 0.8766254692643638,
+  "emitted": 13,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.8766254692643638,
+   "0.1": 0.8766254692643638
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "dedup": {
+  "ref_docs": 435,
+  "port_docs": 394,
+  "ambiguous": 1,
+  "rbh": 357,
+  "cutoff": 1.0,
+  "emitted": 195,
+  "sweep": {
+   "0.001": 1.0000000000000002,
+   "0.05": 0.6263476022551175,
+   "0.1": 0.49865405058239787
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 1.0
+ }
+}

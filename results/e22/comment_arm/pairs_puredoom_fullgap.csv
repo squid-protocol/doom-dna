@@ -1,0 +1,14 @@
+rank,cosine,ref_program,ref_row,ref_fid,ref_name,ref_loc,ref_leak,port_row,port_fid,port_name,port_loc,port_file
+1,1.000000,linuxdoom,541,542,P_Thrust,11,name,1373,1374,P_Thrust,7,src/DOOM/p_user.c
+2,1.000000,linuxdoom,91,92,wipe_shittyColMajorXform,21,prose,929,930,wipe_shittyColMajorXform,16,src/DOOM/f_wipe.c
+3,1.000000,linuxdoom,497,498,P_LoadVertexes,31,name,1330,1331,P_LoadVertexes,31,src/DOOM/p_setup.c
+4,1.000000,linuxdoom,372,373,T_MovePlane,156,prose,1206,1207,T_MovePlane,154,src/DOOM/p_floor.c
+5,0.994209,linuxdoom,567,568,R_DrawColumn,44,name,1398,1399,R_DrawColumn,54,src/DOOM/r_draw.c
+6,0.990595,linuxdoom,22,23,AM_getIslope,15,name,859,860,AM_getIslope,11,src/DOOM/am_map.c
+7,0.983417,linuxdoom,378,379,P_GiveAmmo,88,name,1212,1213,P_GiveAmmo,94,src/DOOM/p_inter.c
+8,0.980439,linuxdoom,653,654,ST_refreshBackground,14,name,1485,1486,ST_refreshBackground,12,src/DOOM/st_stuff.c
+9,0.976412,linuxdoom,529,530,P_InitSwitchList,42,name,1362,1363,P_InitSwitchList,30,src/DOOM/p_switch.c
+10,0.952551,linuxdoom,729,730,Z_ClearZone,20,name,1561,1562,Z_ClearZone,20,src/DOOM/z_zone.c
+11,0.948969,linuxdoom,554,555,R_DrawColumnInCache,35,name,1386,1387,R_DrawColumnInCache,30,src/DOOM/r_data.c
+12,0.921306,linuxdoom,116,117,G_CmdChecksum,10,name,954,955,G_CmdChecksum,10,src/DOOM/g_game.c
+13,0.876625,linuxdoom,76,77,F_StartFinale,96,name,914,915,F_StartFinale,95,src/DOOM/f_finale.c

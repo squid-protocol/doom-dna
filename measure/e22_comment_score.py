@@ -6,6 +6,11 @@ Deviations recorded at freeze:
 * S-1 P2 comparator: E12 committed full lists only for G2, S and E3c. For F0 and F1c the recall is bounded from above by
   E12's committed true-pair count divided by the E22 denominator (conservative for P2).
 * S-2 Name key exactly as E12 scored translations: e7_names.name_key equal and not in the E7 stoplist.
+* S-3 (2026-11-29, after the first scoring run was read): E9's engine_row and E12's list rows index the scanner table
+  built with min_loc=3 (scan rows with loc >= 3, in scan order), not all scan rows. The frozen scorer joined them to the
+  comment arm's all-row index, so the text-arbiter precision and the P2 comparators were computed on the wrong
+  functions. Fixed by converting rows with to_trow / from_trow (verified: names line up exactly on linuxdoom,
+  kocoa-doom, gore, managed-doom). The wrong output is kept as E22_COMMENT_SCORES_superseded_S3.md. Nothing else changed.
 usage: python3 -I e22_comment_score.py
 """
 import csv, json, math, sys
@@ -25,6 +30,14 @@ E12 = REPO / "results" / "e12"
 STOP = frozenset(l.strip() for l in open("/srv/storage_16tb/projects/doom-dna-worktrees/e7-three-trees/manifest/name_stoplist.txt")
                  if l.strip() and not l.startswith("#"))
 SL = E.VF + E.BF + E.RA
+
+
+def to_trow(funcs):
+    m, k = {}, 0
+    for f in funcs:
+        if f["loc"] >= 3:
+            m[f["row"]] = k; k += 1
+    return m
 
 
 def wilson(k, n, z=1.959964):
@@ -94,12 +107,14 @@ def cluster_boot(flags, clusters, B=10000, seed=224):
 def e12_comparator(prog, denom_pairs, denom_refs, rf, pf):
     out = {}
     lp = E12 / f"lists_{prog}.json"
+    rback = {v: k for k, v in to_trow(rf).items()}; pback = {v: k for k, v in to_trow(pf).items()}
     rloc = {f["row"]: f["loc"] for f in rf}; ploc = {f["row"]: f["loc"] for f in pf}
     rname = {f["row"]: f["name"] for f in rf}; pname = {f["row"]: f["name"] for f in pf}
     if lp.exists():
         L = json.load(open(lp))
         for rung, lst in L.items():
-            lst = [(a, b) for a, b, _ in lst if ploc.get(a, 0) >= 6 and rloc.get(b, 0) >= 6]
+            lst = [(pback.get(a, -1), rback.get(b, -1)) for a, b, _ in lst]
+            lst = [(a, b) for a, b in lst if ploc.get(a, 0) >= 6 and rloc.get(b, 0) >= 6]
             tr = sum(nk(rname.get(b, ""), pname.get(a, "")) for a, b in lst)
             got = {b for a, b in lst if (b, a) in denom_pairs}
             out[rung] = dict(emitted=len(lst), precision=tr / len(lst) if lst else float("nan"),
@@ -156,9 +171,9 @@ def main():
                     byleak[p["ref_leak"]][0] += fl; byleak[p["ref_leak"]][1] += 1
                 rec["by_leak"] = {k2: f"{a}/{b}" for k2, (a, b) in byleak.items()}
                 if prog in SL:
-                    lab = tr = 0
+                    lab = tr = 0; pt = to_trow(pf); rt = to_trow(rf)
                     for p in lin:
-                        ph = hash_of.get(prog, {}).get(int(p["port_row"])); rh = hash_of.get("linuxdoom", {}).get(int(p["ref_row"]))
+                        ph = hash_of.get(prog, {}).get(pt.get(int(p["port_row"]), -1)); rh = hash_of.get("linuxdoom", {}).get(rt.get(int(p["ref_row"]), -1))
                         if ph is None or rh is None: continue
                         lab += 1; tr += (ph, rh) in j06.get(prog, set())
                     rec.update(text_labelled=lab, text_true=tr, text_precision=tr / lab if lab else float("nan"))
