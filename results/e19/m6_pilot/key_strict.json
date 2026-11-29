@@ -1,0 +1,1307 @@
+{
+ "I081": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed-with-dissent",
+  "state_n": 41,
+  "partner_letter": "A",
+  "port_fid": 63,
+  "target_name": "GivePower"
+ },
+ "I008": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed",
+  "state_n": 145,
+  "partner_letter": "B",
+  "port_fid": 124,
+  "target_name": "p_BoxOnLineSide"
+ },
+ "I073": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed",
+  "state_n": 50,
+  "partner_letter": "B",
+  "port_fid": 251,
+  "target_name": "SetThingPosition"
+ },
+ "I015": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed-with-dissent",
+  "state_n": 18,
+  "partner_letter": "E",
+  "port_fid": 78,
+  "target_name": "t_MoveFloor"
+ },
+ "I110": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed",
+  "state_n": 128,
+  "partner_letter": "A",
+  "port_fid": 157,
+  "target_name": "P_MobjThinker"
+ },
+ "I120": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed-with-dissent",
+  "state_n": 32,
+  "partner_letter": "D",
+  "port_fid": 162,
+  "target_name": "P_SpawnPlayer"
+ },
+ "I131": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "split",
+  "state_n": 54,
+  "partner_letter": "E",
+  "port_fid": 138,
+  "target_name": "P_GetSafeBlockX"
+ },
+ "I031": {
+  "kind": "near_miss",
+  "port": "gore",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 130,
+  "target_name": "p_SetThingPosition"
+ },
+ "I143": {
+  "kind": "identical",
+  "port": "prboom-plus",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": "E",
+  "port_fid": 47,
+  "target_name": "A_VileAttack"
+ },
+ "I116": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed-with-dissent",
+  "state_n": 32,
+  "partner_letter": "E",
+  "port_fid": 55,
+  "target_name": "A_PainShootSkull"
+ },
+ "I013": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed-with-dissent",
+  "state_n": 18,
+  "partner_letter": "C",
+  "port_fid": 47,
+  "target_name": "a_FatRaise"
+ },
+ "I126": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "suggested",
+  "state_n": 45,
+  "partner_letter": "B",
+  "port_fid": 83,
+  "target_name": "A_Mushroom"
+ },
+ "I107": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed",
+  "state_n": 128,
+  "partner_letter": "A",
+  "port_fid": 112,
+  "target_name": "PTR_UseTraverse"
+ },
+ "I106": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed",
+  "state_n": 128,
+  "partner_letter": "B",
+  "port_fid": 4,
+  "target_name": "P_CheckMissileRange"
+ },
+ "I058": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "suggested",
+  "state_n": 12,
+  "partner_letter": "B",
+  "port_fid": 204,
+  "target_name": "A_Fire"
+ },
+ "I055": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "suggested",
+  "state_n": 12,
+  "partner_letter": "E",
+  "port_fid": 90,
+  "target_name": "SpawnPlayerMissile"
+ },
+ "I122": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "suggested",
+  "state_n": 45,
+  "partner_letter": "E",
+  "port_fid": 43,
+  "target_name": "A_StartFire"
+ },
+ "I062": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "split",
+  "state_n": 103,
+  "partner_letter": "D",
+  "port_fid": 32,
+  "target_name": "SetThingPosition"
+ },
+ "I003": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed",
+  "state_n": 145,
+  "partner_letter": "D",
+  "port_fid": 8,
+  "target_name": "ev_DoDoor"
+ },
+ "I053": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "suggested",
+  "state_n": 12,
+  "partner_letter": "A",
+  "port_fid": 87,
+  "target_name": "LightTurnOn"
+ },
+ "I086": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed-with-dissent",
+  "state_n": 41,
+  "partner_letter": "C",
+  "port_fid": 253,
+  "target_name": "CheckLine"
+ },
+ "I061": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "split",
+  "state_n": 103,
+  "partner_letter": "D",
+  "port_fid": 22,
+  "target_name": "IsNetGame"
+ },
+ "I096": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "split",
+  "state_n": 124,
+  "partner_letter": "E",
+  "port_fid": 45,
+  "target_name": "Run"
+ },
+ "I102": {
+  "kind": "near_miss",
+  "port": "managed-doom",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 45,
+  "target_name": "Run"
+ },
+ "I124": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "suggested",
+  "state_n": 45,
+  "partner_letter": "A",
+  "port_fid": 306,
+  "target_name": "EV_LightTurnOnPartway"
+ },
+ "I043": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed",
+  "state_n": 47,
+  "partner_letter": "D",
+  "port_fid": 120,
+  "target_name": "MovePlane"
+ },
+ "I072": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed",
+  "state_n": 50,
+  "partner_letter": "A",
+  "port_fid": 70,
+  "target_name": "SpawnStrobeFlash"
+ },
+ "I127": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "suggested",
+  "state_n": 45,
+  "partner_letter": "A",
+  "port_fid": 89,
+  "target_name": "A_RandomJump"
+ },
+ "I019": {
+  "kind": "target",
+  "port": "gore",
+  "state": "suggested",
+  "state_n": 31,
+  "partner_letter": "D",
+  "port_fid": 24,
+  "target_name": "a_PosAttack"
+ },
+ "I089": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "suggested",
+  "state_n": 21,
+  "partner_letter": "A",
+  "port_fid": 108,
+  "target_name": "FaceTarget"
+ },
+ "I042": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed",
+  "state_n": 47,
+  "partner_letter": "D",
+  "port_fid": 231,
+  "target_name": "A_WeaponReady"
+ },
+ "I115": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed-with-dissent",
+  "state_n": 32,
+  "partner_letter": "C",
+  "port_fid": 284,
+  "target_name": "P_StartButton"
+ },
+ "I052": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "suggested",
+  "state_n": 12,
+  "partner_letter": "A",
+  "port_fid": 250,
+  "target_name": "StartButton"
+ },
+ "I030": {
+  "kind": "target",
+  "port": "gore",
+  "state": "split",
+  "state_n": 32,
+  "partner_letter": "A",
+  "port_fid": 42,
+  "target_name": "a_StartFire"
+ },
+ "I103": {
+  "kind": "near_miss",
+  "port": "managed-doom",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 208,
+  "target_name": "TurnTagLightsOff"
+ },
+ "I069": {
+  "kind": "near_miss",
+  "port": "mochadoom",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 61,
+  "target_name": "DoLockedDoor"
+ },
+ "I095": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "split",
+  "state_n": 124,
+  "partner_letter": "B",
+  "port_fid": 328,
+  "target_name": "GetNewValidCount"
+ },
+ "I020": {
+  "kind": "target",
+  "port": "gore",
+  "state": "suggested",
+  "state_n": 31,
+  "partner_letter": "A",
+  "port_fid": 71,
+  "target_name": "a_BrainExplode"
+ },
+ "I017": {
+  "kind": "target",
+  "port": "gore",
+  "state": "suggested",
+  "state_n": 31,
+  "partner_letter": "D",
+  "port_fid": 67,
+  "target_name": "a_CloseShotgun2"
+ },
+ "I114": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed-with-dissent",
+  "state_n": 32,
+  "partner_letter": "D",
+  "port_fid": 293,
+  "target_name": "P_RemoveActivePlat"
+ },
+ "I100": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "split",
+  "state_n": 124,
+  "partner_letter": "D",
+  "port_fid": 88,
+  "target_name": "UpdateFrameInterpolationInfo"
+ },
+ "I028": {
+  "kind": "target",
+  "port": "gore",
+  "state": "split",
+  "state_n": 32,
+  "partner_letter": "C",
+  "port_fid": 70,
+  "target_name": "a_BrainScream"
+ },
+ "I109": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed",
+  "state_n": 128,
+  "partner_letter": "B",
+  "port_fid": 31,
+  "target_name": "A_TroopAttack"
+ },
+ "I064": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "split",
+  "state_n": 103,
+  "partner_letter": "E",
+  "port_fid": 203,
+  "target_name": "A_FireCrackle"
+ },
+ "I048": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed-with-dissent",
+  "state_n": 47,
+  "partner_letter": "D",
+  "port_fid": 100,
+  "target_name": "TryWalk"
+ },
+ "I070": {
+  "kind": "near_miss",
+  "port": "mochadoom",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 104,
+  "target_name": "XYMovement"
+ },
+ "I082": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed-with-dissent",
+  "state_n": 41,
+  "partner_letter": "E",
+  "port_fid": 96,
+  "target_name": "LookForPlayers"
+ },
+ "I140": {
+  "kind": "near_miss",
+  "port": "prboom-plus",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 225,
+  "target_name": "P_SpawnDoorRaiseIn5Mins"
+ },
+ "I139": {
+  "kind": "near_miss",
+  "port": "prboom-plus",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 304,
+  "target_name": "EV_TurnTagLightsOff"
+ },
+ "I138": {
+  "kind": "near_miss",
+  "port": "prboom-plus",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 197,
+  "target_name": "A_FirePlasma"
+ },
+ "I016": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed-with-dissent",
+  "state_n": 18,
+  "partner_letter": "C",
+  "port_fid": 16,
+  "target_name": "p_Move"
+ },
+ "I039": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed",
+  "state_n": 47,
+  "partner_letter": "C",
+  "port_fid": 137,
+  "target_name": "SpawnMobj"
+ },
+ "I129": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "split",
+  "state_n": 54,
+  "partner_letter": "E",
+  "port_fid": 97,
+  "target_name": "PIT_CheckLine"
+ },
+ "I027": {
+  "kind": "target",
+  "port": "gore",
+  "state": "split",
+  "state_n": 32,
+  "partner_letter": "A",
+  "port_fid": 54,
+  "target_name": "a_PainDie"
+ },
+ "I134": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "split",
+  "state_n": 54,
+  "partner_letter": "C",
+  "port_fid": 187,
+  "target_name": "A_CheckReload"
+ },
+ "I009": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed-with-dissent",
+  "state_n": 18,
+  "partner_letter": "A",
+  "port_fid": 17,
+  "target_name": "p_TryWalk"
+ },
+ "I050": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed-with-dissent",
+  "state_n": 47,
+  "partner_letter": "B",
+  "port_fid": 39,
+  "target_name": "ThingHeightClip"
+ },
+ "I035": {
+  "kind": "near_miss",
+  "port": "gore",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 125,
+  "target_name": "p_PointOnDivlineSide"
+ },
+ "I090": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "suggested",
+  "state_n": 21,
+  "partner_letter": "C",
+  "port_fid": 200,
+  "target_name": "BuildStairs"
+ },
+ "I071": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed",
+  "state_n": 50,
+  "partner_letter": "B",
+  "port_fid": 183,
+  "target_name": "MovePlane"
+ },
+ "I087": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "suggested",
+  "state_n": 21,
+  "partner_letter": "A",
+  "port_fid": 196,
+  "target_name": "StopPlatform"
+ },
+ "I047": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed-with-dissent",
+  "state_n": 47,
+  "partner_letter": "A",
+  "port_fid": 81,
+  "target_name": "SpawnLightFlash"
+ },
+ "I108": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed",
+  "state_n": 128,
+  "partner_letter": "C",
+  "port_fid": 268,
+  "target_name": "P_PlayerInSpecialSector"
+ },
+ "I119": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed-with-dissent",
+  "state_n": 32,
+  "partner_letter": "B",
+  "port_fid": 42,
+  "target_name": "A_VileStart"
+ },
+ "I093": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "suggested",
+  "state_n": 21,
+  "partner_letter": "D",
+  "port_fid": 178,
+  "target_name": "SectorAction"
+ },
+ "I105": {
+  "kind": "near_miss",
+  "port": "managed-doom",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 126,
+  "target_name": "Metal"
+ },
+ "I023": {
+  "kind": "target",
+  "port": "gore",
+  "state": "suggested",
+  "state_n": 31,
+  "partner_letter": "B",
+  "port_fid": 76,
+  "target_name": "a_PlayerScream"
+ },
+ "I022": {
+  "kind": "target",
+  "port": "gore",
+  "state": "suggested",
+  "state_n": 31,
+  "partner_letter": "A",
+  "port_fid": 61,
+  "target_name": "a_BossDeath"
+ },
+ "I040": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed",
+  "state_n": 47,
+  "partner_letter": "A",
+  "port_fid": 67,
+  "target_name": "CheckMissileRange"
+ },
+ "I133": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "split",
+  "state_n": 54,
+  "partner_letter": "D",
+  "port_fid": 139,
+  "target_name": "P_GetSafeBlockY"
+ },
+ "I045": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed-with-dissent",
+  "state_n": 47,
+  "partner_letter": "A",
+  "port_fid": 33,
+  "target_name": "LineOpening"
+ },
+ "I111": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed",
+  "state_n": 128,
+  "partner_letter": "D",
+  "port_fid": 143,
+  "target_name": "P_SightPathTraverse"
+ },
+ "I021": {
+  "kind": "target",
+  "port": "gore",
+  "state": "suggested",
+  "state_n": 31,
+  "partner_letter": "A",
+  "port_fid": 174,
+  "target_name": "a_Saw"
+ },
+ "I121": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed-with-dissent",
+  "state_n": 32,
+  "partner_letter": "E",
+  "port_fid": 292,
+  "target_name": "P_AddActivePlat"
+ },
+ "I056": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "suggested",
+  "state_n": 12,
+  "partner_letter": "E",
+  "port_fid": 191,
+  "target_name": "A_PainShootSkull"
+ },
+ "I130": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "split",
+  "state_n": 54,
+  "partner_letter": "C",
+  "port_fid": 294,
+  "target_name": "P_RemoveAllActivePlats"
+ },
+ "I113": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed",
+  "state_n": 128,
+  "partner_letter": "D",
+  "port_fid": 201,
+  "target_name": "A_FireShotgun"
+ },
+ "I032": {
+  "kind": "near_miss",
+  "port": "gore",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 148,
+  "target_name": "p_SpawnPlayer"
+ },
+ "I101": {
+  "kind": "near_miss",
+  "port": "managed-doom",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 322,
+  "target_name": "LoadThings"
+ },
+ "I078": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed",
+  "state_n": 50,
+  "partner_letter": "A",
+  "port_fid": 161,
+  "target_name": "TraverseIntercepts"
+ },
+ "I068": {
+  "kind": "near_miss",
+  "port": "mochadoom",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 25,
+  "target_name": "IsAutoMapActive"
+ },
+ "I011": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed-with-dissent",
+  "state_n": 18,
+  "partner_letter": "E",
+  "port_fid": 192,
+  "target_name": "p_DivlineSide"
+ },
+ "I083": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed-with-dissent",
+  "state_n": 41,
+  "partner_letter": "C",
+  "port_fid": 72,
+  "target_name": "FindMinSurroundingLight"
+ },
+ "I034": {
+  "kind": "near_miss",
+  "port": "gore",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 8,
+  "target_name": "ev_DoDoor"
+ },
+ "I036": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed",
+  "state_n": 47,
+  "partner_letter": "D",
+  "port_fid": 159,
+  "target_name": "A_FaceTarget"
+ },
+ "I063": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "split",
+  "state_n": 103,
+  "partner_letter": "C",
+  "port_fid": 166,
+  "target_name": "A_FireBFG"
+ },
+ "I001": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed",
+  "state_n": 145,
+  "partner_letter": "D",
+  "port_fid": 110,
+  "target_name": "p_SlideMove"
+ },
+ "I092": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "suggested",
+  "state_n": 21,
+  "partner_letter": "B",
+  "port_fid": 288,
+  "target_name": "CheckSight"
+ },
+ "I123": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "suggested",
+  "state_n": 45,
+  "partner_letter": "E",
+  "port_fid": 56,
+  "target_name": "A_PainAttack"
+ },
+ "I075": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed",
+  "state_n": 50,
+  "partner_letter": "C",
+  "port_fid": 53,
+  "target_name": "SpawnPuff"
+ },
+ "I059": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "split",
+  "state_n": 103,
+  "partner_letter": "E",
+  "port_fid": 194,
+  "target_name": "A_SkelMissile"
+ },
+ "I145": {
+  "kind": "identical",
+  "port": "prboom-plus",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": "A",
+  "port_fid": 263,
+  "target_name": "P_FindMinSurroundingLight"
+ },
+ "I012": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed-with-dissent",
+  "state_n": 18,
+  "partner_letter": "A",
+  "port_fid": 185,
+  "target_name": "a_Light0"
+ },
+ "I051": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed-with-dissent",
+  "state_n": 47,
+  "partner_letter": "A",
+  "port_fid": 35,
+  "target_name": "BlockLinesIterator"
+ },
+ "I049": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed-with-dissent",
+  "state_n": 47,
+  "partner_letter": "D",
+  "port_fid": 154,
+  "target_name": "UseTraverse"
+ },
+ "I144": {
+  "kind": "identical",
+  "port": "prboom-plus",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": "E",
+  "port_fid": 52,
+  "target_name": "A_SkullAttack"
+ },
+ "I077": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed",
+  "state_n": 50,
+  "partner_letter": "A",
+  "port_fid": 195,
+  "target_name": "ActivateInStasis"
+ },
+ "I025": {
+  "kind": "target",
+  "port": "gore",
+  "state": "split",
+  "state_n": 32,
+  "partner_letter": "A",
+  "port_fid": 11,
+  "target_name": "p_SpawnDoorRaiseIn5Mins"
+ },
+ "I097": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "split",
+  "state_n": 124,
+  "partner_letter": "D",
+  "port_fid": 162,
+  "target_name": "Platform"
+ },
+ "I038": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed",
+  "state_n": 47,
+  "partner_letter": "E",
+  "port_fid": 131,
+  "target_name": "CrossBSPNode"
+ },
+ "I014": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed-with-dissent",
+  "state_n": 18,
+  "partner_letter": "C",
+  "port_fid": 50,
+  "target_name": "a_FatAttack3"
+ },
+ "I135": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "split",
+  "state_n": 54,
+  "partner_letter": "A",
+  "port_fid": 68,
+  "target_name": "A_OpenShotgun2"
+ },
+ "I002": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed",
+  "state_n": 145,
+  "partner_letter": "C",
+  "port_fid": 219,
+  "target_name": "p_UseSpecialLine"
+ },
+ "I091": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "suggested",
+  "state_n": 21,
+  "partner_letter": "A",
+  "port_fid": 203,
+  "target_name": "RemoveActiveCeiling"
+ },
+ "I060": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "split",
+  "state_n": 103,
+  "partner_letter": "E",
+  "port_fid": 195,
+  "target_name": "A_SkelWhoosh"
+ },
+ "I065": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "split",
+  "state_n": 103,
+  "partner_letter": "D",
+  "port_fid": 257,
+  "target_name": "getThinkerCap"
+ },
+ "I044": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed-with-dissent",
+  "state_n": 47,
+  "partner_letter": "B",
+  "port_fid": 235,
+  "target_name": "A_Light0"
+ },
+ "I125": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "suggested",
+  "state_n": 45,
+  "partner_letter": "E",
+  "port_fid": 74,
+  "target_name": "A_BrainScream"
+ },
+ "I007": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed",
+  "state_n": 145,
+  "partner_letter": "A",
+  "port_fid": 160,
+  "target_name": "p_AddActivePlat"
+ },
+ "I084": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed-with-dissent",
+  "state_n": 41,
+  "partner_letter": "B",
+  "port_fid": 99,
+  "target_name": "TryWalk"
+ },
+ "I026": {
+  "kind": "target",
+  "port": "gore",
+  "state": "split",
+  "state_n": 32,
+  "partner_letter": "A",
+  "port_fid": 28,
+  "target_name": "a_SpidRefire"
+ },
+ "I005": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed",
+  "state_n": 145,
+  "partner_letter": "A",
+  "port_fid": 210,
+  "target_name": "p_ShootSpecialLine"
+ },
+ "I076": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed",
+  "state_n": 50,
+  "partner_letter": "E",
+  "port_fid": 61,
+  "target_name": "GiveArmor"
+ },
+ "I024": {
+  "kind": "target",
+  "port": "gore",
+  "state": "split",
+  "state_n": 32,
+  "partner_letter": "D",
+  "port_fid": 0,
+  "target_name": "t_MoveCeiling"
+ },
+ "I112": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed",
+  "state_n": 128,
+  "partner_letter": "B",
+  "port_fid": 192,
+  "target_name": "A_Punch"
+ },
+ "I099": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "split",
+  "state_n": 124,
+  "partner_letter": "A",
+  "port_fid": 184,
+  "target_name": "GetNextSector"
+ },
+ "I128": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "suggested",
+  "state_n": 45,
+  "partner_letter": "C",
+  "port_fid": 305,
+  "target_name": "EV_LightTurnOn"
+ },
+ "I142": {
+  "kind": "identical",
+  "port": "prboom-plus",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": "E",
+  "port_fid": 248,
+  "target_name": "P_FindLowestFloorSurrounding"
+ },
+ "I136": {
+  "kind": "near_miss",
+  "port": "prboom-plus",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 167,
+  "target_name": "P_CheckMissileSpawn"
+ },
+ "I118": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed-with-dissent",
+  "state_n": 32,
+  "partner_letter": "B",
+  "port_fid": 203,
+  "target_name": "A_FireCGun"
+ },
+ "I006": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed",
+  "state_n": 145,
+  "partner_letter": "E",
+  "port_fid": 151,
+  "target_name": "p_SpawnBlood"
+ },
+ "I041": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed",
+  "state_n": 47,
+  "partner_letter": "E",
+  "port_fid": 104,
+  "target_name": "XYMovement"
+ },
+ "I037": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed",
+  "state_n": 47,
+  "partner_letter": "B",
+  "port_fid": 88,
+  "target_name": "CheckMissileSpawn"
+ },
+ "I033": {
+  "kind": "near_miss",
+  "port": "gore",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 70,
+  "target_name": "a_BrainScream"
+ },
+ "I085": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed-with-dissent",
+  "state_n": 41,
+  "partner_letter": "B",
+  "port_fid": 186,
+  "target_name": "FindHighestFloorSurrounding"
+ },
+ "I094": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "split",
+  "state_n": 124,
+  "partner_letter": "E",
+  "port_fid": 222,
+  "target_name": "Update"
+ },
+ "I018": {
+  "kind": "target",
+  "port": "gore",
+  "state": "suggested",
+  "state_n": 31,
+  "partner_letter": "D",
+  "port_fid": 53,
+  "target_name": "a_PainAttack"
+ },
+ "I067": {
+  "kind": "near_miss",
+  "port": "mochadoom",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 195,
+  "target_name": "A_SkelWhoosh"
+ },
+ "I117": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "confirmed-with-dissent",
+  "state_n": 32,
+  "partner_letter": "B",
+  "port_fid": 9,
+  "target_name": "P_TryWalk"
+ },
+ "I088": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "suggested",
+  "state_n": 21,
+  "partner_letter": "A",
+  "port_fid": 318,
+  "target_name": "BFGSpray"
+ },
+ "I004": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed",
+  "state_n": 145,
+  "partner_letter": "B",
+  "port_fid": 4,
+  "target_name": "p_ActivateInStasisCeiling"
+ },
+ "I132": {
+  "kind": "target",
+  "port": "prboom-plus",
+  "state": "split",
+  "state_n": 54,
+  "partner_letter": "C",
+  "port_fid": 125,
+  "target_name": "P_MapStart"
+ },
+ "I010": {
+  "kind": "target",
+  "port": "gore",
+  "state": "confirmed-with-dissent",
+  "state_n": 18,
+  "partner_letter": "E",
+  "port_fid": 144,
+  "target_name": "p_MobjThinker"
+ },
+ "I137": {
+  "kind": "near_miss",
+  "port": "prboom-plus",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 151,
+  "target_name": "P_CheckSight"
+ },
+ "I080": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed-with-dissent",
+  "state_n": 41,
+  "partner_letter": "E",
+  "port_fid": 130,
+  "target_name": "VileCheck"
+ },
+ "I104": {
+  "kind": "near_miss",
+  "port": "managed-doom",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 163,
+  "target_name": "Run"
+ },
+ "I029": {
+  "kind": "target",
+  "port": "gore",
+  "state": "split",
+  "state_n": 32,
+  "partner_letter": "E",
+  "port_fid": 72,
+  "target_name": "a_BrainDie"
+ },
+ "I098": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "split",
+  "state_n": 124,
+  "partner_letter": "E",
+  "port_fid": 57,
+  "target_name": "ItemPickup"
+ },
+ "I046": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "confirmed-with-dissent",
+  "state_n": 47,
+  "partner_letter": "C",
+  "port_fid": 177,
+  "target_name": "A_HeadAttack"
+ },
+ "I057": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "suggested",
+  "state_n": 12,
+  "partner_letter": "C",
+  "port_fid": 162,
+  "target_name": "A_FireShotgun2"
+ },
+ "I054": {
+  "kind": "target",
+  "port": "mochadoom",
+  "state": "suggested",
+  "state_n": 12,
+  "partner_letter": "E",
+  "port_fid": 172,
+  "target_name": "A_BFGSpray"
+ },
+ "I074": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed",
+  "state_n": 50,
+  "partner_letter": "B",
+  "port_fid": 236,
+  "target_name": "SpawnPlayerMissile"
+ },
+ "I066": {
+  "kind": "near_miss",
+  "port": "mochadoom",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": null,
+  "port_fid": 191,
+  "target_name": "A_PainShootSkull"
+ },
+ "I141": {
+  "kind": "identical",
+  "port": "prboom-plus",
+  "state": "calibration",
+  "state_n": 0,
+  "partner_letter": "E",
+  "port_fid": 158,
+  "target_name": "P_SubstNullMobj"
+ },
+ "I079": {
+  "kind": "target",
+  "port": "managed-doom",
+  "state": "confirmed-with-dissent",
+  "state_n": 41,
+  "partner_letter": "A",
+  "port_fid": 158,
+  "target_name": "AddLineIntercepts"
+ }
+}
