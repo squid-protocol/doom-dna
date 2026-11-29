@@ -1,0 +1,48 @@
+{
+ "port": "mochadoom",
+ "config": "full",
+ "variant": "S6",
+ "functions": 244,
+ "eligible_pairs": 84,
+ "form_A_obs": 0.2523238500917072,
+ "form_B_obs": 0.39439008480104365,
+ "window": 24,
+ "draws": 10,
+ "prev_form_A_obs": 0.2523238500917072,
+ "prev_form_B_obs": 0.39439008480104365,
+ "prev_label_shuffle_null_A": 0.009133927885186422,
+ "prev_eligible": 84,
+ "observed_reproduces_prev": true,
+ "null_P_A_range": [
+  0.0017006802721088435,
+  0.014550264550264551
+ ],
+ "null_P_B_range": [
+  0.015151515151515152,
+  0.11274509803921569
+ ],
+ "null_R_A_range": [
+  0.0008503401360544217,
+  0.004365079365079365
+ ],
+ "null_R_B_range": [
+  0.001141552511415525,
+  0.0073059360730593605
+ ],
+ "null_PR_A_range": [
+  0.0,
+  0.011904761904761904
+ ],
+ "null_PR_B_range": [
+  0.0,
+  0.027777777777777776
+ ],
+ "null_envelope_A_max": 0.014550264550264551,
+ "null_envelope_B_max": 0.11274509803921569,
+ "observed_exceeds_envelope_A": true,
+ "observed_exceeds_envelope_B": true,
+ "share_windows_above_P_max": 0.7692307692307693,
+ "share_windows_above_envelope_max": 0.7692307692307693,
+ "combined_outcome_P": "combined breakdown at rank 193 of 244 (79% of the list)",
+ "combined_outcome_envelope": "combined breakdown at rank 193 of 244 (79% of the list)"
+}

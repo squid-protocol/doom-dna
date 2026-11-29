@@ -1,0 +1,48 @@
+{
+ "port": "gore",
+ "config": "behaviour_blind",
+ "variant": "S5",
+ "functions": 226,
+ "eligible_pairs": 192,
+ "form_A_obs": 0.5716270563926814,
+ "form_B_obs": 0.9873417721518988,
+ "window": 23,
+ "draws": 10,
+ "prev_form_A_obs": 0.5716270563926814,
+ "prev_form_B_obs": 0.9873417721518988,
+ "prev_label_shuffle_null_A": 0.00869195428151514,
+ "prev_eligible": 192,
+ "observed_reproduces_prev": true,
+ "null_P_A_range": [
+  0.0024367559523809524,
+  0.011030505952380953
+ ],
+ "null_P_B_range": [
+  0.027777777777777776,
+  0.0726950354609929
+ ],
+ "null_R_A_range": [
+  0.0,
+  0.0039641203703703705
+ ],
+ "null_R_B_range": [
+  0.0,
+  0.00949367088607595
+ ],
+ "null_PR_A_range": [
+  0.0,
+  0.0014467592592592594
+ ],
+ "null_PR_B_range": [
+  0.0,
+  0.014981273408239699
+ ],
+ "null_envelope_A_max": 0.011030505952380953,
+ "null_envelope_B_max": 0.0726950354609929,
+ "observed_exceeds_envelope_A": true,
+ "observed_exceeds_envelope_B": true,
+ "share_windows_above_P_max": 1.0,
+ "share_windows_above_envelope_max": 1.0,
+ "combined_outcome_P": "above the null throughout",
+ "combined_outcome_envelope": "above the null throughout"
+}

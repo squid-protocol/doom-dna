@@ -1,0 +1,48 @@
+{
+ "port": "mochadoom",
+ "config": "behaviour_blind",
+ "variant": "S3",
+ "functions": 244,
+ "eligible_pairs": 133,
+ "form_A_obs": 0.2305060645286209,
+ "form_B_obs": 0.8960164141414142,
+ "window": 24,
+ "draws": 10,
+ "prev_form_A_obs": 0.2305060645286209,
+ "prev_form_B_obs": 0.8960164141414142,
+ "prev_label_shuffle_null_A": 0.003332046573293961,
+ "prev_eligible": 133,
+ "observed_reproduces_prev": true,
+ "null_P_A_range": [
+  0.0,
+  0.004215709102927148
+ ],
+ "null_P_B_range": [
+  0.0,
+  0.08181818181818182
+ ],
+ "null_R_A_range": [
+  0.0,
+  0.002327246688148944
+ ],
+ "null_R_B_range": [
+  0.0,
+  0.009375
+ ],
+ "null_PR_A_range": [
+  0.0,
+  0.007518796992481203
+ ],
+ "null_PR_B_range": [
+  0.0,
+  0.03333333333333333
+ ],
+ "null_envelope_A_max": 0.007518796992481203,
+ "null_envelope_B_max": 0.08181818181818182,
+ "observed_exceeds_envelope_A": true,
+ "observed_exceeds_envelope_B": true,
+ "share_windows_above_P_max": 0.9649122807017544,
+ "share_windows_above_envelope_max": 0.9473684210526315,
+ "combined_outcome_P": "combined breakdown at rank 188 of 244 (77% of the list)",
+ "combined_outcome_envelope": "combined breakdown at rank 185 of 244 (76% of the list)"
+}

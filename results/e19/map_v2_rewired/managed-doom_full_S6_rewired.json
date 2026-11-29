@@ -1,0 +1,48 @@
+{
+ "port": "managed-doom",
+ "config": "full",
+ "variant": "S6",
+ "functions": 316,
+ "eligible_pairs": 136,
+ "form_A_obs": 0.2503456510809452,
+ "form_B_obs": 0.48781803781803784,
+ "window": 32,
+ "draws": 10,
+ "prev_form_A_obs": 0.2503456510809452,
+ "prev_form_B_obs": 0.48781803781803784,
+ "prev_label_shuffle_null_A": 0.0064986001366387595,
+ "prev_eligible": 136,
+ "observed_reproduces_prev": true,
+ "null_P_A_range": [
+  0.0,
+  0.007428355957767722
+ ],
+ "null_P_B_range": [
+  0.0,
+  0.049479166666666664
+ ],
+ "null_R_A_range": [
+  0.0,
+  0.005147058823529412
+ ],
+ "null_R_B_range": [
+  0.0,
+  0.016516516516516516
+ ],
+ "null_PR_A_range": [
+  0.0,
+  0.005467571644042232
+ ],
+ "null_PR_B_range": [
+  0.0,
+  0.025423728813559324
+ ],
+ "null_envelope_A_max": 0.007428355957767722,
+ "null_envelope_B_max": 0.049479166666666664,
+ "observed_exceeds_envelope_A": true,
+ "observed_exceeds_envelope_B": true,
+ "share_windows_above_P_max": 0.5754385964912281,
+ "share_windows_above_envelope_max": 0.5719298245614035,
+ "combined_outcome_P": "combined breakdown at rank 259 of 316 (82% of the list)",
+ "combined_outcome_envelope": "combined breakdown at rank 208 of 316 (66% of the list)"
+}
