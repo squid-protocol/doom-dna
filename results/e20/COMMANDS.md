@@ -17,3 +17,7 @@ Python = screen-venv with `PYTHONPATH=/tmp/e20stub` as before; data root as abov
 3. `build_e20.py plan_pass2.json build_p2` (316 of 332 alternates compile; the 16 UNSCORABLE are near-identical panel functions); `gate.py build_p2/chocolate-doom gate_p2.json 6`: 77 of 77 byte-identical on the hooked build; validation `run_swaps.py build_p2 validate_identity_A_FirePistol.jsonl --ids 60 --workers 1`: 65 of 65 identical, counters consistent.
 4. Frozen by the commit titled "FROZEN (binder and rules) before pass 2"; its hash is recorded in the entry below.
 5. Freeze commit: bb6c814 (FROZEN (binder and rules) before pass 2). Run: `run_swaps.py build_p2 controls_pass2.jsonl --workers 6` (1,476 s, 316 alternates, 6,869 demo runs), `summarise_pass2.py` -> `feasibility_summary_pass2.json`; no rule change after the freeze, no second run. Results in `FEASIBILITY_PASS2.md`.
+
+## Step (iii) coverage check (2026-11-29; Amendment 2 v2)
+1. `confirmatory_hosts.py feasibility_functions.json confirmatory_hosts.json`: 230 scope, 150 eligible, 130 after the 20 feasibility hosts, 118 after removing 12 identical-text hosts. Committed with the plan and coverage script as 1564b5e ("FROZEN before the coverage check"); a 4-host smoke run (output deleted, only "something binds" checked) preceded it.
+2. `coverage_check.py` run ONCE (nice 10, 6 compile jobs, screen-venv, `-I`), no crash, no re-run; aggregates in `COVERAGE_CHECK.md/.json`; sealed raw file under `doom-e7-work/e20/coverage_sealed/` (sha256 in the summary), not opened. No rule or binder change.
