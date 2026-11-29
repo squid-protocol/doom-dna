@@ -1,0 +1,12 @@
+{
+ "port": "gore",
+ "config": "full",
+ "variant": "S3",
+ "functions": 226,
+ "window": 23,
+ "draws": 200,
+ "outcome": "breakdown at rank 196 of 226 (87% of the list)",
+ "corroboration_overall": 0.35398230088495575,
+ "contradiction_overall": 0.10176991150442478,
+ "null_corroboration_overall": 0.005214194373401534
+}

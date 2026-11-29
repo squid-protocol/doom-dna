@@ -1,0 +1,28 @@
+{
+ "port": "managed-doom",
+ "config": "full",
+ "variant": "S0",
+ "functions": 316,
+ "states": {
+  "split": 174,
+  "suggested": 112,
+  "confirmed": 29,
+  "confirmed-with-dissent": 1
+ },
+ "grid": {
+  "1,0": 112,
+  "1,1": 167,
+  "1,2": 7,
+  "2,0": 29,
+  "2,1": 1
+ },
+ "strictest_F_G_behaviour": 0,
+ "partner_out_of_scope": 91,
+ "no_partner": 0,
+ "channels": [
+  "F",
+  "G2",
+  "C",
+  "L"
+ ]
+}

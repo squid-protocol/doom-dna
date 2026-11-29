@@ -1,0 +1,12 @@
+{
+ "port": "managed-doom",
+ "config": "behaviour_blind",
+ "variant": "S1",
+ "functions": 316,
+ "window": 32,
+ "draws": 200,
+ "outcome": "never above the null",
+ "corroboration_overall": 0.0,
+ "contradiction_overall": 0.00949367088607595,
+ "null_corroboration_overall": 0.0
+}

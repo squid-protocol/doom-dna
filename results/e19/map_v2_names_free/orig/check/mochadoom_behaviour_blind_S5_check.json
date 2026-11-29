@@ -1,0 +1,10 @@
+{
+ "m1_outcome": true,
+ "m1_overall": true,
+ "m1_null": true,
+ "m4_eligible": true,
+ "m4_A": true,
+ "m4_null": true,
+ "m4_outcome": true,
+ "states": true
+}

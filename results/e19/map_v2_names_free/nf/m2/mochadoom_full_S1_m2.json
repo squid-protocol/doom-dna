@@ -1,0 +1,29 @@
+{
+ "port": "mochadoom",
+ "config": "full",
+ "variant": "S1",
+ "functions": 244,
+ "states": {
+  "suggested": 120,
+  "split": 27,
+  "unsupported": 60,
+  "opposed": 9,
+  "confirmed": 28
+ },
+ "grid": {
+  "0,0": 13,
+  "0,1": 9,
+  "1,0": 120,
+  "1,1": 27,
+  "2,0": 28
+ },
+ "strictest_F_G_behaviour": 0,
+ "partner_out_of_scope": 0,
+ "no_partner": 47,
+ "channels": [
+  "F",
+  "G2",
+  "C",
+  "L"
+ ]
+}

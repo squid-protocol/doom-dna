@@ -1,0 +1,12 @@
+{
+ "port": "mochadoom",
+ "config": "behaviour_blind",
+ "variant": "S5",
+ "functions": 244,
+ "window": 24,
+ "draws": 200,
+ "outcome": "never above the null",
+ "corroboration_overall": 0.0,
+ "contradiction_overall": 0.0,
+ "null_corroboration_overall": 0.0
+}

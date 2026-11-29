@@ -1,0 +1,22 @@
+{
+ "port": "managed-doom",
+ "config": "behaviour_blind",
+ "variant": "S1",
+ "functions": 316,
+ "states": {
+  "unsupported": 242,
+  "suggested": 70,
+  "split": 4
+ },
+ "grid": {
+  "1,0": 70,
+  "1,1": 4
+ },
+ "strictest_F_G_behaviour": 0,
+ "partner_out_of_scope": 9,
+ "no_partner": 242,
+ "channels": [
+  "F",
+  "G2"
+ ]
+}

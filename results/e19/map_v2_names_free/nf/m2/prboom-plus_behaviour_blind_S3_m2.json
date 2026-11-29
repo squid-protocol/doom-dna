@@ -1,0 +1,24 @@
+{
+ "port": "prboom-plus",
+ "config": "behaviour_blind",
+ "variant": "S3",
+ "functions": 311,
+ "states": {
+  "unsupported": 102,
+  "suggested": 165,
+  "split": 18,
+  "confirmed": 26
+ },
+ "grid": {
+  "1,0": 165,
+  "1,1": 18,
+  "2,0": 26
+ },
+ "strictest_F_G_behaviour": 0,
+ "partner_out_of_scope": 0,
+ "no_partner": 102,
+ "channels": [
+  "F",
+  "G2"
+ ]
+}

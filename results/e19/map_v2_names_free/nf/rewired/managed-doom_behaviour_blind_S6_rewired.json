@@ -1,0 +1,43 @@
+{
+ "port": "managed-doom",
+ "config": "behaviour_blind",
+ "variant": "S6",
+ "functions": 316,
+ "eligible_pairs": 213,
+ "form_A_obs": 0.11615066467179143,
+ "form_B_obs": 0.20390273568239667,
+ "window": 32,
+ "draws": 10,
+ "null_P_A_range": [
+  0.0004694835680751174,
+  0.0068522244578582605
+ ],
+ "null_P_B_range": [
+  0.0045871559633027525,
+  0.0663265306122449
+ ],
+ "null_R_A_range": [
+  0.0,
+  0.008763693270735524
+ ],
+ "null_R_B_range": [
+  0.0,
+  0.018832391713747645
+ ],
+ "null_PR_A_range": [
+  0.0,
+  0.004773082942097026
+ ],
+ "null_PR_B_range": [
+  0.0,
+  0.029513888888888885
+ ],
+ "null_envelope_A_max": 0.008763693270735524,
+ "null_envelope_B_max": 0.0663265306122449,
+ "observed_exceeds_envelope_A": true,
+ "observed_exceeds_envelope_B": true,
+ "share_windows_above_P_max": 0.8666666666666667,
+ "share_windows_above_envelope_max": 0.7929824561403509,
+ "combined_outcome_P": "combined breakdown at rank 316 of 316 (100% of the list)",
+ "combined_outcome_envelope": "combined breakdown at rank 316 of 316 (100% of the list)"
+}

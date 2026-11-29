@@ -1,0 +1,227 @@
+port_fid,partner,a,c,state,channel_states
+0,,,,unsupported,
+1,,,,unsupported,
+2,184,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+3,,,,unsupported,
+4,186,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+5,187,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+6,,,,unsupported,
+7,164,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+8,174,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+9,175,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+10,176,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+11,,,,unsupported,
+12,0,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+13,1,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+14,,,,unsupported,
+15,3,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+16,4,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+17,5,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+18,,,,unsupported,
+19,,,,unsupported,
+20,,,,unsupported,
+21,9,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+22,10,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+23,11,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+24,,,,unsupported,
+25,34,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+26,,,,unsupported,
+27,,,,unsupported,
+28,,,,unsupported,
+29,,,,unsupported,
+30,18,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+31,,,,unsupported,
+32,,,,unsupported,
+33,,,,unsupported,
+34,18,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+35,23,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+36,24,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+37,25,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+38,,,,unsupported,
+39,,,,unsupported,
+40,28,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+41,,,,unsupported,
+42,35,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+43,35,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+44,32,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+45,,,,unsupported,
+46,34,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+47,,,,unsupported,
+48,37,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+49,37,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+50,38,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+51,39,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+52,40,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+53,,,,unsupported,
+54,,,,unsupported,
+55,43,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+56,,,,unsupported,
+57,45,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+58,46,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+59,,,,unsupported,
+60,,,,unsupported,
+61,115,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+62,35,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+63,35,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+64,35,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+65,53,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+66,53,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+67,,,,unsupported,
+68,56,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+69,,,,unsupported,
+70,13,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+71,,,,unsupported,
+72,,,,unsupported,
+73,61,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+74,35,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+75,63,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+76,,,,unsupported,
+77,178,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+78,,,,unsupported,
+79,180,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+80,181,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+81,163,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+82,,,,unsupported,
+83,198,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+84,166,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+85,,,,unsupported,
+86,168,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+87,169,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+88,170,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+89,171,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+90,,,,unsupported,
+91,228,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+92,,,,unsupported,
+93,221,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+94,,,,unsupported,
+95,223,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+96,224,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+97,225,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+98,226,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+99,,,,unsupported,
+100,228,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+101,19,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+102,66,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+103,67,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+104,68,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+105,69,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+106,70,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+107,,,,unsupported,
+108,72,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+109,,,,unsupported,
+110,,,,unsupported,
+111,75,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+112,76,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+113,77,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+114,78,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+115,79,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+116,80,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+117,81,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+118,82,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+119,83,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+120,84,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+121,85,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+122,,,,unsupported,
+123,87,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+124,88,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+125,89,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+126,90,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+127,151,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+128,92,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+129,93,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+130,94,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+131,95,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+132,96,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+133,97,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+134,99,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+135,100,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+136,101,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+137,102,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+138,103,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+139,,,,unsupported,
+140,111,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+141,112,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+142,113,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+143,114,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+144,,,,unsupported,
+145,116,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+146,117,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+147,118,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+148,119,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+149,120,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+150,121,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+151,122,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+152,123,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+153,,,,unsupported,
+154,125,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+155,126,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+156,,,,unsupported,
+157,213,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+158,214,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+159,215,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+160,216,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+161,217,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+162,132,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+163,134,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+164,135,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+165,136,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+166,137,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+167,138,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+168,139,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+169,,,,unsupported,
+170,,,,unsupported,
+171,133,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+172,,,,unsupported,
+173,144,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+174,145,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+175,146,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+176,,,,unsupported,
+177,,,,unsupported,
+178,149,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+179,150,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+180,151,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+181,152,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+182,,,,unsupported,
+183,154,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+184,,,,unsupported,
+185,,,,unsupported,
+186,,,,unsupported,
+187,,,,unsupported,
+188,34,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+189,53,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+190,,,,unsupported,
+191,162,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+192,,,,unsupported,
+193,,,,unsupported,
+194,107,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+195,108,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+196,109,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+197,188,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+198,,,,unsupported,
+199,,,,unsupported,
+200,190,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+201,192,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+202,193,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+203,193,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+204,195,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+205,196,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+206,,,,unsupported,
+207,198,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+208,199,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+209,200,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+210,201,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+211,202,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+212,203,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+213,,,,unsupported,
+214,205,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+215,207,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+216,,,,unsupported,
+217,209,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+218,210,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+219,211,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+220,229,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+221,,,,unsupported,
+222,128,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+223,,,,unsupported,
+224,,,,unsupported,
+225,131,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"

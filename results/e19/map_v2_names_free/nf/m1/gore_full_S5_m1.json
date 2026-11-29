@@ -1,0 +1,12 @@
+{
+ "port": "gore",
+ "config": "full",
+ "variant": "S5",
+ "functions": 226,
+ "window": 23,
+ "draws": 200,
+ "outcome": "breakdown at rank 204 of 226 (90% of the list)",
+ "corroboration_overall": 0.41150442477876104,
+ "contradiction_overall": 0.13274336283185842,
+ "null_corroboration_overall": 0.007583120204603581
+}

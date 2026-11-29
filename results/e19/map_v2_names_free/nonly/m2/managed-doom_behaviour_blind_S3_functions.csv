@@ -1,0 +1,317 @@
+port_fid,partner,a,c,state,channel_states
+0,,,,unsupported,
+1,,,,unsupported,
+2,,,,unsupported,
+3,,,,unsupported,
+4,,,,unsupported,
+5,,,,unsupported,
+6,,,,unsupported,
+7,,,,unsupported,
+16,,,,unsupported,
+17,,,,unsupported,
+18,,,,unsupported,
+19,,,,unsupported,
+20,,,,unsupported,
+21,,,,unsupported,
+22,,,,unsupported,
+23,,,,unsupported,
+24,,,,unsupported,
+25,,,,unsupported,
+26,,,,unsupported,
+27,,,,unsupported,
+28,,,,unsupported,
+29,,,,unsupported,
+30,,,,unsupported,
+31,,,,unsupported,
+32,,,,unsupported,
+33,,,,unsupported,
+34,,,,unsupported,
+35,,,,unsupported,
+36,,,,unsupported,
+37,,,,unsupported,
+38,,,,unsupported,
+39,,,,unsupported,
+40,,,,unsupported,
+41,,,,unsupported,
+42,,,,unsupported,
+43,218,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+44,,,,unsupported,
+45,,,,unsupported,
+46,,,,unsupported,
+47,,,,unsupported,
+48,,,,unsupported,
+49,,,,unsupported,
+50,,,,unsupported,
+51,,,,unsupported,
+52,,,,unsupported,
+53,121,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+54,122,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+57,189,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+58,,,,unsupported,
+59,,,,unsupported,
+60,146,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+61,,,,unsupported,
+62,,,,unsupported,
+63,,,,unsupported,
+64,,,,unsupported,
+65,,,,unsupported,
+66,218,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+67,189,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+68,219,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+69,221,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+70,223,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+71,228,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+72,,,,unsupported,
+73,,,,unsupported,
+74,189,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+75,92,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+76,,,,unsupported,
+77,,,,unsupported,
+78,,,,unsupported,
+79,,,,unsupported,
+80,211,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+81,200,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+82,201,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+83,,,,unsupported,
+84,,,,unsupported,
+85,,,,unsupported,
+86,,,,unsupported,
+87,,,,unsupported,
+88,,,,unsupported,
+89,,,,unsupported,
+90,,,,unsupported,
+91,,,,unsupported,
+92,,,,unsupported,
+93,,,,unsupported,
+94,,,,unsupported,
+95,,,,unsupported,
+96,,,,unsupported,
+97,,,,unsupported,
+98,4,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+99,,,,unsupported,
+100,6,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+101,,,,unsupported,
+102,120,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+103,10,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+104,,,,unsupported,
+105,,,,unsupported,
+106,,,,unsupported,
+107,46,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+108,,,,unsupported,
+109,,,,unsupported,
+110,,,,unsupported,
+111,,,,unsupported,
+112,,,,unsupported,
+113,,,,unsupported,
+114,,,,unsupported,
+115,,,,unsupported,
+116,,,,unsupported,
+117,,,,unsupported,
+118,,,,unsupported,
+119,,,,unsupported,
+120,,,,unsupported,
+121,,,,unsupported,
+122,,,,unsupported,
+123,,,,unsupported,
+124,,,,unsupported,
+125,,,,unsupported,
+126,,,,unsupported,
+127,,,,unsupported,
+128,,,,unsupported,
+129,,,,unsupported,
+130,,,,unsupported,
+131,,,,unsupported,
+132,,,,unsupported,
+133,,,,unsupported,
+134,,,,unsupported,
+135,,,,unsupported,
+136,,,,unsupported,
+137,,,,unsupported,
+138,,,,unsupported,
+139,,,,unsupported,
+140,,,,unsupported,
+141,,,,unsupported,
+142,,,,unsupported,
+143,,,,unsupported,
+144,,,,unsupported,
+145,,,,unsupported,
+146,,,,unsupported,
+147,,,,unsupported,
+148,,,,unsupported,
+149,135,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+150,,,,unsupported,
+151,,,,unsupported,
+152,,,,unsupported,
+153,,,,unsupported,
+154,,,,unsupported,
+155,,,,unsupported,
+156,10,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+157,194,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+158,,,,unsupported,
+159,,,,unsupported,
+160,,,,unsupported,
+161,,,,unsupported,
+162,,,,unsupported,
+163,,,,unsupported,
+164,189,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+165,6,1,0,suggested,"{""F"": ""agree"", ""G2"": ""silent""}"
+166,,,,unsupported,
+167,,,,unsupported,
+168,,,,unsupported,
+169,120,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+170,,,,unsupported,
+171,161,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+172,,,,unsupported,
+173,,,,unsupported,
+174,,,,unsupported,
+175,,,,unsupported,
+176,,,,unsupported,
+177,,,,unsupported,
+178,,,,unsupported,
+179,,,,unsupported,
+180,,,,unsupported,
+181,,,,unsupported,
+182,,,,unsupported,
+183,178,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+184,192,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+185,,,,unsupported,
+186,,,,unsupported,
+187,,,,unsupported,
+188,,,,unsupported,
+189,,,,unsupported,
+190,175,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+191,,,,unsupported,
+192,173,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+193,,,,unsupported,
+194,183,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+195,214,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+196,187,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+197,198,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+198,185,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+199,180,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+200,195,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+201,183,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+202,184,1,1,split,"{""F"": ""contradict"", ""G2"": ""agree""}"
+203,,,,unsupported,
+204,,,,unsupported,
+205,214,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+206,187,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+207,,,,unsupported,
+208,,,,unsupported,
+209,226,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+210,,,,unsupported,
+211,,,,unsupported,
+212,176,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+213,221,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+214,,,,unsupported,
+217,,,,unsupported,
+218,,,,unsupported,
+219,,,,unsupported,
+220,,,,unsupported,
+221,,,,unsupported,
+222,133,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+223,,,,unsupported,
+224,,,,unsupported,
+225,,,,unsupported,
+226,,,,unsupported,
+227,,,,unsupported,
+228,,,,unsupported,
+229,,,,unsupported,
+230,119,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+231,116,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+232,117,1,1,split,"{""F"": ""contradict"", ""G2"": ""agree""}"
+233,,,,unsupported,
+234,123,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+235,125,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+236,126,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+237,,,,unsupported,
+238,,,,unsupported,
+239,,,,unsupported,
+240,,,,unsupported,
+241,207,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+242,,,,unsupported,
+243,170,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+244,,,,unsupported,
+245,111,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+246,,,,unsupported,
+247,,,,unsupported,
+248,,,,unsupported,
+249,,,,unsupported,
+250,,,,unsupported,
+251,,,,unsupported,
+252,94,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+253,,,,unsupported,
+254,,,,unsupported,
+255,69,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+256,70,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+257,,,,unsupported,
+258,113,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+259,,,,unsupported,
+260,,,,unsupported,
+261,,,,unsupported,
+262,,,,unsupported,
+263,,,,unsupported,
+264,,,,unsupported,
+265,,,,unsupported,
+266,66,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+267,,,,unsupported,
+268,,,,unsupported,
+269,,,,unsupported,
+270,,,,unsupported,
+271,,,,unsupported,
+272,,,,unsupported,
+273,,,,unsupported,
+274,,,,unsupported,
+275,,,,unsupported,
+277,,,,unsupported,
+278,,,,unsupported,
+279,,,,unsupported,
+281,,,,unsupported,
+282,,,,unsupported,
+283,,,,unsupported,
+284,,,,unsupported,
+285,,,,unsupported,
+286,,,,unsupported,
+287,,,,unsupported,
+288,77,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+289,189,1,0,suggested,"{""F"": ""unscorable"", ""G2"": ""agree""}"
+290,,,,unsupported,
+291,,,,unsupported,
+292,,,,unsupported,
+293,,,,unsupported,
+294,,,,unsupported,
+295,,,,unsupported,
+296,139,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+297,,,,unsupported,
+298,,,,unsupported,
+299,202,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+300,,,,unsupported,
+301,,,,unsupported,
+302,,,,unsupported,
+303,,,,unsupported,
+304,,,,unsupported,
+305,134,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+306,,,,unsupported,
+307,,,,unsupported,
+308,,,,unsupported,
+309,,,,unsupported,
+310,,,,unsupported,
+311,,,,unsupported,
+312,,,,unsupported,
+313,,,,unsupported,
+314,,,,unsupported,
+315,,,,unsupported,
+316,,,,unsupported,
+317,,,,unsupported,
+318,118,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+319,,,,unsupported,
+320,125,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+321,207,1,0,suggested,"{""F"": ""silent"", ""G2"": ""agree""}"
+322,,,,unsupported,
+323,,,,unsupported,
+324,,,,unsupported,
+327,,,,unsupported,
+328,,,,unsupported,
+329,,,,unsupported,
+330,,,,unsupported,
+331,196,1,1,split,"{""F"": ""contradict"", ""G2"": ""agree""}"

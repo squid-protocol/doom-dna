@@ -1,0 +1,33 @@
+{
+ "port": "prboom-plus",
+ "config": "full",
+ "variant": "S6",
+ "functions": 311,
+ "states": {
+  "confirmed": 95,
+  "suggested": 127,
+  "split": 78,
+  "confirmed-with-dissent": 9,
+  "unsupported": 1,
+  "opposed": 1
+ },
+ "grid": {
+  "0,0": 1,
+  "0,2": 1,
+  "1,0": 127,
+  "1,1": 74,
+  "1,2": 4,
+  "2,0": 74,
+  "2,1": 9,
+  "3,0": 21
+ },
+ "strictest_F_G_behaviour": 22,
+ "partner_out_of_scope": 0,
+ "no_partner": 0,
+ "channels": [
+  "F",
+  "G2",
+  "C",
+  "L"
+ ]
+}

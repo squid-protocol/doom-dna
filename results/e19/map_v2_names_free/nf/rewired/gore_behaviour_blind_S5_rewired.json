@@ -1,0 +1,43 @@
+{
+ "port": "gore",
+ "config": "behaviour_blind",
+ "variant": "S5",
+ "functions": 226,
+ "eligible_pairs": 198,
+ "form_A_obs": 0.4901053071507617,
+ "form_B_obs": 0.8335159217061058,
+ "window": 23,
+ "draws": 10,
+ "null_P_A_range": [
+  0.004467291967291967,
+  0.012205387205387205
+ ],
+ "null_P_B_range": [
+  0.03723404255319149,
+  0.07281553398058252
+ ],
+ "null_R_A_range": [
+  0.0,
+  0.004284912618245952
+ ],
+ "null_R_B_range": [
+  0.0,
+  0.008997955010224948
+ ],
+ "null_PR_A_range": [
+  0.0,
+  0.0014029180695847364
+ ],
+ "null_PR_B_range": [
+  0.0,
+  0.014492753623188404
+ ],
+ "null_envelope_A_max": 0.012205387205387205,
+ "null_envelope_B_max": 0.07281553398058252,
+ "observed_exceeds_envelope_A": true,
+ "observed_exceeds_envelope_B": true,
+ "share_windows_above_P_max": 1.0,
+ "share_windows_above_envelope_max": 1.0,
+ "combined_outcome_P": "above the null throughout",
+ "combined_outcome_envelope": "above the null throughout"
+}

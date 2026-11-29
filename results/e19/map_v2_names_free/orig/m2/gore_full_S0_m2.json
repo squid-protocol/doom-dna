@@ -1,0 +1,30 @@
+{
+ "port": "gore",
+ "config": "full",
+ "variant": "S0",
+ "functions": 226,
+ "states": {
+  "split": 32,
+  "suggested": 31,
+  "confirmed": 145,
+  "confirmed-with-dissent": 18
+ },
+ "grid": {
+  "1,0": 31,
+  "1,1": 26,
+  "1,2": 6,
+  "2,0": 69,
+  "2,1": 18,
+  "3,0": 76
+ },
+ "strictest_F_G_behaviour": 1,
+ "partner_out_of_scope": 0,
+ "no_partner": 0,
+ "channels": [
+  "N",
+  "F",
+  "G2",
+  "C",
+  "L"
+ ]
+}

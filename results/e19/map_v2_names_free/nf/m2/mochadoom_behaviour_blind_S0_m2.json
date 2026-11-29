@@ -1,0 +1,19 @@
+{
+ "port": "mochadoom",
+ "config": "behaviour_blind",
+ "variant": "S0",
+ "functions": 244,
+ "states": {
+  "suggested": 244
+ },
+ "grid": {
+  "1,0": 244
+ },
+ "strictest_F_G_behaviour": 0,
+ "partner_out_of_scope": 153,
+ "no_partner": 0,
+ "channels": [
+  "F",
+  "G2"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "port": "gore",
+ "config": "behaviour_blind",
+ "variant": "S0",
+ "functions": 226,
+ "eligible_pairs": 134,
+ "form_A_mean": 0.4459606935353204,
+ "form_B_mean": 0.8796626984126983,
+ "null_form_A_mean": 0.007577394655185841,
+ "null_form_A_range": [
+  NaN,
+  NaN
+ ],
+ "null_form_B_mean": 0.014799888940959101,
+ "share_windows_above_null_A": 0.8284313725490197,
+ "combined_outcome": "combined breakdown at rank 226 of 226 (100% of the list)",
+ "window": 23,
+ "draws": 200
+}

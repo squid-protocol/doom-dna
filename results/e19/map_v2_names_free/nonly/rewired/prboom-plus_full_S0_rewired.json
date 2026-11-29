@@ -1,0 +1,43 @@
+{
+ "port": "prboom-plus",
+ "config": "full",
+ "variant": "S0",
+ "functions": 311,
+ "eligible_pairs": 145,
+ "form_A_obs": 0.42050719229130024,
+ "form_B_obs": 0.7037881819394425,
+ "window": 31,
+ "draws": 10,
+ "null_P_A_range": [
+  0.0,
+  0.009261083743842364
+ ],
+ "null_P_B_range": [
+  0.0,
+  0.07624113475177305
+ ],
+ "null_R_A_range": [
+  0.0,
+  0.015148140215606483
+ ],
+ "null_R_B_range": [
+  0.0,
+  0.023023653906006847
+ ],
+ "null_PR_A_range": [
+  0.0,
+  0.0022988505747126436
+ ],
+ "null_PR_B_range": [
+  0.0,
+  0.02127659574468085
+ ],
+ "null_envelope_A_max": 0.015148140215606483,
+ "null_envelope_B_max": 0.07624113475177305,
+ "observed_exceeds_envelope_A": true,
+ "observed_exceeds_envelope_B": true,
+ "share_windows_above_P_max": 0.9806201550387597,
+ "share_windows_above_envelope_max": 0.9806201550387597,
+ "combined_outcome_P": "combined breakdown at rank 283 of 311 (91% of the list)",
+ "combined_outcome_envelope": "combined breakdown at rank 283 of 311 (91% of the list)"
+}

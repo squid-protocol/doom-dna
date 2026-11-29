@@ -1,0 +1,43 @@
+{
+ "port": "gore",
+ "config": "behaviour_blind",
+ "variant": "S3",
+ "functions": 226,
+ "eligible_pairs": 138,
+ "form_A_obs": 0.45296183285313724,
+ "form_B_obs": 0.8863984674329501,
+ "window": 23,
+ "draws": 10,
+ "null_P_A_range": [
+  0.0009057971014492754,
+  0.014613526570048309
+ ],
+ "null_P_B_range": [
+  0.016129032258064516,
+  0.10483870967741936
+ ],
+ "null_R_A_range": [
+  0.0,
+  0.005515297906602254
+ ],
+ "null_R_B_range": [
+  0.0,
+  0.010775862068965518
+ ],
+ "null_PR_A_range": [
+  0.0,
+  0.0012077294685990338
+ ],
+ "null_PR_B_range": [
+  0.0,
+  0.01818181818181818
+ ],
+ "null_envelope_A_max": 0.014613526570048309,
+ "null_envelope_B_max": 0.10483870967741936,
+ "observed_exceeds_envelope_A": true,
+ "observed_exceeds_envelope_B": true,
+ "share_windows_above_P_max": 0.9873417721518988,
+ "share_windows_above_envelope_max": 0.9873417721518988,
+ "combined_outcome_P": "combined breakdown at rank 178 of 226 (79% of the list)",
+ "combined_outcome_envelope": "combined breakdown at rank 178 of 226 (79% of the list)"
+}

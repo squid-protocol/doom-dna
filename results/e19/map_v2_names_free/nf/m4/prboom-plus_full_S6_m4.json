@@ -1,0 +1,19 @@
+{
+ "port": "prboom-plus",
+ "config": "full",
+ "variant": "S6",
+ "functions": 311,
+ "eligible_pairs": 186,
+ "form_A_mean": 0.30770623654564744,
+ "form_B_mean": 0.4986638980269553,
+ "null_form_A_mean": 0.008476458066625983,
+ "null_form_A_range": [
+  0.0,
+  0.039176537233482155
+ ],
+ "null_form_B_mean": 0.01388446761301435,
+ "share_windows_above_null_A": 0.8861209964412812,
+ "combined_outcome": "combined breakdown at rank 311 of 311 (100% of the list)",
+ "window": 31,
+ "draws": 200
+}

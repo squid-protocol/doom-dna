@@ -1,0 +1,12 @@
+{
+ "port": "mochadoom",
+ "config": "full",
+ "variant": "S6",
+ "functions": 244,
+ "window": 24,
+ "draws": 200,
+ "outcome": "breakdown at rank 199 of 244 (82% of the list)",
+ "corroboration_overall": 0.16393442622950818,
+ "contradiction_overall": 0.4344262295081967,
+ "null_corroboration_overall": 0.0028535067873303164
+}

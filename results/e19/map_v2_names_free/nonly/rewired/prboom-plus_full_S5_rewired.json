@@ -1,0 +1,43 @@
+{
+ "port": "prboom-plus",
+ "config": "full",
+ "variant": "S5",
+ "functions": 311,
+ "eligible_pairs": 196,
+ "form_A_obs": 0.35042292938255676,
+ "form_B_obs": 0.5657847507245097,
+ "window": 31,
+ "draws": 10,
+ "null_P_A_range": [
+  0.0010500812408532018,
+  0.009572400388726919
+ ],
+ "null_P_B_range": [
+  0.01747311827956989,
+  0.08333333333333333
+ ],
+ "null_R_A_range": [
+  0.0,
+  0.01120653230236194
+ ],
+ "null_R_B_range": [
+  0.0,
+  0.016666666666666666
+ ],
+ "null_PR_A_range": [
+  0.0,
+  0.0017006802721088435
+ ],
+ "null_PR_B_range": [
+  0.0,
+  0.014925373134328358
+ ],
+ "null_envelope_A_max": 0.01120653230236194,
+ "null_envelope_B_max": 0.08333333333333333,
+ "observed_exceeds_envelope_A": true,
+ "observed_exceeds_envelope_B": true,
+ "share_windows_above_P_max": 0.9893238434163701,
+ "share_windows_above_envelope_max": 0.9893238434163701,
+ "combined_outcome_P": "above the null throughout",
+ "combined_outcome_envelope": "above the null throughout"
+}

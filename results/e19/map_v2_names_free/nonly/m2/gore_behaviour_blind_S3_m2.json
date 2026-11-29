@@ -1,0 +1,24 @@
+{
+ "port": "gore",
+ "config": "behaviour_blind",
+ "variant": "S3",
+ "functions": 226,
+ "states": {
+  "unsupported": 67,
+  "suggested": 153,
+  "confirmed": 2,
+  "split": 4
+ },
+ "grid": {
+  "1,0": 153,
+  "1,1": 4,
+  "2,0": 2
+ },
+ "strictest_F_G_behaviour": 0,
+ "partner_out_of_scope": 0,
+ "no_partner": 67,
+ "channels": [
+  "F",
+  "G2"
+ ]
+}
