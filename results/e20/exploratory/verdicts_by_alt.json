@@ -1,0 +1,104 @@
+{
+ "412": {
+  "verdict": "equivalent",
+  "note": "same code; B only keeps a dead #if 0 float branch",
+  "sheet": "S001",
+  "kind": "passing decoy"
+ },
+ "286": {
+  "verdict": "equivalent",
+  "note": "same two statements, layout only",
+  "sheet": "S002",
+  "kind": "anchor (near-identical passing method pair)"
+ },
+ "347": {
+  "verdict": "different",
+  "note": "one assigns a global to NULL, the other builds the animation table",
+  "sheet": "S003",
+  "kind": "passing decoy"
+ },
+ "279": {
+  "verdict": "equivalent",
+  "note": "same RNG draws in the same order (SubRandom = r1 - r2), same LineAttack; class argument of P_Random ignored in vanilla mode",
+  "sheet": "S004",
+  "kind": "passing method pair"
+ },
+ "257": {
+  "verdict": "different",
+  "note": "B adds MF_BOUNCES/grenade rules and a different exemption test; equal only if those flags are never set",
+  "sheet": "S005",
+  "kind": "anchor (near-identical passing method pair)"
+ },
+ "254": {
+  "verdict": "equivalent",
+  "note": "same logic and draw order; class argument only",
+  "sheet": "S006",
+  "kind": "anchor (near-identical passing method pair)"
+ },
+ "411": {
+  "verdict": "equivalent",
+  "note": "same as S001 with sides swapped",
+  "sheet": "S007",
+  "kind": "passing decoy"
+ },
+ "388": {
+  "verdict": "different",
+  "note": "position-fixing vs corpse-resurrection check",
+  "sheet": "S008",
+  "kind": "passing decoy"
+ },
+ "291": {
+  "verdict": "different",
+  "note": "B has a comp-flag branch and a different intra-sector return",
+  "sheet": "S009",
+  "kind": "passing method pair"
+ },
+ "240": {
+  "verdict": "equivalent",
+  "note": "same, SubRandom = two draws in order",
+  "sheet": "S010",
+  "kind": "passing method pair"
+ },
+ "259": {
+  "verdict": "different",
+  "note": "B adds a comp_vile branch and a non-vanilla resurrection path",
+  "sheet": "S011",
+  "kind": "passing method pair"
+ },
+ "287": {
+  "verdict": "different",
+  "note": "B adds a second traverse and a sound; same-effects not shown",
+  "sheet": "S012",
+  "kind": "passing method pair"
+ },
+ "280": {
+  "verdict": "different",
+  "note": "two unrelated functions",
+  "sheet": "S013",
+  "kind": "passing method pair"
+ },
+ "410": {
+  "verdict": "different",
+  "note": "two unrelated functions",
+  "sheet": "S014",
+  "kind": "passing decoy"
+ },
+ "357": {
+  "verdict": "different",
+  "note": "two unrelated functions",
+  "sheet": "S015",
+  "kind": "passing decoy"
+ },
+ "281": {
+  "verdict": "equivalent",
+  "note": "const qualifier only",
+  "sheet": "S016",
+  "kind": "anchor (near-identical passing method pair)"
+ },
+ "282": {
+  "verdict": "equivalent",
+  "note": "same loop and updates, compressed",
+  "sheet": "S017",
+  "kind": "passing method pair"
+ }
+}

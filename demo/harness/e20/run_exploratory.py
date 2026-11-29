@@ -65,10 +65,10 @@ role_of = lambda x: x["role"]
 if a.stage == "controls": todo = [x for x in man["alts"] if x["status"] == "OK" and x["role"] in ("identity", "stub")]
 else:
     if a.stage == "main":
-        idn = {x["X"]: x["id"] for x in man["alts"] if x["role"] == "identity"}
+        idn = {x["X"]: x["id"] for x in man["alts"] if x["role"] == "identity" and x["status"] == "OK"}; ident_unbuilt = {x["X"] for x in man["alts"] if x["role"] == "identity" and x["status"] != "OK"}
         missing = [X for X, i in idn.items() if i not in done]
         if missing: sys.exit(f"controls not run for {len(missing)} hosts; run --stage controls first")
-        ident_fail = {plan[i]["X"] for i, rows in done.items() if plan[i]["role"] == "identity" and label(rows) != "PASS"}
+        ident_fail = {plan[i]["X"] for i, rows in done.items() if plan[i]["role"] == "identity" and label(rows) != "PASS"} | ident_unbuilt
         todo = [x for x in man["alts"] if x["status"] == "OK" and x["role"] not in ("identity", "stub") and x["X"] not in ident_fail]
     else: todo = [x for x in man["alts"] if x["status"] == "OK"]
 todo = [x for x in todo if x["id"] not in done]

@@ -1,0 +1,87 @@
+{
+ "S001": {
+  "alt": 412,
+  "kind": "passing decoy",
+  "host_side": "A"
+ },
+ "S002": {
+  "alt": 286,
+  "kind": "anchor (near-identical passing method pair)",
+  "host_side": "A"
+ },
+ "S003": {
+  "alt": 347,
+  "kind": "passing decoy",
+  "host_side": "B"
+ },
+ "S004": {
+  "alt": 279,
+  "kind": "passing method pair",
+  "host_side": "B"
+ },
+ "S005": {
+  "alt": 257,
+  "kind": "anchor (near-identical passing method pair)",
+  "host_side": "A"
+ },
+ "S006": {
+  "alt": 254,
+  "kind": "anchor (near-identical passing method pair)",
+  "host_side": "A"
+ },
+ "S007": {
+  "alt": 411,
+  "kind": "passing decoy",
+  "host_side": "A"
+ },
+ "S008": {
+  "alt": 388,
+  "kind": "passing decoy",
+  "host_side": "B"
+ },
+ "S009": {
+  "alt": 291,
+  "kind": "passing method pair",
+  "host_side": "B"
+ },
+ "S010": {
+  "alt": 240,
+  "kind": "passing method pair",
+  "host_side": "B"
+ },
+ "S011": {
+  "alt": 259,
+  "kind": "passing method pair",
+  "host_side": "A"
+ },
+ "S012": {
+  "alt": 287,
+  "kind": "passing method pair",
+  "host_side": "A"
+ },
+ "S013": {
+  "alt": 280,
+  "kind": "passing method pair",
+  "host_side": "A"
+ },
+ "S014": {
+  "alt": 410,
+  "kind": "passing decoy",
+  "host_side": "A"
+ },
+ "S015": {
+  "alt": 357,
+  "kind": "passing decoy",
+  "host_side": "A"
+ },
+ "S016": {
+  "alt": 281,
+  "kind": "anchor (near-identical passing method pair)",
+  "host_side": "B"
+ },
+ "S017": {
+  "alt": 282,
+  "kind": "passing method pair",
+  "host_side": "A"
+ }
+}

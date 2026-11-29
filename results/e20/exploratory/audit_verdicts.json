@@ -1,0 +1,70 @@
+{
+ "S001": {
+  "verdict": "equivalent",
+  "note": "same code; B only keeps a dead #if 0 float branch"
+ },
+ "S002": {
+  "verdict": "equivalent",
+  "note": "same two statements, layout only"
+ },
+ "S003": {
+  "verdict": "different",
+  "note": "one assigns a global to NULL, the other builds the animation table"
+ },
+ "S004": {
+  "verdict": "equivalent",
+  "note": "same RNG draws in the same order (SubRandom = r1 - r2), same LineAttack; class argument of P_Random ignored in vanilla mode"
+ },
+ "S005": {
+  "verdict": "different",
+  "note": "B adds MF_BOUNCES/grenade rules and a different exemption test; equal only if those flags are never set"
+ },
+ "S006": {
+  "verdict": "equivalent",
+  "note": "same logic and draw order; class argument only"
+ },
+ "S007": {
+  "verdict": "equivalent",
+  "note": "same as S001 with sides swapped"
+ },
+ "S008": {
+  "verdict": "different",
+  "note": "position-fixing vs corpse-resurrection check"
+ },
+ "S009": {
+  "verdict": "different",
+  "note": "B has a comp-flag branch and a different intra-sector return"
+ },
+ "S010": {
+  "verdict": "equivalent",
+  "note": "same, SubRandom = two draws in order"
+ },
+ "S011": {
+  "verdict": "different",
+  "note": "B adds a comp_vile branch and a non-vanilla resurrection path"
+ },
+ "S012": {
+  "verdict": "different",
+  "note": "B adds a second traverse and a sound; same-effects not shown"
+ },
+ "S013": {
+  "verdict": "different",
+  "note": "two unrelated functions"
+ },
+ "S014": {
+  "verdict": "different",
+  "note": "two unrelated functions"
+ },
+ "S015": {
+  "verdict": "different",
+  "note": "two unrelated functions"
+ },
+ "S016": {
+  "verdict": "equivalent",
+  "note": "const qualifier only"
+ },
+ "S017": {
+  "verdict": "equivalent",
+  "note": "same loop and updates, compressed"
+ }
+}
