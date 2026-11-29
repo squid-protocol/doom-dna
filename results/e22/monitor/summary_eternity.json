@@ -1,0 +1,133 @@
+{
+ "program": "eternity",
+ "cls": "RA",
+ "B_observable": false,
+ "B_accepted": 0,
+ "B_cutoff": 0.0,
+ "elig_p": 5236,
+ "T_observable": true,
+ "C_observable": false,
+ "C_cutoff": null,
+ "rewire_draws": 25,
+ "p_edges": 16247,
+ "hyb": {
+  "anchor": {
+   "unanchored": 252,
+   "ok": 437
+  },
+  "kinds": {
+   "too_thin": 11,
+   "namesake": 392,
+   "other": 31,
+   "disguised_copy": 3
+  },
+  "states": {
+   "N": {
+    "unobservable": 11,
+    "kept": 423,
+    "changed": 3
+   },
+   "T": {
+    "changed": 403,
+    "kept": 34
+   },
+   "B": {
+    "unobservable": 437
+   },
+   "W": {
+    "unobservable": 437
+   },
+   "C": {
+    "unobservable": 437
+   },
+   "W_N": {
+    "unobservable": 219,
+    "kept": 203,
+    "changed": 15
+   }
+  },
+  "sources": {
+   "N": 403,
+   "N+T": 31,
+   "T": 3
+  },
+  "null": {
+   "real": {
+    "N": 0.9929577464788732,
+    "T": 0.07780320366132723,
+    "C": null
+   },
+   "shuffled_mean": {
+    "N": 0.02234741784037559,
+    "T": 0.002013729977116705,
+    "C": null
+   },
+   "harder": {
+    "N": 0.0,
+    "T": 0.004576659038901602,
+    "C": null
+   },
+   "n": 437
+  }
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 270,
+   "ok": 419
+  },
+  "kinds": {
+   "too_thin": 11,
+   "namesake": 374,
+   "other": 31,
+   "disguised_copy": 3
+  },
+  "states": {
+   "N": {
+    "unobservable": 11,
+    "kept": 405,
+    "changed": 3
+   },
+   "T": {
+    "changed": 385,
+    "kept": 34
+   },
+   "B": {
+    "unobservable": 419
+   },
+   "W": {
+    "unobservable": 419
+   },
+   "C": {
+    "unobservable": 419
+   },
+   "W_N": {
+    "unobservable": 227,
+    "kept": 179,
+    "changed": 13
+   }
+  },
+  "sources": {
+   "N": 385,
+   "N+T": 31,
+   "T": 3
+  },
+  "null": {
+   "real": {
+    "N": 0.9926470588235294,
+    "T": 0.081145584725537,
+    "C": null
+   },
+   "shuffled_mean": {
+    "N": 0.024607843137254903,
+    "T": 0.002386634844868735,
+    "C": null
+   },
+   "harder": {
+    "N": 0.0,
+    "T": 0.002386634844868735,
+    "C": null
+   },
+   "n": 419
+  }
+ }
+}

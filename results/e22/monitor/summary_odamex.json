@@ -1,0 +1,147 @@
+{
+ "program": "odamex",
+ "cls": "RA",
+ "B_observable": false,
+ "B_accepted": 2,
+ "B_cutoff": 0.0,
+ "elig_p": 5541,
+ "T_observable": true,
+ "C_observable": true,
+ "C_cutoff": 1.0,
+ "rewire_draws": 25,
+ "p_edges": 20075,
+ "hyb": {
+  "anchor": {
+   "unanchored": 271,
+   "ok": 416,
+   "ambiguous": 2
+  },
+  "kinds": {
+   "other": 22,
+   "namesake": 348,
+   "full_twin": 12,
+   "annotated_namesake": 32,
+   "too_thin": 2
+  },
+  "states": {
+   "N": {
+    "unobservable": 8,
+    "kept": 406,
+    "changed": 2
+   },
+   "T": {
+    "changed": 390,
+    "kept": 26
+   },
+   "B": {
+    "unobservable": 416
+   },
+   "W": {
+    "unobservable": 415,
+    "kept": 1
+   },
+   "C": {
+    "kept": 48,
+    "changed": 221,
+    "unobservable": 147
+   },
+   "W_N": {
+    "unobservable": 227,
+    "kept": 172,
+    "changed": 17
+   }
+  },
+  "sources": {
+   "N": 356,
+   "C+N+T": 11,
+   "C+N": 32,
+   "N+T": 15,
+   "C": 2
+  },
+  "null": {
+   "real": {
+    "N": 0.9950980392156863,
+    "T": 0.0625,
+    "C": 0.17843866171003717
+   },
+   "shuffled_mean": {
+    "N": 0.023333333333333334,
+    "T": 0.0008653846153846154,
+    "C": 0.003420074349442379
+   },
+   "harder": {
+    "N": 0.0,
+    "T": 0.0,
+    "C": 0.0
+   },
+   "n": 416
+  }
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 283,
+   "ok": 404,
+   "ambiguous": 2
+  },
+  "kinds": {
+   "other": 23,
+   "namesake": 336,
+   "full_twin": 12,
+   "annotated_namesake": 31,
+   "too_thin": 2
+  },
+  "states": {
+   "N": {
+    "unobservable": 8,
+    "kept": 393,
+    "changed": 3
+   },
+   "T": {
+    "changed": 378,
+    "kept": 26
+   },
+   "B": {
+    "unobservable": 404
+   },
+   "W": {
+    "unobservable": 403,
+    "kept": 1
+   },
+   "C": {
+    "kept": 48,
+    "changed": 215,
+    "unobservable": 141
+   },
+   "W_N": {
+    "unobservable": 219,
+    "kept": 169,
+    "changed": 16
+   }
+  },
+  "sources": {
+   "N": 344,
+   "C+N+T": 11,
+   "C+N": 31,
+   "N+T": 15,
+   "C": 3
+  },
+  "null": {
+   "real": {
+    "N": 0.9924242424242424,
+    "T": 0.06435643564356436,
+    "C": 0.18250950570342206
+   },
+   "shuffled_mean": {
+    "N": 0.02282828282828283,
+    "T": 0.0014851485148514854,
+    "C": 0.005019011406844107
+   },
+   "harder": {
+    "N": 0.0,
+    "T": 0.0,
+    "C": 0.0
+   },
+   "n": 404
+  }
+ }
+}

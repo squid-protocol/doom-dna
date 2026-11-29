@@ -1,0 +1,133 @@
+{
+ "program": "doomretro",
+ "cls": "RA",
+ "B_observable": false,
+ "B_accepted": 7,
+ "B_cutoff": 0.028926341373039628,
+ "elig_p": 1921,
+ "T_observable": true,
+ "C_observable": false,
+ "C_cutoff": null,
+ "rewire_draws": 100,
+ "p_edges": 7108,
+ "hyb": {
+  "anchor": {
+   "unanchored": 251,
+   "ok": 438
+  },
+  "kinds": {
+   "namesake": 420,
+   "other": 12,
+   "too_thin": 4,
+   "disguised_copy": 2
+  },
+  "states": {
+   "N": {
+    "kept": 432,
+    "unobservable": 4,
+    "changed": 2
+   },
+   "T": {
+    "changed": 424,
+    "kept": 14
+   },
+   "B": {
+    "unobservable": 438
+   },
+   "W": {
+    "unobservable": 438
+   },
+   "C": {
+    "unobservable": 438
+   },
+   "W_N": {
+    "kept": 220,
+    "unobservable": 213,
+    "changed": 5
+   }
+  },
+  "sources": {
+   "N": 424,
+   "N+T": 12,
+   "T": 2
+  },
+  "null": {
+   "real": {
+    "N": 0.9953917050691244,
+    "T": 0.0319634703196347,
+    "C": null
+   },
+   "shuffled_mean": {
+    "N": 0.021566820276497697,
+    "T": 0.0006392694063926941,
+    "C": null
+   },
+   "harder": {
+    "N": 0.0,
+    "T": 0.0,
+    "C": null
+   },
+   "n": 438
+  }
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 254,
+   "ok": 435
+  },
+  "kinds": {
+   "namesake": 417,
+   "other": 12,
+   "too_thin": 4,
+   "disguised_copy": 2
+  },
+  "states": {
+   "N": {
+    "kept": 429,
+    "unobservable": 4,
+    "changed": 2
+   },
+   "T": {
+    "changed": 421,
+    "kept": 14
+   },
+   "B": {
+    "unobservable": 435
+   },
+   "W": {
+    "unobservable": 435
+   },
+   "C": {
+    "unobservable": 435
+   },
+   "W_N": {
+    "kept": 215,
+    "unobservable": 215,
+    "changed": 5
+   }
+  },
+  "sources": {
+   "N": 421,
+   "N+T": 12,
+   "T": 2
+  },
+  "null": {
+   "real": {
+    "N": 0.9953596287703016,
+    "T": 0.03218390804597701,
+    "C": null
+   },
+   "shuffled_mean": {
+    "N": 0.022273781902552203,
+    "T": 0.0008275862068965517,
+    "C": null
+   },
+   "harder": {
+    "N": 0.0,
+    "T": 0.0,
+    "C": null
+   },
+   "n": 435
+  }
+ }
+}

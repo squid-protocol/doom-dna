@@ -1,0 +1,137 @@
+{
+ "program": "mood",
+ "cls": "VF",
+ "B_observable": false,
+ "B_accepted": 53,
+ "B_cutoff": 0.00045409233884304413,
+ "elig_p": 1694,
+ "T_observable": true,
+ "C_observable": true,
+ "C_cutoff": 1.0,
+ "rewire_draws": 100,
+ "p_edges": 3476,
+ "hyb": {
+  "anchor": {
+   "ok": 689
+  },
+  "kinds": {
+   "other": 359,
+   "full_twin": 192,
+   "too_thin": 138
+  },
+  "states": {
+   "N": {
+    "unobservable": 670,
+    "kept": 19
+   },
+   "T": {
+    "kept": 689
+   },
+   "B": {
+    "unobservable": 689
+   },
+   "W": {
+    "unobservable": 307,
+    "kept": 381,
+    "changed": 1
+   },
+   "C": {
+    "kept": 303,
+    "changed": 130,
+    "unobservable": 256
+   },
+   "W_N": {
+    "unobservable": 307,
+    "kept": 381,
+    "changed": 1
+   }
+  },
+  "sources": {
+   "C+N+T": 13,
+   "T": 655,
+   "C+T": 7,
+   "N+T": 13,
+   "C+N": 1
+  },
+  "null": {
+   "real": {
+    "N": 1.0,
+    "T": 1.0,
+    "C": 0.6997690531177829
+   },
+   "shuffled_mean": {
+    "N": 0.01263157894736842,
+    "T": 0.014862119013062409,
+    "C": 0.009237875288683603
+   },
+   "harder": {
+    "N": 0.05263157894736842,
+    "T": 0.005891016200294551,
+    "C": 0.0
+   },
+   "n": 689
+  }
+ },
+ "e12": {
+  "anchor": {
+   "ok": 689
+  },
+  "kinds": {
+   "other": 359,
+   "full_twin": 192,
+   "too_thin": 138
+  },
+  "states": {
+   "N": {
+    "unobservable": 670,
+    "kept": 19
+   },
+   "T": {
+    "kept": 689
+   },
+   "B": {
+    "unobservable": 689
+   },
+   "W": {
+    "unobservable": 307,
+    "kept": 381,
+    "changed": 1
+   },
+   "C": {
+    "kept": 303,
+    "changed": 130,
+    "unobservable": 256
+   },
+   "W_N": {
+    "unobservable": 307,
+    "kept": 381,
+    "changed": 1
+   }
+  },
+  "sources": {
+   "C+N+T": 13,
+   "T": 655,
+   "C+T": 7,
+   "N+T": 13,
+   "C+N": 1
+  },
+  "null": {
+   "real": {
+    "N": 1.0,
+    "T": 1.0,
+    "C": 0.6997690531177829
+   },
+   "shuffled_mean": {
+    "N": 0.01263157894736842,
+    "T": 0.014862119013062409,
+    "C": 0.009237875288683603
+   },
+   "harder": {
+    "N": 0.05263157894736842,
+    "T": 0.005891016200294551,
+    "C": 0.0
+   },
+   "n": 689
+  }
+ }
+}

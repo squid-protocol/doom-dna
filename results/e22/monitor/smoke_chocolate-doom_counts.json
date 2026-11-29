@@ -1,0 +1,55 @@
+{
+ "program": "chocolate-doom",
+ "cls": "DEV",
+ "B_observable": true,
+ "B_accepted": 377,
+ "B_cutoff": 0.0652077231018888,
+ "elig_p": 2161,
+ "T_observable": true,
+ "C_observable": true,
+ "C_cutoff": 0.8522959084225239,
+ "rewire_draws": 100,
+ "p_edges": 5281,
+ "hyb": {
+  "anchor": {
+   "ok": 582,
+   "unanchored": 103,
+   "ambiguous": 4
+  },
+  "sources": {
+   "N": 89,
+   "B": 6,
+   "C+N": 22,
+   "B+C+N+T": 203,
+   "C+N+T": 45,
+   "B+N+T": 148,
+   "N+T": 55,
+   "B+N": 6,
+   "B+C+N": 5,
+   "B+T": 1,
+   "C": 1,
+   "T": 1
+  }
+ },
+ "e12": {
+  "anchor": {
+   "ok": 580,
+   "unanchored": 105,
+   "ambiguous": 4
+  },
+  "sources": {
+   "N": 87,
+   "B": 6,
+   "C+N": 22,
+   "B+C+N+T": 203,
+   "C+N+T": 45,
+   "B+N+T": 148,
+   "N+T": 55,
+   "B+N": 6,
+   "B+C+N": 5,
+   "B+T": 1,
+   "C": 1,
+   "T": 1
+  }
+ }
+}

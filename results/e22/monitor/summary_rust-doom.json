@@ -1,0 +1,113 @@
+{
+ "program": "rust-doom",
+ "cls": "RW",
+ "B_observable": false,
+ "B_accepted": 0,
+ "B_cutoff": 0.0,
+ "elig_p": 301,
+ "T_observable": false,
+ "C_observable": false,
+ "C_cutoff": null,
+ "rewire_draws": 100,
+ "p_edges": 845,
+ "hyb": {
+  "anchor": {
+   "unanchored": 687,
+   "ok": 2
+  },
+  "kinds": {
+   "too_thin": 2
+  },
+  "states": {
+   "N": {
+    "kept": 2
+   },
+   "T": {
+    "unobservable": 2
+   },
+   "B": {
+    "unobservable": 2
+   },
+   "W": {
+    "unobservable": 2
+   },
+   "C": {
+    "unobservable": 2
+   },
+   "W_N": {
+    "unobservable": 2
+   }
+  },
+  "sources": {
+   "N": 2
+  },
+  "null": {
+   "real": {
+    "N": 1.0,
+    "T": null,
+    "C": null
+   },
+   "shuffled_mean": {
+    "N": 1.0,
+    "T": null,
+    "C": null
+   },
+   "harder": {
+    "N": 0.0,
+    "T": null,
+    "C": null
+   },
+   "n": 2
+  }
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 688,
+   "ok": 1
+  },
+  "kinds": {
+   "too_thin": 1
+  },
+  "states": {
+   "N": {
+    "kept": 1
+   },
+   "T": {
+    "unobservable": 1
+   },
+   "B": {
+    "unobservable": 1
+   },
+   "W": {
+    "unobservable": 1
+   },
+   "C": {
+    "unobservable": 1
+   },
+   "W_N": {
+    "unobservable": 1
+   }
+  },
+  "sources": {
+   "N": 1
+  },
+  "null": {
+   "real": {
+    "N": 1.0,
+    "T": null,
+    "C": null
+   },
+   "shuffled_mean": {
+    "N": 1.0,
+    "T": null,
+    "C": null
+   },
+   "harder": {
+    "N": 0.0,
+    "T": null,
+    "C": null
+   },
+   "n": 1
+  }
+ }
+}

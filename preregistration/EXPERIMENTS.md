@@ -51,3 +51,7 @@ These experiments close the open questions documented in `RESULTS.md` and `artic
 ## `DOOM-E7`: Three Trees and a Withheld Validation (REGISTERED 2026-11-22)
 * **Question:** Do function names and the name-blind scanner recover the 44 ports' ancestry independently of the declared lineage, which is better, and how do the declared, names and structure trees differ? Then: do 11 withheld programs (5 E5 held-outs, 6 added controls) place on the frozen map as expected?
 * **Full protocol:** [E7_THREE_TREES.md](E7_THREE_TREES.md), amended by [E7_AMENDMENT_1.md](E7_AMENDMENT_1.md); pins in `manifest/RUN_PINS.json`.
+
+## `DOOM-E22`: The layer monitor, an extension of E7 with a comment arm (REGISTERED 2026-11-29)
+* **Question:** at one chosen partner per (linuxdoom function, program), which identity layers (name, code text, body shape, wiring, comments) are kept, changed, in conflict or unobservable? And how far do identifier-masked comments alone match functions across ports?
+* **Full protocol:** [E22_LAYER_MONITOR.md](E22_LAYER_MONITOR.md). Reviews are in `results/e22/`. E13 to E21 are on branch `e13-demo-pilot`.

@@ -1,0 +1,45 @@
+{
+ "program": "libuv",
+ "cls": "UN",
+ "B_observable": false,
+ "B_accepted": 11,
+ "B_cutoff": 0.03287860588798203,
+ "elig_p": 2745,
+ "T_observable": true,
+ "C_observable": false,
+ "C_cutoff": null,
+ "rewire_draws": 25,
+ "p_edges": 6791,
+ "hyb": {
+  "anchor": {
+   "unanchored": 689
+  },
+  "kinds": {},
+  "states": {
+   "N": {},
+   "T": {},
+   "B": {},
+   "W": {},
+   "C": {},
+   "W_N": {}
+  },
+  "sources": {},
+  "null": {}
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 689
+  },
+  "kinds": {},
+  "states": {
+   "N": {},
+   "T": {},
+   "B": {},
+   "W": {},
+   "C": {},
+   "W_N": {}
+  },
+  "sources": {},
+  "null": {}
+ }
+}

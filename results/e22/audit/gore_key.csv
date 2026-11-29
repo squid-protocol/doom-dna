@@ -1,0 +1,17 @@
+item,program,stratum,ref_row,ref_name,port_row,port_name,cosine
+gore-01,gore,decoy,571,R_InitTranslationTables,389,p_FindSectorFromLineTag,1.000000
+gore-02,gore,agr,321,A_VileChase,265,a_VileChase,1.000000
+gore-03,gore,decoy,319,A_PainShootSkull,851,m_ClearRandom,1.000000
+gore-04,gore,agr,419,PIT_AddLineIntercepts,143,pit_AddLineIntercepts,1.000000
+gore-05,gore,agr,606,R_InstallSpriteLump,83,r_InstallSpriteLump,1.000000
+gore-06,gore,agr,528,P_StartButton,170,p_StartButton,1.000000
+gore-07,gore,decoy,583,R_PointInSubsector,77,ptr_AimTraverse,1.000000
+gore-08,gore,decoy,585,R_RenderPlayerView,663,init,1.000000
+gore-09,gore,agr,422,P_SetThingPosition,154,p_SetThingPosition,1.000000
+gore-10,gore,agr,483,P_UnArchiveSpecials,144,p_UnArchiveSpecials,1.000000
+gore-11,gore,decoy,456,A_Saw,319,st_createWidgets,1.000000
+gore-12,gore,agr,17,AM_clipMline,13,am_clipMline,1.000000
+gore-13,gore,decoy,606,R_InstallSpriteLump,518,a_CPosAttack,1.000000
+gore-14,gore,decoy,416,P_PathTraverse,714,p_AddThinker,1.000000
+gore-15,gore,decoy,459,P_MovePsprites,254,st_Drawer,1.000000
+gore-16,gore,agr,583,R_PointInSubsector,372,r_PointInSubsector,1.000000

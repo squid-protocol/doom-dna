@@ -1,0 +1,133 @@
+{
+ "program": "doom-scheme",
+ "cls": "TR",
+ "B_observable": false,
+ "B_accepted": 0,
+ "B_cutoff": 0.0,
+ "elig_p": 585,
+ "T_observable": false,
+ "C_observable": true,
+ "C_cutoff": 0.9944939418756031,
+ "rewire_draws": 100,
+ "p_edges": 1565,
+ "hyb": {
+  "anchor": {
+   "unanchored": 328,
+   "ok": 361
+  },
+  "kinds": {
+   "namesake": 154,
+   "other": 106,
+   "too_thin": 101
+  },
+  "states": {
+   "N": {
+    "kept": 356,
+    "unobservable": 4,
+    "changed": 1
+   },
+   "T": {
+    "unobservable": 361
+   },
+   "B": {
+    "unobservable": 361
+   },
+   "W": {
+    "unobservable": 361
+   },
+   "C": {
+    "changed": 156,
+    "kept": 106,
+    "unobservable": 99
+   },
+   "W_N": {
+    "kept": 163,
+    "unobservable": 195,
+    "changed": 3
+   }
+  },
+  "sources": {
+   "N": 257,
+   "C+N": 103,
+   "C": 1
+  },
+  "null": {
+   "real": {
+    "N": 0.9971988795518207,
+    "T": null,
+    "C": 0.40458015267175573
+   },
+   "shuffled_mean": {
+    "N": 0.026442577030812323,
+    "T": null,
+    "C": 0.009618320610687023
+   },
+   "harder": {
+    "N": 0.0,
+    "T": null,
+    "C": 0.0
+   },
+   "n": 361
+  }
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 330,
+   "ok": 359
+  },
+  "kinds": {
+   "namesake": 152,
+   "other": 106,
+   "too_thin": 101
+  },
+  "states": {
+   "N": {
+    "kept": 354,
+    "unobservable": 4,
+    "changed": 1
+   },
+   "T": {
+    "unobservable": 359
+   },
+   "B": {
+    "unobservable": 359
+   },
+   "W": {
+    "unobservable": 359
+   },
+   "C": {
+    "changed": 154,
+    "kept": 106,
+    "unobservable": 99
+   },
+   "W_N": {
+    "kept": 163,
+    "unobservable": 193,
+    "changed": 3
+   }
+  },
+  "sources": {
+   "N": 255,
+   "C+N": 103,
+   "C": 1
+  },
+  "null": {
+   "real": {
+    "N": 0.9971830985915493,
+    "T": null,
+    "C": 0.4076923076923077
+   },
+   "shuffled_mean": {
+    "N": 0.029521126760563378,
+    "T": null,
+    "C": 0.009384615384615385
+   },
+   "harder": {
+    "N": 0.0,
+    "T": null,
+    "C": 0.0
+   },
+   "n": 359
+  }
+ }
+}

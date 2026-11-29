@@ -1,0 +1,17 @@
+rank,cosine,ref_program,ref_row,ref_fid,ref_name,ref_loc,ref_leak,port_row,port_fid,port_name,port_loc,port_file
+1,0.914492,linuxdoom,444,445,P_SpawnPuff,21,name,398,399,pSpawnPuff,9,lib/doom/play/p_mobj.dart
+2,0.890639,linuxdoom,456,457,A_Saw,43,name,422,423,aSaw,38,lib/doom/play/p_pspr.dart
+3,0.836731,linuxdoom,396,397,PIT_CheckThing,92,name,344,345,_pitCheckThing,54,lib/doom/play/p_map.dart
+4,0.828698,linuxdoom,304,305,EV_DoLockedDoor,55,name,238,239,evDoLockedDoor,35,lib/doom/play/p_doors.dart
+5,0.822022,linuxdoom,383,384,P_GiveArmor,16,name,324,325,pGiveArmor,7,lib/doom/play/p_inter.dart
+6,0.799475,linuxdoom,325,326,A_VileAttack,29,name,265,266,aVileAttack,19,lib/doom/play/p_enemy.dart
+7,0.789357,linuxdoom,302,303,EV_VerticalDoor,147,name,236,237,evVerticalDoor,107,lib/doom/play/p_doors.dart
+8,0.764750,linuxdoom,460,461,A_BFGSpray,31,name,427,428,aBFGSpray,21,lib/doom/play/p_pspr.dart
+9,0.734445,linuxdoom,313,314,P_CheckMissileRange,60,name,249,250,pCheckMissileRange,34,lib/doom/play/p_enemy.dart
+10,0.720392,linuxdoom,411,412,PTR_UseTraverse,29,name,357,358,_useTraverse,16,lib/doom/play/p_map.dart
+11,0.710724,linuxdoom,344,345,A_SkelMissile,16,name,280,281,aSkelMissile,12,lib/doom/play/p_enemy.dart
+12,0.680402,linuxdoom,504,505,P_DivlineSide,46,name,457,458,_sectorNum,11,lib/doom/play/p_sight.dart
+13,0.666475,linuxdoom,309,310,P_NewChaseDir,127,prose,245,246,pNewChaseDir,74,lib/doom/play/p_enemy.dart
+14,0.663922,linuxdoom,25,26,AM_drawGrid,41,name,10,11,_drawGrid,19,lib/doom/am_map.dart
+15,0.658737,linuxdoom,398,399,P_TryMove,68,name,343,344,pTryMove,46,lib/doom/play/p_map.dart
+16,0.654473,linuxdoom,397,398,PTR_ShootTraverse,118,name,342,343,_ptrShootTraverse,72,lib/doom/play/p_map.dart

@@ -1,0 +1,37 @@
+{
+ "gore": {
+  "emitted": 235,
+  "dis": 0,
+  "agr": 235
+ },
+ "doom-scheme": {
+  "emitted": 104,
+  "dis": 1,
+  "agr": 103
+ },
+ "dartdoom": {
+  "emitted": 17,
+  "dis": 3,
+  "agr": 14
+ },
+ "mochadoom": {
+  "emitted": 151,
+  "dis": 117,
+  "agr": 34
+ },
+ "kocoa-doom": {
+  "emitted": 130,
+  "dis": 113,
+  "agr": 17
+ },
+ "managed-doom": {
+  "emitted": 112,
+  "dis": 112,
+  "agr": 0
+ },
+ "room4doom": {
+  "emitted": 23,
+  "dis": 15,
+  "agr": 8
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "linuxdoom_eligible": 689,
+ "e12_usable": 660,
+ "stem_usable": 529,
+ "prefixes": [
+  "a",
+  "am",
+  "cht",
+  "d",
+  "ev",
+  "f",
+  "g",
+  "hu",
+  "hulib",
+  "i",
+  "m",
+  "p",
+  "pit",
+  "ptr",
+  "r",
+  "s",
+  "st",
+  "stlib",
+  "t",
+  "v",
+  "w",
+  "wi",
+  "wipe",
+  "z"
+ ]
+}

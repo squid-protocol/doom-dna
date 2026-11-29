@@ -1,0 +1,129 @@
+{
+ "program": "gore",
+ "cls": "TR",
+ "B_observable": false,
+ "B_accepted": 0,
+ "B_cutoff": 0.0,
+ "elig_p": 812,
+ "T_observable": false,
+ "C_observable": true,
+ "C_cutoff": 0.9325103695556061,
+ "rewire_draws": 100,
+ "p_edges": 1971,
+ "hyb": {
+  "anchor": {
+   "unanchored": 184,
+   "ok": 505
+  },
+  "kinds": {
+   "other": 244,
+   "too_thin": 173,
+   "namesake": 88
+  },
+  "states": {
+   "N": {
+    "kept": 501,
+    "unobservable": 4
+   },
+   "T": {
+    "unobservable": 505
+   },
+   "B": {
+    "unobservable": 505
+   },
+   "W": {
+    "unobservable": 505
+   },
+   "C": {
+    "kept": 244,
+    "unobservable": 171,
+    "changed": 90
+   },
+   "W_N": {
+    "kept": 277,
+    "unobservable": 227,
+    "changed": 1
+   }
+  },
+  "sources": {
+   "C+N": 235,
+   "N": 270
+  },
+  "null": {
+   "real": {
+    "N": 1.0,
+    "T": null,
+    "C": 0.7305389221556886
+   },
+   "shuffled_mean": {
+    "N": 0.020838323353293407,
+    "T": null,
+    "C": 0.01652694610778443
+   },
+   "harder": {
+    "N": 0.0,
+    "T": null,
+    "C": 0.0
+   },
+   "n": 505
+  }
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 186,
+   "ok": 503
+  },
+  "kinds": {
+   "other": 244,
+   "too_thin": 173,
+   "namesake": 86
+  },
+  "states": {
+   "N": {
+    "kept": 499,
+    "unobservable": 4
+   },
+   "T": {
+    "unobservable": 503
+   },
+   "B": {
+    "unobservable": 503
+   },
+   "W": {
+    "unobservable": 503
+   },
+   "C": {
+    "kept": 244,
+    "unobservable": 171,
+    "changed": 88
+   },
+   "W_N": {
+    "kept": 276,
+    "unobservable": 226,
+    "changed": 1
+   }
+  },
+  "sources": {
+   "C+N": 235,
+   "N": 268
+  },
+  "null": {
+   "real": {
+    "N": 1.0,
+    "T": null,
+    "C": 0.7349397590361446
+   },
+   "shuffled_mean": {
+    "N": 0.018276553106212425,
+    "T": null,
+    "C": 0.013614457831325302
+   },
+   "harder": {
+    "N": 0.0,
+    "T": null,
+    "C": 0.0
+   },
+   "n": 503
+  }
+ }
+}
