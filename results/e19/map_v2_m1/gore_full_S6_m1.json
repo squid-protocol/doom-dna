@@ -1,0 +1,12 @@
+{
+ "port": "gore",
+ "config": "full",
+ "variant": "S6",
+ "functions": 226,
+ "window": 23,
+ "draws": 200,
+ "outcome": "above the null throughout",
+ "corroboration_overall": 0.6504424778761062,
+ "contradiction_overall": 0.3008849557522124,
+ "null_corroboration_overall": 0.039826300085251495
+}

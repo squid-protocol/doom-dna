@@ -1,0 +1,21 @@
+{
+ "port": "mochadoom",
+ "config": "full",
+ "functions": 244,
+ "grid": {
+  "1,0": 41,
+  "1,1": 100,
+  "1,2": 9,
+  "2,0": 27,
+  "2,1": 47,
+  "3,0": 20
+ },
+ "states": {
+  "split": 109,
+  "suggested": 41,
+  "confirmed-with-dissent": 47,
+  "confirmed": 47
+ },
+ "partner_out_of_scope": 35,
+ "no_partner": 0
+}

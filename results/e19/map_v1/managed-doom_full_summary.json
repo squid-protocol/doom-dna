@@ -1,0 +1,21 @@
+{
+ "port": "managed-doom",
+ "config": "full",
+ "functions": 316,
+ "grid": {
+  "1,0": 88,
+  "1,1": 122,
+  "1,2": 14,
+  "2,0": 26,
+  "2,1": 42,
+  "3,0": 24
+ },
+ "states": {
+  "split": 136,
+  "suggested": 88,
+  "confirmed": 50,
+  "confirmed-with-dissent": 42
+ },
+ "partner_out_of_scope": 80,
+ "no_partner": 0
+}

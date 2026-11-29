@@ -1,0 +1,2664 @@
+{
+ "port": "managed-doom",
+ "meta": {
+  "classes": 10,
+  "unassigned_share": 0.04986431478968789,
+  "port_lesions": 2948,
+  "cap": 1.7920882140674608
+ },
+ "labelled_choc": 117,
+ "labelled_port": 105,
+ "port_functions": 316,
+ "reference_level_lesion_split_half": {
+  "functions": 117,
+  "same_family": 0.8034188034188035
+ },
+ "full|S0": {
+  "rated_pairs": 94,
+  "overall": {
+   "name": "all",
+   "n": 94,
+   "files": 17,
+   "same": 0.8617021276595744,
+   "wilson": [
+    0.7776378977292479,
+    0.9173630016836808
+   ],
+   "null_mean": 0.6211117021276595,
+   "null_range": [
+    0.5531914893617021,
+    0.7021276595744681
+   ],
+   "analytic_expected": 0.23958901618476086,
+   "top2": 0.9893617021276596,
+   "inconclusive": false
+  },
+  "without_hot": {
+   "name": "without hot",
+   "n": 85,
+   "files": 16,
+   "same": 0.8470588235294118,
+   "wilson": [
+    0.7557162416738262,
+    0.908387061283347
+   ],
+   "null_mean": 0.6260882352941176,
+   "null_range": [
+    0.5529411764705883,
+    0.7058823529411765
+   ],
+   "analytic_expected": 0.23318250377073907,
+   "top2": 0.9882352941176471,
+   "inconclusive": false
+  },
+  "by_state": [
+   {
+    "name": "confirmed",
+    "n": 34,
+    "files": 13,
+    "same": 0.8823529411764706,
+    "wilson": [
+     0.7337882520370121,
+     0.9532862902656388
+    ],
+    "null_mean": 0.672,
+    "null_range": [
+     0.5588235294117647,
+     0.7941176470588235
+    ],
+    "analytic_expected": 0.22046254399195578,
+    "top2": 1.0,
+    "inconclusive": false
+   },
+   {
+    "name": "confirmed-with-dissent",
+    "n": 26,
+    "files": 12,
+    "same": 0.8461538461538461,
+    "wilson": [
+     0.6646841558168644,
+     0.9385006600107053
+    ],
+    "null_mean": 0.61075,
+    "null_range": [
+     0.5,
+     0.7307692307692307
+    ],
+    "analytic_expected": 0.22090729783037474,
+    "top2": 1.0,
+    "inconclusive": false
+   },
+   {
+    "name": "split",
+    "n": 30,
+    "files": 11,
+    "same": 0.9,
+    "wilson": [
+     0.7437855868473339,
+     0.9654007400402839
+    ],
+    "null_mean": 0.6058,
+    "null_range": [
+     0.4666666666666667,
+     0.7666666666666667
+    ],
+    "analytic_expected": 0.28347578347578345,
+    "top2": 0.9666666666666667,
+    "inconclusive": false
+   },
+   {
+    "name": "suggested",
+    "n": 4,
+    "files": 4,
+    "same": 0.5,
+    "wilson": [
+     0.15003570882017148,
+     0.8499642911798285
+    ],
+    "null_mean": 0.37075,
+    "null_range": [
+     0.0,
+     0.75
+    ],
+    "analytic_expected": 0.19444444444444445,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "by_forming": [
+   {
+    "name": "C",
+    "n": 6,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.6096569663469354,
+     0.9999999999999999
+    ],
+    "null_mean": 0.5813333333333333,
+    "null_range": [
+     0.16666666666666666,
+     1.0
+    ],
+    "analytic_expected": 0.34188034188034183,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "G2",
+    "n": 2,
+    "files": 1,
+    "same": 0.5,
+    "wilson": [
+     0.09452865480086614,
+     0.9054713451991339
+    ],
+    "null_mean": 0.19175,
+    "null_range": [
+     0.0,
+     0.5
+    ],
+    "analytic_expected": 0.28205128205128205,
+    "top2": 0.5,
+    "inconclusive": true
+   },
+   {
+    "name": "L",
+    "n": 3,
+    "files": 2,
+    "same": 1.0,
+    "wilson": [
+     0.43849391955098227,
+     1.0
+    ],
+    "null_mean": 0.7973333333333331,
+    "null_range": [
+     0.6666666666666666,
+     1.0
+    ],
+    "analytic_expected": 0.13675213675213674,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 1.0,
+    "null_range": [
+     1.0,
+     1.0
+    ],
+    "analytic_expected": 0.1282051282051282,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 1.0,
+    "null_range": [
+     1.0,
+     1.0
+    ],
+    "analytic_expected": 0.1282051282051282,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+L",
+    "n": 18,
+    "files": 8,
+    "same": 0.9444444444444444,
+    "wilson": [
+     0.7424220019799247,
+     0.9901250641690756
+    ],
+    "null_mean": 0.6248611111111111,
+    "null_range": [
+     0.4444444444444444,
+     0.8333333333333334
+    ],
+    "analytic_expected": 0.29867046533713204,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+N",
+    "n": 5,
+    "files": 4,
+    "same": 0.8,
+    "wilson": [
+     0.3755282641185388,
+     0.9637768390302125
+    ],
+    "null_mean": 0.42110000000000003,
+    "null_range": [
+     0.0,
+     0.8
+    ],
+    "analytic_expected": 0.16752136752136754,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "L+N",
+    "n": 3,
+    "files": 3,
+    "same": 0.0,
+    "wilson": [
+     0.0,
+     0.5615060804490177
+    ],
+    "null_mean": 0.0,
+    "null_range": [
+     0.0,
+     0.0
+    ],
+    "analytic_expected": 0.059829059829059825,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2+L",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 1.0,
+    "null_range": [
+     1.0,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2+N",
+    "n": 5,
+    "files": 4,
+    "same": 1.0,
+    "wilson": [
+     0.5655085052479191,
+     1.0000000000000002
+    ],
+    "null_mean": 0.9036000000000002,
+    "null_range": [
+     0.8,
+     1.0
+    ],
+    "analytic_expected": 0.23760683760683762,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+L+N",
+    "n": 34,
+    "files": 13,
+    "same": 0.8823529411764706,
+    "wilson": [
+     0.7337882520370121,
+     0.9532862902656388
+    ],
+    "null_mean": 0.7071911764705883,
+    "null_range": [
+     0.6176470588235294,
+     0.7941176470588235
+    ],
+    "analytic_expected": 0.24283559577677225,
+    "top2": 1.0,
+    "inconclusive": false
+   },
+   {
+    "name": "C+G2+L+N",
+    "n": 15,
+    "files": 6,
+    "same": 0.8,
+    "wilson": [
+     0.5481406466534955,
+     0.9295257935638959
+    ],
+    "null_mean": 0.48036666666666666,
+    "null_range": [
+     0.3333333333333333,
+     0.6666666666666666
+    ],
+    "analytic_expected": 0.1977207977207977,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "names_differ_structure_agrees": {
+   "name": "structure agrees, names do not",
+   "n": 4,
+   "files": 3,
+   "same": 0.75,
+   "wilson": [
+    0.3006360524426366,
+    0.9544139373553637
+   ],
+   "null_mean": 0.595875,
+   "null_range": [
+    0.5,
+    0.75
+   ],
+   "analytic_expected": 0.28205128205128205,
+   "top2": 0.75,
+   "inconclusive": true
+  },
+  "names_agree": {
+   "name": "names agree",
+   "n": 63,
+   "files": 15,
+   "same": 0.8253968253968254,
+   "wilson": [
+    0.713783402655744,
+    0.8996070607682313
+   ],
+   "null_mean": 0.6170396825396824,
+   "null_range": [
+    0.5396825396825397,
+    0.6984126984126984
+   ],
+   "analytic_expected": 0.21516754850088182,
+   "top2": 1.0,
+   "inconclusive": false
+  },
+  "by_tier": [
+   {
+    "name": "seed",
+    "n": 6,
+    "files": 4,
+    "same": 1.0,
+    "wilson": [
+     0.6096569663469354,
+     0.9999999999999999
+    ],
+    "null_mean": 0.9180833333333335,
+    "null_range": [
+     0.8333333333333334,
+     1.0
+    ],
+    "analytic_expected": 0.3333333333333333,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "twin",
+    "n": 0
+   },
+   {
+    "name": "xtwin",
+    "n": 0
+   },
+   {
+    "name": "ext1",
+    "n": 9,
+    "files": 8,
+    "same": 1.0,
+    "wilson": [
+     0.7008472464490407,
+     1.0
+    ],
+    "null_mean": 0.6637222222222222,
+    "null_range": [
+     0.4444444444444444,
+     0.8888888888888888
+    ],
+    "analytic_expected": 0.21367521367521367,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext2",
+    "n": 9,
+    "files": 7,
+    "same": 0.8888888888888888,
+    "wilson": [
+     0.5649937852319399,
+     0.9801096286728695
+    ],
+    "null_mean": 0.49666666666666665,
+    "null_range": [
+     0.2222222222222222,
+     0.7777777777777778
+    ],
+    "analytic_expected": 0.1775878442545109,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext3",
+    "n": 3,
+    "files": 2,
+    "same": 1.0,
+    "wilson": [
+     0.43849391955098227,
+     1.0
+    ],
+    "null_mean": 0.8109999999999998,
+    "null_range": [
+     0.6666666666666666,
+     1.0
+    ],
+    "analytic_expected": 0.3333333333333333,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "no E12 tier",
+    "n": 67,
+    "files": 14,
+    "same": 0.8208955223880597,
+    "wilson": [
+     0.7125228638737021,
+     0.8944651205874056
+    ],
+    "null_mean": 0.5970074626865671,
+    "null_range": [
+     0.5074626865671642,
+     0.7014925373134329
+    ],
+    "analytic_expected": 0.23880597014925373,
+    "top2": 0.9850746268656716,
+    "inconclusive": false
+   }
+  ],
+  "conflicts": [
+   {
+    "port_fid": 232,
+    "name": "RemoveMobj",
+    "partner": 117,
+    "fam_port": 5,
+    "fam_choc": 1,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 234,
+    "name": "CheckMissileSpawn",
+    "partner": 123,
+    "fam_port": 5,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 243,
+    "name": "KillMobj",
+    "partner": 170,
+    "fam_port": 5,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   }
+  ]
+ },
+ "full|S5": {
+  "rated_pairs": 92,
+  "overall": {
+   "name": "all",
+   "n": 92,
+   "files": 16,
+   "same": 0.8369565217391305,
+   "wilson": [
+    0.7482697248069661,
+    0.8986309947135762
+   ],
+   "null_mean": 0.6453532608695652,
+   "null_range": [
+    0.5760869565217391,
+    0.717391304347826
+   ],
+   "analytic_expected": 0.24386845039018953,
+   "top2": 0.967391304347826,
+   "inconclusive": false
+  },
+  "without_hot": {
+   "name": "without hot",
+   "n": 84,
+   "files": 15,
+   "same": 0.8214285714285714,
+   "wilson": [
+    0.7260538098918103,
+    0.8886890909660974
+   ],
+   "null_mean": 0.6336309523809525,
+   "null_range": [
+    0.5595238095238095,
+    0.7023809523809523
+   ],
+   "analytic_expected": 0.2334147334147334,
+   "top2": 0.9642857142857143,
+   "inconclusive": false
+  },
+  "by_state": [
+   {
+    "name": "confirmed",
+    "n": 56,
+    "files": 15,
+    "same": 0.8214285714285714,
+    "wilson": [
+     0.7015856902425105,
+     0.9000025025865582
+    ],
+    "null_mean": 0.6164017857142858,
+    "null_range": [
+     0.5357142857142857,
+     0.6964285714285714
+    ],
+    "analytic_expected": 0.21855921855921856,
+    "top2": 1.0,
+    "inconclusive": false
+   },
+   {
+    "name": "confirmed-with-dissent",
+    "n": 8,
+    "files": 7,
+    "same": 1.0,
+    "wilson": [
+     0.6755843804891231,
+     1.0
+    ],
+    "null_mean": 0.709875,
+    "null_range": [
+     0.5,
+     0.875
+    ],
+    "analytic_expected": 0.266025641025641,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "split",
+    "n": 21,
+    "files": 8,
+    "same": 0.8095238095238095,
+    "wilson": [
+     0.599990134607267,
+     0.9233255938482269
+    ],
+    "null_mean": 0.6937142857142855,
+    "null_range": [
+     0.5714285714285714,
+     0.8095238095238095
+    ],
+    "analytic_expected": 0.2849002849002849,
+    "top2": 0.8571428571428571,
+    "inconclusive": false
+   },
+   {
+    "name": "suggested",
+    "n": 7,
+    "files": 5,
+    "same": 0.8571428571428571,
+    "wilson": [
+     0.48686549668097007,
+     0.9743210440510253
+    ],
+    "null_mean": 0.6581428571428571,
+    "null_range": [
+     0.42857142857142855,
+     1.0
+    ],
+    "analytic_expected": 0.2979242979242979,
+    "top2": 1.0,
+    "inconclusive": true
+   }
+  ],
+  "by_forming": [
+   {
+    "name": "G2",
+    "n": 14,
+    "files": 3,
+    "same": 0.7142857142857143,
+    "wilson": [
+     0.4535045882751561,
+     0.882788120898909
+    ],
+    "null_mean": 0.6709642857142858,
+    "null_range": [
+     0.5714285714285714,
+     0.7857142857142857
+    ],
+    "analytic_expected": 0.3156288156288156,
+    "top2": 0.7857142857142857,
+    "inconclusive": true
+   },
+   {
+    "name": "L",
+    "n": 3,
+    "files": 2,
+    "same": 1.0,
+    "wilson": [
+     0.43849391955098227,
+     1.0
+    ],
+    "null_mean": 0.8071666666666665,
+    "null_range": [
+     0.6666666666666666,
+     1.0
+    ],
+    "analytic_expected": 0.13675213675213674,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "N",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 1.0,
+    "null_range": [
+     1.0,
+     1.0
+    ],
+    "analytic_expected": 0.1282051282051282,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 1.0,
+    "null_range": [
+     1.0,
+     1.0
+    ],
+    "analytic_expected": 0.1282051282051282,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+L",
+    "n": 8,
+    "files": 4,
+    "same": 1.0,
+    "wilson": [
+     0.6755843804891231,
+     1.0
+    ],
+    "null_mean": 0.7029375,
+    "null_range": [
+     0.5,
+     1.0
+    ],
+    "analytic_expected": 0.326923076923077,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+N",
+    "n": 4,
+    "files": 4,
+    "same": 0.75,
+    "wilson": [
+     0.3006360524426366,
+     0.9544139373553637
+    ],
+    "null_mean": 0.412375,
+    "null_range": [
+     0.0,
+     0.75
+    ],
+    "analytic_expected": 0.19444444444444445,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "L+N",
+    "n": 1,
+    "files": 1,
+    "same": 0.0,
+    "wilson": [
+     0.0,
+     0.7934567085261071
+    ],
+    "null_mean": 0.0,
+    "null_range": [
+     0.0,
+     0.0
+    ],
+    "analytic_expected": 0.042735042735042736,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2+L",
+    "n": 3,
+    "files": 2,
+    "same": 1.0,
+    "wilson": [
+     0.43849391955098227,
+     1.0
+    ],
+    "null_mean": 0.727,
+    "null_range": [
+     0.3333333333333333,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2+N",
+    "n": 6,
+    "files": 5,
+    "same": 1.0,
+    "wilson": [
+     0.6096569663469354,
+     0.9999999999999999
+    ],
+    "null_mean": 0.8306666666666668,
+    "null_range": [
+     0.6666666666666666,
+     1.0
+    ],
+    "analytic_expected": 0.20797720797720795,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+L+N",
+    "n": 23,
+    "files": 10,
+    "same": 0.8695652173913043,
+    "wilson": [
+     0.678721020269818,
+     0.954624234856553
+    ],
+    "null_mean": 0.6832391304347825,
+    "null_range": [
+     0.5652173913043478,
+     0.8260869565217391
+    ],
+    "analytic_expected": 0.24489037532515792,
+    "top2": 1.0,
+    "inconclusive": false
+   },
+   {
+    "name": "G2+L+N",
+    "n": 2,
+    "files": 2,
+    "same": 0.0,
+    "wilson": [
+     0.0,
+     0.6576280471103807
+    ],
+    "null_mean": 0.0,
+    "null_range": [
+     0.0,
+     0.0
+    ],
+    "analytic_expected": 0.06837606837606837,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2+L+N",
+    "n": 26,
+    "files": 10,
+    "same": 0.8461538461538461,
+    "wilson": [
+     0.6646841558168644,
+     0.9385006600107053
+    ],
+    "null_mean": 0.5925,
+    "null_range": [
+     0.46153846153846156,
+     0.7307692307692307
+    ],
+    "analytic_expected": 0.21499013806706113,
+    "top2": 1.0,
+    "inconclusive": false
+   }
+  ],
+  "names_differ_structure_agrees": {
+   "name": "structure agrees, names do not",
+   "n": 18,
+   "files": 4,
+   "same": 0.7777777777777778,
+   "wilson": [
+    0.5478497354769452,
+    0.90999218086618
+   ],
+   "null_mean": 0.6985833333333332,
+   "null_range": [
+    0.6111111111111112,
+    0.8333333333333334
+   ],
+   "analytic_expected": 0.3252611585944919,
+   "top2": 0.8333333333333334,
+   "inconclusive": true
+  },
+  "names_agree": {
+   "name": "names agree",
+   "n": 63,
+   "files": 15,
+   "same": 0.8253968253968254,
+   "wilson": [
+    0.713783402655744,
+    0.8996070607682313
+   ],
+   "null_mean": 0.6151269841269841,
+   "null_range": [
+    0.5396825396825397,
+    0.6984126984126984
+   ],
+   "analytic_expected": 0.21516754850088182,
+   "top2": 1.0,
+   "inconclusive": false
+  },
+  "by_tier": [
+   {
+    "name": "seed",
+    "n": 6,
+    "files": 4,
+    "same": 1.0,
+    "wilson": [
+     0.6096569663469354,
+     0.9999999999999999
+    ],
+    "null_mean": 0.9161666666666668,
+    "null_range": [
+     0.8333333333333334,
+     1.0
+    ],
+    "analytic_expected": 0.3333333333333333,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "twin",
+    "n": 0
+   },
+   {
+    "name": "xtwin",
+    "n": 0
+   },
+   {
+    "name": "ext1",
+    "n": 10,
+    "files": 8,
+    "same": 1.0,
+    "wilson": [
+     0.7224598312333834,
+     1.0
+    ],
+    "null_mean": 0.69855,
+    "null_range": [
+     0.5,
+     0.9
+    ],
+    "analytic_expected": 0.23589743589743592,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext2",
+    "n": 9,
+    "files": 7,
+    "same": 0.8888888888888888,
+    "wilson": [
+     0.5649937852319399,
+     0.9801096286728695
+    ],
+    "null_mean": 0.4945,
+    "null_range": [
+     0.2222222222222222,
+     0.7777777777777778
+    ],
+    "analytic_expected": 0.1775878442545109,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext3",
+    "n": 3,
+    "files": 2,
+    "same": 1.0,
+    "wilson": [
+     0.43849391955098227,
+     1.0
+    ],
+    "null_mean": 0.8053333333333332,
+    "null_range": [
+     0.6666666666666666,
+     1.0
+    ],
+    "analytic_expected": 0.3333333333333333,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "no E12 tier",
+    "n": 64,
+    "files": 13,
+    "same": 0.78125,
+    "wilson": [
+     0.665669836692222,
+     0.8649780253865025
+    ],
+    "null_mean": 0.6253671875,
+    "null_range": [
+     0.546875,
+     0.71875
+    ],
+    "analytic_expected": 0.24185363247863248,
+    "top2": 0.953125,
+    "inconclusive": false
+   }
+  ],
+  "conflicts": [
+   {
+    "port_fid": 161,
+    "name": "TraverseIntercepts",
+    "partner": 100,
+    "fam_port": 2,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 165,
+    "name": "PlayerThink",
+    "partner": 131,
+    "fam_port": 2,
+    "fam_choc": 7,
+    "channels": [
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 180,
+    "name": "ThingHeightClip",
+    "partner": 71,
+    "fam_port": 3,
+    "fam_choc": 6,
+    "channels": [
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 232,
+    "name": "RemoveMobj",
+    "partner": 117,
+    "fam_port": 5,
+    "fam_choc": 1,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 234,
+    "name": "CheckMissileSpawn",
+    "partner": 123,
+    "fam_port": 5,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 243,
+    "name": "KillMobj",
+    "partner": 170,
+    "fam_port": 5,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "L",
+     "N"
+    ]
+   }
+  ]
+ },
+ "c_only|S0": {
+  "rated_pairs": 95,
+  "overall": {
+   "name": "all",
+   "n": 95,
+   "files": 18,
+   "same": 0.8421052631578947,
+   "wilson": [
+    0.7557021433573184,
+    0.9019157017605267
+   ],
+   "null_mean": 0.5975631578947368,
+   "null_range": [
+    0.5157894736842106,
+    0.6736842105263158
+   ],
+   "analytic_expected": 0.23751686909581646,
+   "top2": 0.968421052631579,
+   "inconclusive": false
+  },
+  "without_hot": {
+   "name": "without hot",
+   "n": 86,
+   "files": 17,
+   "same": 0.8255813953488372,
+   "wilson": [
+    0.7319660077476104,
+    0.8913532563794753
+   ],
+   "null_mean": 0.6000465116279071,
+   "null_range": [
+    0.5232558139534884,
+    0.686046511627907
+   ],
+   "analytic_expected": 0.23096799840985885,
+   "top2": 0.9651162790697675,
+   "inconclusive": false
+  },
+  "by_state": [
+   {
+    "name": "confirmed",
+    "n": 35,
+    "files": 14,
+    "same": 0.8571428571428571,
+    "wilson": [
+     0.7062411969132573,
+     0.9373986119514649
+    ],
+    "null_mean": 0.6587999999999999,
+    "null_range": [
+     0.5428571428571428,
+     0.7714285714285715
+    ],
+    "analytic_expected": 0.21587301587301586,
+    "top2": 1.0,
+    "inconclusive": false
+   },
+   {
+    "name": "confirmed-with-dissent",
+    "n": 25,
+    "files": 10,
+    "same": 0.92,
+    "wilson": [
+     0.7503348787704218,
+     0.977780066308908
+    ],
+    "null_mean": 0.6493599999999999,
+    "null_range": [
+     0.52,
+     0.8
+    ],
+    "analytic_expected": 0.24512820512820516,
+    "top2": 1.0,
+    "inconclusive": false
+   },
+   {
+    "name": "split",
+    "n": 32,
+    "files": 12,
+    "same": 0.78125,
+    "wilson": [
+     0.6124466920955516,
+     0.8897630306846815
+    ],
+    "null_mean": 0.51025,
+    "null_range": [
+     0.375,
+     0.65625
+    ],
+    "analytic_expected": 0.24545940170940173,
+    "top2": 0.9375,
+    "inconclusive": false
+   },
+   {
+    "name": "suggested",
+    "n": 3,
+    "files": 3,
+    "same": 0.6666666666666666,
+    "wilson": [
+     0.2076549551264879,
+     0.9385096847238394
+    ],
+    "null_mean": 0.38283333333333325,
+    "null_range": [
+     0.0,
+     0.6666666666666666
+    ],
+    "analytic_expected": 0.34188034188034183,
+    "top2": 0.6666666666666666,
+    "inconclusive": true
+   }
+  ],
+  "by_forming": [
+   {
+    "name": "C",
+    "n": 29,
+    "files": 10,
+    "same": 0.8620689655172413,
+    "wilson": [
+     0.6944064228730067,
+     0.9450264914795217
+    ],
+    "null_mean": 0.5387586206896551,
+    "null_range": [
+     0.3793103448275862,
+     0.6896551724137931
+    ],
+    "analytic_expected": 0.27615679339817273,
+    "top2": 0.9310344827586207,
+    "inconclusive": false
+   },
+   {
+    "name": "G2",
+    "n": 2,
+    "files": 1,
+    "same": 0.5,
+    "wilson": [
+     0.09452865480086614,
+     0.9054713451991339
+    ],
+    "null_mean": 0.19925,
+    "null_range": [
+     0.0,
+     0.5
+    ],
+    "analytic_expected": 0.28205128205128205,
+    "top2": 0.5,
+    "inconclusive": true
+   },
+   {
+    "name": "N",
+    "n": 3,
+    "files": 2,
+    "same": 0.3333333333333333,
+    "wilson": [
+     0.0614903152761605,
+     0.7923450448735121
+    ],
+    "null_mean": 0.33333333333333326,
+    "null_range": [
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "analytic_expected": 0.059829059829059825,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2",
+    "n": 2,
+    "files": 2,
+    "same": 1.0,
+    "wilson": [
+     0.34237195288961925,
+     1.0
+    ],
+    "null_mean": 1.0,
+    "null_range": [
+     1.0,
+     1.0
+    ],
+    "analytic_expected": 0.28205128205128205,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+N",
+    "n": 39,
+    "files": 13,
+    "same": 0.8717948717948718,
+    "wilson": [
+     0.7329395096236953,
+     0.9439726505197168
+    ],
+    "null_mean": 0.6685384615384614,
+    "null_range": [
+     0.5641025641025641,
+     0.7692307692307693
+    ],
+    "analytic_expected": 0.2331799254876178,
+    "top2": 1.0,
+    "inconclusive": false
+   },
+   {
+    "name": "C+G2+N",
+    "n": 20,
+    "files": 9,
+    "same": 0.85,
+    "wilson": [
+     0.6395767041130426,
+     0.9476322080405041
+    ],
+    "null_mean": 0.58365,
+    "null_range": [
+     0.45,
+     0.7
+    ],
+    "analytic_expected": 0.20769230769230768,
+    "top2": 1.0,
+    "inconclusive": false
+   }
+  ],
+  "names_differ_structure_agrees": {
+   "name": "structure agrees, names do not",
+   "n": 4,
+   "files": 3,
+   "same": 0.75,
+   "wilson": [
+    0.3006360524426366,
+    0.9544139373553637
+   ],
+   "null_mean": 0.599625,
+   "null_range": [
+    0.5,
+    0.75
+   ],
+   "analytic_expected": 0.28205128205128205,
+   "top2": 0.75,
+   "inconclusive": true
+  },
+  "names_agree": {
+   "name": "names agree",
+   "n": 62,
+   "files": 15,
+   "same": 0.8387096774193549,
+   "wilson": [
+    0.7279343069043936,
+    0.9099602764593157
+   ],
+   "null_mean": 0.6249354838709678,
+   "null_range": [
+    0.5483870967741935,
+    0.7096774193548387
+   ],
+   "analytic_expected": 0.21657016818307143,
+   "top2": 1.0,
+   "inconclusive": false
+  },
+  "by_tier": [
+   {
+    "name": "seed",
+    "n": 6,
+    "files": 4,
+    "same": 1.0,
+    "wilson": [
+     0.6096569663469354,
+     0.9999999999999999
+    ],
+    "null_mean": 0.9131666666666668,
+    "null_range": [
+     0.8333333333333334,
+     1.0
+    ],
+    "analytic_expected": 0.3333333333333333,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "twin",
+    "n": 0
+   },
+   {
+    "name": "xtwin",
+    "n": 0
+   },
+   {
+    "name": "ext1",
+    "n": 9,
+    "files": 8,
+    "same": 1.0,
+    "wilson": [
+     0.7008472464490407,
+     1.0
+    ],
+    "null_mean": 0.6583333333333333,
+    "null_range": [
+     0.4444444444444444,
+     0.8888888888888888
+    ],
+    "analytic_expected": 0.21367521367521367,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext2",
+    "n": 9,
+    "files": 7,
+    "same": 0.8888888888888888,
+    "wilson": [
+     0.5649937852319399,
+     0.9801096286728695
+    ],
+    "null_mean": 0.4920555555555555,
+    "null_range": [
+     0.2222222222222222,
+     0.7777777777777778
+    ],
+    "analytic_expected": 0.1775878442545109,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext3",
+    "n": 3,
+    "files": 2,
+    "same": 1.0,
+    "wilson": [
+     0.43849391955098227,
+     1.0
+    ],
+    "null_mean": 0.8096666666666665,
+    "null_range": [
+     0.6666666666666666,
+     1.0
+    ],
+    "analytic_expected": 0.3333333333333333,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "no E12 tier",
+    "n": 68,
+    "files": 15,
+    "same": 0.7941176470588235,
+    "wilson": [
+     0.6835749340049412,
+     0.8732055385903238
+    ],
+    "null_mean": 0.5662794117647059,
+    "null_range": [
+     0.47058823529411764,
+     0.6617647058823529
+    ],
+    "analytic_expected": 0.23592257415786827,
+    "top2": 0.9558823529411765,
+    "inconclusive": false
+   }
+  ],
+  "conflicts": [
+   {
+    "port_fid": 232,
+    "name": "RemoveMobj",
+    "partner": 117,
+    "fam_port": 5,
+    "fam_choc": 1,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 234,
+    "name": "CheckMissileSpawn",
+    "partner": 123,
+    "fam_port": 5,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 243,
+    "name": "KillMobj",
+    "partner": 170,
+    "fam_port": 5,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   }
+  ]
+ },
+ "c_only|S5": {
+  "rated_pairs": 86,
+  "overall": {
+   "name": "all",
+   "n": 86,
+   "files": 17,
+   "same": 0.8023255813953488,
+   "wilson": [
+    0.7060389309236785,
+    0.872757528622901
+   ],
+   "null_mean": 0.6169011627906977,
+   "null_range": [
+    0.5465116279069767,
+    0.686046511627907
+   ],
+   "analytic_expected": 0.240608228980322,
+   "top2": 0.9418604651162791,
+   "inconclusive": false
+  },
+  "without_hot": {
+   "name": "without hot",
+   "n": 77,
+   "files": 15,
+   "same": 0.7792207792207793,
+   "wilson": [
+    0.6745672277887955,
+    0.8573371382801591
+   ],
+   "null_mean": 0.6045064935064934,
+   "null_range": [
+    0.5324675324675324,
+    0.6753246753246753
+   ],
+   "analytic_expected": 0.22632922632922634,
+   "top2": 0.935064935064935,
+   "inconclusive": false
+  },
+  "by_state": [
+   {
+    "name": "confirmed",
+    "n": 56,
+    "files": 15,
+    "same": 0.8392857142857143,
+    "wilson": [
+     0.7219354555032431,
+     0.9130743035941074
+    ],
+    "null_mean": 0.6289464285714287,
+    "null_range": [
+     0.5535714285714286,
+     0.7142857142857143
+    ],
+    "analytic_expected": 0.22435897435897437,
+    "top2": 1.0,
+    "inconclusive": false
+   },
+   {
+    "name": "confirmed-with-dissent",
+    "n": 8,
+    "files": 7,
+    "same": 1.0,
+    "wilson": [
+     0.6755843804891231,
+     1.0
+    ],
+    "null_mean": 0.703375,
+    "null_range": [
+     0.5,
+     0.875
+    ],
+    "analytic_expected": 0.266025641025641,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "opposed",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.4,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "split",
+    "n": 14,
+    "files": 7,
+    "same": 0.6428571428571429,
+    "wilson": [
+     0.3876400468214042,
+     0.8365550926279727
+    ],
+    "null_mean": 0.5986071428571429,
+    "null_range": [
+     0.42857142857142855,
+     0.7857142857142857
+    ],
+    "analytic_expected": 0.2515262515262515,
+    "top2": 0.7142857142857143,
+    "inconclusive": true
+   },
+   {
+    "name": "suggested",
+    "n": 7,
+    "files": 5,
+    "same": 0.5714285714285714,
+    "wilson": [
+     0.2504542304090258,
+     0.8417830777373732
+    ],
+    "null_mean": 0.48928571428571427,
+    "null_range": [
+     0.42857142857142855,
+     0.5714285714285714
+    ],
+    "analytic_expected": 0.29181929181929184,
+    "top2": 0.8571428571428571,
+    "inconclusive": true
+   }
+  ],
+  "by_forming": [
+   {
+    "name": "none",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.4,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C",
+    "n": 1,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.20654329147389294,
+     1.0
+    ],
+    "null_mean": 0.5265,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "G2",
+    "n": 17,
+    "files": 6,
+    "same": 0.6470588235294118,
+    "wilson": [
+     0.4129996672121182,
+     0.826905138560951
+    ],
+    "null_mean": 0.6046470588235294,
+    "null_range": [
+     0.47058823529411764,
+     0.7058823529411765
+    ],
+    "analytic_expected": 0.2840623428858723,
+    "top2": 0.7058823529411765,
+    "inconclusive": true
+   },
+   {
+    "name": "N",
+    "n": 2,
+    "files": 2,
+    "same": 0.5,
+    "wilson": [
+     0.09452865480086614,
+     0.9054713451991339
+    ],
+    "null_mean": 0.5,
+    "null_range": [
+     0.5,
+     0.5
+    ],
+    "analytic_expected": 0.08547008547008547,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2",
+    "n": 4,
+    "files": 3,
+    "same": 1.0,
+    "wilson": [
+     0.5100999795960008,
+     1.0
+    ],
+    "null_mean": 0.794875,
+    "null_range": [
+     0.5,
+     1.0
+    ],
+    "analytic_expected": 0.358974358974359,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+N",
+    "n": 27,
+    "files": 11,
+    "same": 0.8518518518518519,
+    "wilson": [
+     0.6752093665317052,
+     0.9408416814035512
+    ],
+    "null_mean": 0.6402962962962963,
+    "null_range": [
+     0.5185185185185185,
+     0.7777777777777778
+    ],
+    "analytic_expected": 0.23741690408357072,
+    "top2": 1.0,
+    "inconclusive": false
+   },
+   {
+    "name": "G2+N",
+    "n": 2,
+    "files": 2,
+    "same": 0.0,
+    "wilson": [
+     0.0,
+     0.6576280471103807
+    ],
+    "null_mean": 0.0,
+    "null_range": [
+     0.0,
+     0.0
+    ],
+    "analytic_expected": 0.06837606837606837,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "C+G2+N",
+    "n": 32,
+    "files": 13,
+    "same": 0.875,
+    "wilson": [
+     0.7193135021517204,
+     0.950299461555257
+    ],
+    "null_mean": 0.636890625,
+    "null_range": [
+     0.53125,
+     0.75
+    ],
+    "analytic_expected": 0.21367521367521367,
+    "top2": 1.0,
+    "inconclusive": false
+   }
+  ],
+  "names_differ_structure_agrees": {
+   "name": "structure agrees, names do not",
+   "n": 21,
+   "files": 7,
+   "same": 0.7142857142857143,
+   "wilson": [
+    0.500432261771624,
+    0.8618632425437179
+   ],
+   "null_mean": 0.6408809523809523,
+   "null_range": [
+    0.5238095238095238,
+    0.7619047619047619
+   ],
+   "analytic_expected": 0.29833129833129834,
+   "top2": 0.7619047619047619,
+   "inconclusive": true
+  },
+  "names_agree": {
+   "name": "names agree",
+   "n": 63,
+   "files": 15,
+   "same": 0.8253968253968254,
+   "wilson": [
+    0.713783402655744,
+    0.8996070607682313
+   ],
+   "null_mean": 0.6137857142857143,
+   "null_range": [
+    0.5396825396825397,
+    0.6984126984126984
+   ],
+   "analytic_expected": 0.21516754850088182,
+   "top2": 1.0,
+   "inconclusive": false
+  },
+  "by_tier": [
+   {
+    "name": "seed",
+    "n": 6,
+    "files": 4,
+    "same": 1.0,
+    "wilson": [
+     0.6096569663469354,
+     0.9999999999999999
+    ],
+    "null_mean": 0.9163333333333334,
+    "null_range": [
+     0.8333333333333334,
+     1.0
+    ],
+    "analytic_expected": 0.3333333333333333,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "twin",
+    "n": 0
+   },
+   {
+    "name": "xtwin",
+    "n": 0
+   },
+   {
+    "name": "ext1",
+    "n": 10,
+    "files": 8,
+    "same": 1.0,
+    "wilson": [
+     0.7224598312333834,
+     1.0
+    ],
+    "null_mean": 0.69275,
+    "null_range": [
+     0.5,
+     0.9
+    ],
+    "analytic_expected": 0.23589743589743592,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext2",
+    "n": 9,
+    "files": 7,
+    "same": 0.8888888888888888,
+    "wilson": [
+     0.5649937852319399,
+     0.9801096286728695
+    ],
+    "null_mean": 0.4955555555555555,
+    "null_range": [
+     0.2222222222222222,
+     0.7777777777777778
+    ],
+    "analytic_expected": 0.1775878442545109,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext3",
+    "n": 2,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.34237195288961925,
+     1.0
+    ],
+    "null_mean": 0.70725,
+    "null_range": [
+     0.5,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "no E12 tier",
+    "n": 59,
+    "files": 15,
+    "same": 0.7288135593220338,
+    "wilson": [
+     0.6040199456171089,
+     0.8256317500749166
+    ],
+    "null_mean": 0.589042372881356,
+    "null_range": [
+     0.5084745762711864,
+     0.6779661016949152
+    ],
+    "analytic_expected": 0.23497030276691294,
+    "top2": 0.9152542372881356,
+    "inconclusive": false
+   }
+  ],
+  "conflicts": [
+   {
+    "port_fid": 161,
+    "name": "TraverseIntercepts",
+    "partner": 100,
+    "fam_port": 2,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 165,
+    "name": "PlayerThink",
+    "partner": 131,
+    "fam_port": 2,
+    "fam_choc": 7,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 180,
+    "name": "ThingHeightClip",
+    "partner": 71,
+    "fam_port": 3,
+    "fam_choc": 6,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 232,
+    "name": "RemoveMobj",
+    "partner": 117,
+    "fam_port": 5,
+    "fam_choc": 1,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 234,
+    "name": "CheckMissileSpawn",
+    "partner": 123,
+    "fam_port": 5,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 243,
+    "name": "KillMobj",
+    "partner": 170,
+    "fam_port": 5,
+    "fam_choc": 0,
+    "channels": [
+     "C",
+     "G2",
+     "N"
+    ]
+   }
+  ]
+ },
+ "behaviour_blind|S0": {
+  "rated_pairs": 65,
+  "overall": {
+   "name": "all",
+   "n": 65,
+   "files": 15,
+   "same": 0.8461538461538461,
+   "wilson": [
+    0.7394445429998054,
+    0.9142299793820102
+   ],
+   "null_mean": 0.6263615384615384,
+   "null_range": [
+    0.5538461538461539,
+    0.7076923076923077
+   ],
+   "analytic_expected": 0.22195923734385273,
+   "top2": 0.9846153846153847,
+   "inconclusive": false
+  },
+  "without_hot": {
+   "name": "without hot",
+   "n": 62,
+   "files": 14,
+   "same": 0.8387096774193549,
+   "wilson": [
+    0.7279343069043936,
+    0.9099602764593157
+   ],
+   "null_mean": 0.6293145161290323,
+   "null_range": [
+    0.5483870967741935,
+    0.7096774193548387
+   ],
+   "analytic_expected": 0.22222222222222224,
+   "top2": 0.9838709677419355,
+   "inconclusive": false
+  },
+  "by_state": [
+   {
+    "name": "confirmed",
+    "n": 19,
+    "files": 9,
+    "same": 0.8947368421052632,
+    "wilson": [
+     0.686054495051583,
+     0.9706420586049034
+    ],
+    "null_mean": 0.6145,
+    "null_range": [
+     0.47368421052631576,
+     0.7368421052631579
+    ],
+    "analytic_expected": 0.21637426900584794,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "split",
+    "n": 28,
+    "files": 12,
+    "same": 0.8571428571428571,
+    "wilson": [
+     0.6850982695512267,
+     0.9430108706929821
+    ],
+    "null_mean": 0.6179642857142856,
+    "null_range": [
+     0.5,
+     0.75
+    ],
+    "analytic_expected": 0.22527472527472528,
+    "top2": 1.0,
+    "inconclusive": false
+   },
+   {
+    "name": "suggested",
+    "n": 18,
+    "files": 10,
+    "same": 0.7777777777777778,
+    "wilson": [
+     0.5478497354769452,
+     0.90999218086618
+    ],
+    "null_mean": 0.6519444444444443,
+    "null_range": [
+     0.5,
+     0.7777777777777778
+    ],
+    "analytic_expected": 0.22269705603038933,
+    "top2": 0.9444444444444444,
+    "inconclusive": true
+   }
+  ],
+  "by_forming": [
+   {
+    "name": "G2",
+    "n": 4,
+    "files": 3,
+    "same": 0.75,
+    "wilson": [
+     0.3006360524426366,
+     0.9544139373553637
+    ],
+    "null_mean": 0.60225,
+    "null_range": [
+     0.5,
+     0.75
+    ],
+    "analytic_expected": 0.28205128205128205,
+    "top2": 0.75,
+    "inconclusive": true
+   },
+   {
+    "name": "N",
+    "n": 41,
+    "files": 13,
+    "same": 0.8536585365853658,
+    "wilson": [
+     0.7155624473141073,
+     0.9311584547054459
+    ],
+    "null_mean": 0.6494878048780488,
+    "null_range": [
+     0.5609756097560976,
+     0.7560975609756098
+    ],
+    "analytic_expected": 0.2230560767146133,
+    "top2": 1.0,
+    "inconclusive": false
+   },
+   {
+    "name": "G2+N",
+    "n": 20,
+    "files": 9,
+    "same": 0.85,
+    "wilson": [
+     0.6395767041130426,
+     0.9476322080405041
+    ],
+    "null_mean": 0.5837749999999999,
+    "null_range": [
+     0.45,
+     0.7
+    ],
+    "analytic_expected": 0.20769230769230768,
+    "top2": 1.0,
+    "inconclusive": false
+   }
+  ],
+  "names_differ_structure_agrees": {
+   "name": "structure agrees, names do not",
+   "n": 4,
+   "files": 3,
+   "same": 0.75,
+   "wilson": [
+    0.3006360524426366,
+    0.9544139373553637
+   ],
+   "null_mean": 0.60225,
+   "null_range": [
+    0.5,
+    0.75
+   ],
+   "analytic_expected": 0.28205128205128205,
+   "top2": 0.75,
+   "inconclusive": true
+  },
+  "names_agree": {
+   "name": "names agree",
+   "n": 61,
+   "files": 15,
+   "same": 0.8524590163934426,
+   "wilson": [
+    0.7427653049810489,
+    0.920389213106105
+   ],
+   "null_mean": 0.6279426229508197,
+   "null_range": [
+    0.5573770491803278,
+    0.7049180327868853
+   ],
+   "analytic_expected": 0.2180187753958246,
+   "top2": 1.0,
+   "inconclusive": false
+  },
+  "by_tier": [
+   {
+    "name": "seed",
+    "n": 6,
+    "files": 4,
+    "same": 1.0,
+    "wilson": [
+     0.6096569663469354,
+     0.9999999999999999
+    ],
+    "null_mean": 0.9170833333333335,
+    "null_range": [
+     0.8333333333333334,
+     1.0
+    ],
+    "analytic_expected": 0.3333333333333333,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "twin",
+    "n": 0
+   },
+   {
+    "name": "xtwin",
+    "n": 0
+   },
+   {
+    "name": "ext1",
+    "n": 9,
+    "files": 8,
+    "same": 1.0,
+    "wilson": [
+     0.7008472464490407,
+     1.0
+    ],
+    "null_mean": 0.6668888888888889,
+    "null_range": [
+     0.4444444444444444,
+     0.8888888888888888
+    ],
+    "analytic_expected": 0.21367521367521367,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext2",
+    "n": 8,
+    "files": 6,
+    "same": 0.875,
+    "wilson": [
+     0.5291051942301386,
+     0.9775830911367038
+    ],
+    "null_mean": 0.4955625,
+    "null_range": [
+     0.25,
+     0.75
+    ],
+    "analytic_expected": 0.1452991452991453,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext3",
+    "n": 2,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.34237195288961925,
+     1.0
+    ],
+    "null_mean": 0.72025,
+    "null_range": [
+     0.5,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "no E12 tier",
+    "n": 40,
+    "files": 13,
+    "same": 0.775,
+    "wilson": [
+     0.6249660359590695,
+     0.8768404674532148
+    ],
+    "null_mean": 0.5951000000000001,
+    "null_range": [
+     0.5,
+     0.7
+    ],
+    "analytic_expected": 0.21175213675213675,
+    "top2": 0.975,
+    "inconclusive": false
+   }
+  ],
+  "conflicts": [
+   {
+    "port_fid": 232,
+    "name": "RemoveMobj",
+    "partner": 117,
+    "fam_port": 5,
+    "fam_choc": 1,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 234,
+    "name": "CheckMissileSpawn",
+    "partner": 123,
+    "fam_port": 5,
+    "fam_choc": 0,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 243,
+    "name": "KillMobj",
+    "partner": 170,
+    "fam_port": 5,
+    "fam_choc": 0,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   }
+  ]
+ },
+ "behaviour_blind|S5": {
+  "rated_pairs": 86,
+  "overall": {
+   "name": "all",
+   "n": 86,
+   "files": 17,
+   "same": 0.7790697674418605,
+   "wilson": [
+    0.6805215998574408,
+    0.8537520551086328
+   ],
+   "null_mean": 0.6203953488372095,
+   "null_range": [
+    0.5581395348837209,
+    0.686046511627907
+   ],
+   "analytic_expected": 0.240608228980322,
+   "top2": 0.9186046511627907,
+   "inconclusive": false
+  },
+  "without_hot": {
+   "name": "without hot",
+   "n": 78,
+   "files": 16,
+   "same": 0.7564102564102564,
+   "wilson": [
+    0.6506001354577253,
+    0.8381488626068285
+   ],
+   "null_mean": 0.605705128205128,
+   "null_range": [
+    0.5384615384615384,
+    0.6794871794871795
+   ],
+   "analytic_expected": 0.2290159982467675,
+   "top2": 0.9102564102564102,
+   "inconclusive": false
+  },
+  "by_state": [
+   {
+    "name": "confirmed",
+    "n": 33,
+    "files": 13,
+    "same": 0.8484848484848485,
+    "wilson": [
+     0.6907978686153953,
+     0.9334964074203904
+    ],
+    "null_mean": 0.6202424242424243,
+    "null_range": [
+     0.5151515151515151,
+     0.7272727272727273
+    ],
+    "analytic_expected": 0.20745920745920743,
+    "top2": 1.0,
+    "inconclusive": false
+   },
+   {
+    "name": "split",
+    "n": 8,
+    "files": 7,
+    "same": 1.0,
+    "wilson": [
+     0.6755843804891231,
+     1.0
+    ],
+    "null_mean": 0.707375,
+    "null_range": [
+     0.5,
+     0.875
+    ],
+    "analytic_expected": 0.266025641025641,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "suggested",
+    "n": 44,
+    "files": 14,
+    "same": 0.7045454545454546,
+    "wilson": [
+     0.5577952061434273,
+     0.818446391127567
+    ],
+    "null_mean": 0.6098977272727273,
+    "null_range": [
+     0.5227272727272727,
+     0.7045454545454546
+    ],
+    "analytic_expected": 0.25641025641025644,
+    "top2": 0.8636363636363636,
+    "inconclusive": false
+   },
+   {
+    "name": "unsupported",
+    "n": 1,
+    "files": 1,
+    "same": 0.0,
+    "wilson": [
+     0.0,
+     0.7934567085261071
+    ],
+    "null_mean": 0.3915,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 0.0,
+    "inconclusive": true
+   }
+  ],
+  "by_forming": [
+   {
+    "name": "none",
+    "n": 1,
+    "files": 1,
+    "same": 0.0,
+    "wilson": [
+     0.0,
+     0.7934567085261071
+    ],
+    "null_mean": 0.3915,
+    "null_range": [
+     0.0,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 0.0,
+    "inconclusive": true
+   },
+   {
+    "name": "G2",
+    "n": 22,
+    "files": 8,
+    "same": 0.6818181818181818,
+    "wilson": [
+     0.47318222782839336,
+     0.8363961264530752
+    ],
+    "null_mean": 0.6420681818181818,
+    "null_range": [
+     0.5454545454545454,
+     0.7727272727272727
+    ],
+    "analytic_expected": 0.3045843045843046,
+    "top2": 0.7272727272727273,
+    "inconclusive": false
+   },
+   {
+    "name": "N",
+    "n": 29,
+    "files": 12,
+    "same": 0.8275862068965517,
+    "wilson": [
+     0.6545119942718488,
+     0.9240225472852007
+    ],
+    "null_mean": 0.6334137931034484,
+    "null_range": [
+     0.5172413793103449,
+     0.7586206896551724
+    ],
+    "analytic_expected": 0.2269378131447097,
+    "top2": 1.0,
+    "inconclusive": false
+   },
+   {
+    "name": "G2+N",
+    "n": 34,
+    "files": 14,
+    "same": 0.8235294117647058,
+    "wilson": [
+     0.6648593225994784,
+     0.9165114439643031
+    ],
+    "null_mean": 0.602,
+    "null_range": [
+     0.5,
+     0.7058823529411765
+    ],
+    "analytic_expected": 0.20512820512820512,
+    "top2": 1.0,
+    "inconclusive": false
+   }
+  ],
+  "names_differ_structure_agrees": {
+   "name": "structure agrees, names do not",
+   "n": 22,
+   "files": 8,
+   "same": 0.6818181818181818,
+   "wilson": [
+    0.47318222782839336,
+    0.8363961264530752
+   ],
+   "null_mean": 0.6420681818181818,
+   "null_range": [
+    0.5454545454545454,
+    0.7727272727272727
+   ],
+   "analytic_expected": 0.3045843045843046,
+   "top2": 0.7272727272727273,
+   "inconclusive": false
+  },
+  "names_agree": {
+   "name": "names agree",
+   "n": 63,
+   "files": 15,
+   "same": 0.8253968253968254,
+   "wilson": [
+    0.713783402655744,
+    0.8996070607682313
+   ],
+   "null_mean": 0.6164603174603174,
+   "null_range": [
+    0.5396825396825397,
+    0.6984126984126984
+   ],
+   "analytic_expected": 0.21516754850088182,
+   "top2": 1.0,
+   "inconclusive": false
+  },
+  "by_tier": [
+   {
+    "name": "seed",
+    "n": 6,
+    "files": 4,
+    "same": 1.0,
+    "wilson": [
+     0.6096569663469354,
+     0.9999999999999999
+    ],
+    "null_mean": 0.913,
+    "null_range": [
+     0.8333333333333334,
+     1.0
+    ],
+    "analytic_expected": 0.3333333333333333,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "twin",
+    "n": 0
+   },
+   {
+    "name": "xtwin",
+    "n": 0
+   },
+   {
+    "name": "ext1",
+    "n": 10,
+    "files": 8,
+    "same": 1.0,
+    "wilson": [
+     0.7224598312333834,
+     1.0
+    ],
+    "null_mean": 0.7003999999999999,
+    "null_range": [
+     0.5,
+     0.9
+    ],
+    "analytic_expected": 0.23589743589743592,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext2",
+    "n": 9,
+    "files": 7,
+    "same": 0.8888888888888888,
+    "wilson": [
+     0.5649937852319399,
+     0.9801096286728695
+    ],
+    "null_mean": 0.4960555555555555,
+    "null_range": [
+     0.2222222222222222,
+     0.7777777777777778
+    ],
+    "analytic_expected": 0.1775878442545109,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "ext3",
+    "n": 2,
+    "files": 1,
+    "same": 1.0,
+    "wilson": [
+     0.34237195288961925,
+     1.0
+    ],
+    "null_mean": 0.71925,
+    "null_range": [
+     0.5,
+     1.0
+    ],
+    "analytic_expected": 0.4358974358974359,
+    "top2": 1.0,
+    "inconclusive": true
+   },
+   {
+    "name": "no E12 tier",
+    "n": 59,
+    "files": 15,
+    "same": 0.6949152542372882,
+    "wilson": [
+     0.5685343274025617,
+     0.7974652652239788
+    ],
+    "null_mean": 0.5926949152542373,
+    "null_range": [
+     0.5084745762711864,
+     0.6779661016949152
+    ],
+    "analytic_expected": 0.23497030276691294,
+    "top2": 0.8813559322033898,
+    "inconclusive": false
+   }
+  ],
+  "conflicts": [
+   {
+    "port_fid": 161,
+    "name": "TraverseIntercepts",
+    "partner": 100,
+    "fam_port": 2,
+    "fam_choc": 0,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 165,
+    "name": "PlayerThink",
+    "partner": 131,
+    "fam_port": 2,
+    "fam_choc": 7,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 180,
+    "name": "ThingHeightClip",
+    "partner": 71,
+    "fam_port": 3,
+    "fam_choc": 6,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 232,
+    "name": "RemoveMobj",
+    "partner": 117,
+    "fam_port": 5,
+    "fam_choc": 1,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 234,
+    "name": "CheckMissileSpawn",
+    "partner": 123,
+    "fam_port": 5,
+    "fam_choc": 0,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   },
+   {
+    "port_fid": 243,
+    "name": "KillMobj",
+    "partner": 170,
+    "fam_port": 5,
+    "fam_choc": 0,
+    "channels": [
+     "G2",
+     "N"
+    ]
+   }
+  ]
+ }
+}

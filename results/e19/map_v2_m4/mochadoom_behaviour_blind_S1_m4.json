@@ -1,0 +1,19 @@
+{
+ "port": "mochadoom",
+ "config": "behaviour_blind",
+ "variant": "S1",
+ "functions": 244,
+ "eligible_pairs": 133,
+ "form_A_mean": 0.2305060645286209,
+ "form_B_mean": 0.8960164141414143,
+ "null_form_A_mean": 0.0033273665764883414,
+ "null_form_A_range": [
+  NaN,
+  NaN
+ ],
+ "null_form_B_mean": 0.013666266286178357,
+ "share_windows_above_null_A": 0.7647058823529411,
+ "combined_outcome": "combined breakdown at rank 192 of 244 (79% of the list)",
+ "window": 24,
+ "draws": 200
+}

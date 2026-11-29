@@ -1,0 +1,19 @@
+{
+ "port": "gore",
+ "config": "full",
+ "variant": "S0",
+ "functions": 226,
+ "eligible_pairs": 155,
+ "form_A_mean": 0.5715994041800493,
+ "form_B_mean": 1.0,
+ "null_form_A_mean": 0.00884936490756142,
+ "null_form_A_range": [
+  0.0,
+  0.03229036825656105
+ ],
+ "null_form_B_mean": 0.01581182226745181,
+ "share_windows_above_null_A": 1.0,
+ "combined_outcome": "above the null throughout",
+ "window": 23,
+ "draws": 200
+}

@@ -1,0 +1,373 @@
+{
+ "port": "gore",
+ "variant": "S1",
+ "functions": 226,
+ "frame": {
+  "channels": {
+   "N~F": {
+    "n": 1916,
+    "both": 3,
+    "only_x": 185,
+    "only_y": 4,
+    "neither": 1724,
+    "phi_unstratified": 0.06726621232696009,
+    "phi_within_strata_mean": 0.1132736867524669,
+    "cmh_odds_ratio": 8.647687279054134,
+    "pairs_in_strata": 1910
+   },
+   "N~G2": {
+    "n": 2080,
+    "both": 130,
+    "only_x": 89,
+    "only_y": 28,
+    "neither": 1833,
+    "phi_unstratified": 0.6702543450057691,
+    "phi_within_strata_mean": 0.7295575286045518,
+    "cmh_odds_ratio": 41.29346385871397,
+    "pairs_in_strata": 2037
+   },
+   "N~C": {
+    "n": 1798,
+    "both": 98,
+    "only_x": 62,
+    "only_y": 43,
+    "neither": 1595,
+    "phi_unstratified": 0.6209088565144464,
+    "phi_within_strata_mean": 0.6244656912730774,
+    "cmh_odds_ratio": 51.527136668983495,
+    "pairs_in_strata": 1798
+   },
+   "N~L": {
+    "n": 1644,
+    "both": 75,
+    "only_x": 58,
+    "only_y": 42,
+    "neither": 1469,
+    "phi_unstratified": 0.5685942168541837,
+    "phi_within_strata_mean": 0.6017946003836262,
+    "cmh_odds_ratio": 42.67950097599104,
+    "pairs_in_strata": 1638
+   },
+   "F~G2": {
+    "n": 1916,
+    "both": 2,
+    "only_x": 5,
+    "only_y": 142,
+    "neither": 1767,
+    "phi_unstratified": 0.048361482260953575,
+    "phi_within_strata_mean": 0.11306564003803452,
+    "cmh_odds_ratio": 7.492325814278927,
+    "pairs_in_strata": 1849
+   },
+   "F~C": {
+    "n": 1689,
+    "both": 2,
+    "only_x": 5,
+    "only_y": 124,
+    "neither": 1558,
+    "phi_unstratified": 0.05183436752437463,
+    "phi_within_strata_mean": 0.08128491854771235,
+    "cmh_odds_ratio": 5.854269432626591,
+    "pairs_in_strata": 1683
+   },
+   "F~L": {
+    "n": 1611,
+    "both": 2,
+    "only_x": 5,
+    "only_y": 113,
+    "neither": 1491,
+    "phi_unstratified": 0.05499342031808541,
+    "phi_within_strata_mean": 0.06079876208485474,
+    "cmh_odds_ratio": 4.803860110377435,
+    "pairs_in_strata": 1599
+   },
+   "G2~C": {
+    "n": 1798,
+    "both": 61,
+    "only_x": 61,
+    "only_y": 80,
+    "neither": 1596,
+    "phi_unstratified": 0.42309832234486433,
+    "phi_within_strata_mean": 0.43744486206959354,
+    "cmh_odds_ratio": 16.812001194500297,
+    "pairs_in_strata": 1774
+   },
+   "G2~L": {
+    "n": 1644,
+    "both": 62,
+    "only_x": 50,
+    "only_y": 55,
+    "neither": 1477,
+    "phi_unstratified": 0.5073170792205525,
+    "phi_within_strata_mean": 0.5510333185407259,
+    "cmh_odds_ratio": 30.38857677166983,
+    "pairs_in_strata": 1623
+   },
+   "C~L": {
+    "n": 1502,
+    "both": 47,
+    "only_x": 57,
+    "only_y": 70,
+    "neither": 1328,
+    "phi_unstratified": 0.38064320499146126,
+    "phi_within_strata_mean": 0.3832508047919084,
+    "cmh_odds_ratio": 15.299327667484665,
+    "pairs_in_strata": 1502
+   }
+  },
+  "families": {
+   "text~structure|with N": {
+    "n": 2080,
+    "both": 130,
+    "only_x": 93,
+    "only_y": 28,
+    "neither": 1829,
+    "phi_unstratified": 0.6631486863613326,
+    "phi_within_strata_mean": 0.7198204987608489,
+    "cmh_odds_ratio": 41.202481052078056,
+    "pairs_in_strata": 2037
+   },
+   "text~behaviour|with N": {
+    "n": 1940,
+    "both": 126,
+    "only_x": 52,
+    "only_y": 85,
+    "neither": 1677,
+    "phi_unstratified": 0.6116050019008201,
+    "phi_within_strata_mean": 0.6438789218526323,
+    "cmh_odds_ratio": 55.15697669407543,
+    "pairs_in_strata": 1934
+   },
+   "structure~behaviour|with N": {
+    "n": 1940,
+    "both": 87,
+    "only_x": 48,
+    "only_y": 124,
+    "neither": 1681,
+    "phi_unstratified": 0.4705415532476885,
+    "phi_within_strata_mean": 0.5139728553122103,
+    "cmh_odds_ratio": 24.779004707856785,
+    "pairs_in_strata": 1904
+   },
+   "text~structure|without N": {
+    "n": 1916,
+    "both": 2,
+    "only_x": 5,
+    "only_y": 142,
+    "neither": 1767,
+    "phi_unstratified": 0.048361482260953575,
+    "phi_within_strata_mean": 0.11306564003803452,
+    "cmh_odds_ratio": 7.492325814278927,
+    "pairs_in_strata": 1849
+   },
+   "text~behaviour|without N": {
+    "n": 1821,
+    "both": 2,
+    "only_x": 5,
+    "only_y": 193,
+    "neither": 1621,
+    "phi_unstratified": 0.03588540011864905,
+    "phi_within_strata_mean": 0.04226980026184763,
+    "cmh_odds_ratio": 3.370419561109281,
+    "pairs_in_strata": 1803
+   },
+   "structure~behaviour|without N": {
+    "n": 1940,
+    "both": 87,
+    "only_x": 48,
+    "only_y": 124,
+    "neither": 1681,
+    "phi_unstratified": 0.4705415532476885,
+    "phi_within_strata_mean": 0.5139728553122103,
+    "cmh_odds_ratio": 24.779004707856785,
+    "pairs_in_strata": 1904
+   }
+  },
+  "n_pairs": 2080
+ },
+ "selected": {
+  "channels": {
+   "N~F": {
+    "n": 195,
+    "both": 3,
+    "only_x": 185,
+    "only_y": 0,
+    "neither": 7,
+    "phi_unstratified": 0.02412015578087374,
+    "phi_within_strata_mean": null,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 91
+   },
+   "N~G2": {
+    "n": 226,
+    "both": 130,
+    "only_x": 89,
+    "only_y": 6,
+    "neither": 1,
+    "phi_unstratified": -0.09326518988565308,
+    "phi_within_strata_mean": null,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 34
+   },
+   "N~C": {
+    "n": 166,
+    "both": 98,
+    "only_x": 62,
+    "only_y": 0,
+    "neither": 6,
+    "phi_unstratified": 0.23247390745427501,
+    "phi_within_strata_mean": 0.32732683535398854,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 70
+   },
+   "N~L": {
+    "n": 140,
+    "both": 75,
+    "only_x": 58,
+    "only_y": 2,
+    "neither": 5,
+    "phi_unstratified": 0.12187350077640363,
+    "phi_within_strata_mean": 0.67700320038633,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 43
+   },
+   "F~G2": {
+    "n": 195,
+    "both": 2,
+    "only_x": 1,
+    "only_y": 129,
+    "neither": 63,
+    "phi_unstratified": -0.0013651625885328716,
+    "phi_within_strata_mean": null,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 11
+   },
+   "F~C": {
+    "n": 151,
+    "both": 2,
+    "only_x": 1,
+    "only_y": 86,
+    "neither": 62,
+    "phi_unstratified": 0.024220354799746154,
+    "phi_within_strata_mean": null,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 70
+   },
+   "F~L": {
+    "n": 137,
+    "both": 2,
+    "only_x": 1,
+    "only_y": 74,
+    "neither": 60,
+    "phi_unstratified": 0.03369559204433495,
+    "phi_within_strata_mean": null,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 43
+   },
+   "G2~C": {
+    "n": 166,
+    "both": 61,
+    "only_x": 49,
+    "only_y": 37,
+    "neither": 19,
+    "phi_unstratified": -0.10207511973879929,
+    "phi_within_strata_mean": null,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 11
+   },
+   "G2~L": {
+    "n": 140,
+    "both": 62,
+    "only_x": 43,
+    "only_y": 15,
+    "neither": 20,
+    "phi_unstratified": 0.14092000720223158,
+    "phi_within_strata_mean": null,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 11
+   },
+   "C~L": {
+    "n": 125,
+    "both": 47,
+    "only_x": 28,
+    "only_y": 30,
+    "neither": 20,
+    "phi_unstratified": 0.026860765467512676,
+    "phi_within_strata_mean": 0.1923678711898587,
+    "cmh_odds_ratio": 2.867260787992495,
+    "pairs_in_strata": 43
+   }
+  },
+  "families": {
+   "text~structure|with N": {
+    "n": 226,
+    "both": 130,
+    "only_x": 89,
+    "only_y": 6,
+    "neither": 1,
+    "phi_unstratified": -0.09326518988565308,
+    "phi_within_strata_mean": null,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 34
+   },
+   "text~behaviour|with N": {
+    "n": 181,
+    "both": 126,
+    "only_x": 48,
+    "only_y": 2,
+    "neither": 5,
+    "phi_unstratified": 0.18576962022487498,
+    "phi_within_strata_mean": 0.5345224838248488,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 70
+   },
+   "structure~behaviour|with N": {
+    "n": 181,
+    "both": 87,
+    "only_x": 34,
+    "only_y": 41,
+    "neither": 19,
+    "phi_unstratified": 0.036905282502005525,
+    "phi_within_strata_mean": null,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 11
+   },
+   "text~structure|without N": {
+    "n": 195,
+    "both": 2,
+    "only_x": 1,
+    "only_y": 129,
+    "neither": 63,
+    "phi_unstratified": -0.0013651625885328716,
+    "phi_within_strata_mean": null,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 11
+   },
+   "text~behaviour|without N": {
+    "n": 165,
+    "both": 2,
+    "only_x": 1,
+    "only_y": 116,
+    "neither": 46,
+    "phi_unstratified": -0.014618512197874512,
+    "phi_within_strata_mean": null,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 70
+   },
+   "structure~behaviour|without N": {
+    "n": 181,
+    "both": 87,
+    "only_x": 34,
+    "only_y": 41,
+    "neither": 19,
+    "phi_unstratified": 0.036905282502005525,
+    "phi_within_strata_mean": null,
+    "cmh_odds_ratio": null,
+    "pairs_in_strata": 11
+   }
+  },
+  "n_pairs": 226
+ },
+ "strictest_confirmed_without_N": 1,
+ "names_agree_on_selected": 219
+}

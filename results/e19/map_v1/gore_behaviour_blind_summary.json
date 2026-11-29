@@ -1,0 +1,17 @@
+{
+ "port": "gore",
+ "config": "behaviour_blind",
+ "functions": 226,
+ "grid": {
+  "1,0": 61,
+  "1,1": 39,
+  "2,0": 126
+ },
+ "states": {
+  "split": 39,
+  "suggested": 61,
+  "confirmed": 126
+ },
+ "partner_out_of_scope": 1,
+ "no_partner": 0
+}
