@@ -66,7 +66,7 @@ For functions where at least two families agree on the registered partner: how m
 
 **Depends on the view, so the range is the finding:**
 * managed-doom: 47% to 66% of functions above the null, and 16 to 78 net negative, depending on the view; Mocha: 65% to 69% above (of the functions with a candidate), 14 to 25 net negative.
-* The registered partner and the partner by summed positive strength differ for 2% to 3% of gore's functions, 10% to 20% of Mocha's, 11% to 43% of managed-doom's and 12% to 23% of prboom-plus's; the evidence ordering is therefore sensitive to how strength is weighed on the translated ports, most under S5 and S6 for managed-doom.
+* The registered partner and the partner by summed positive strength differ for 2% to 3% of gore's functions, 11% to 20% of Mocha's, 12% to 43% of managed-doom's and 13% to 22% of prboom-plus's; the evidence ordering is therefore sensitive to how strength is weighed on the translated ports, most under S5 and S6 for managed-doom.
 
 ## Caveats of this stage (all disclosed before reading, none corrected here)
 * The common cap is limited by structure's 10 rewired draws (M about 740 to 1,050); a larger draw count would raise it.
