@@ -1,0 +1,151 @@
+{
+ "program": "inter-doom",
+ "cls": "VF",
+ "B_observable": false,
+ "B_accepted": 97,
+ "B_cutoff": 0.05343959793981686,
+ "elig_p": 2509,
+ "T_observable": true,
+ "C_observable": true,
+ "C_cutoff": 0.8599975026007008,
+ "rewire_draws": 25,
+ "p_edges": 6180,
+ "hyb": {
+  "anchor": {
+   "unanchored": 187,
+   "ok": 499,
+   "ambiguous": 3
+  },
+  "kinds": {
+   "namesake": 228,
+   "other": 121,
+   "annotated_namesake": 24,
+   "full_twin": 123,
+   "disguised_copy": 1,
+   "too_thin": 2
+  },
+  "states": {
+   "N": {
+    "kept": 492,
+    "unobservable": 6,
+    "conflict": 1
+   },
+   "T": {
+    "changed": 274,
+    "kept": 225
+   },
+   "B": {
+    "unobservable": 499
+   },
+   "W": {
+    "unobservable": 443,
+    "kept": 56
+   },
+   "C": {
+    "changed": 194,
+    "unobservable": 158,
+    "kept": 147
+   },
+   "W_N": {
+    "kept": 282,
+    "unobservable": 216,
+    "changed": 1
+   }
+  },
+  "sources": {
+   "N": 248,
+   "N+T": 110,
+   "C+N": 26,
+   "C+N+T": 112,
+   "C+T": 1,
+   "T": 2
+  },
+  "null": {
+   "real": {
+    "N": 0.9979716024340771,
+    "T": 0.45090180360721444,
+    "C": 0.4310850439882698
+   },
+   "shuffled_mean": {
+    "N": 0.01979716024340771,
+    "T": 0.008897795591182365,
+    "C": 0.00903225806451613
+   },
+   "harder": {
+    "N": 0.002036659877800407,
+    "T": 0.004024144869215292,
+    "C": 0.0029411764705882353
+   },
+   "n": 499
+  }
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 189,
+   "ok": 497,
+   "ambiguous": 3
+  },
+  "kinds": {
+   "namesake": 226,
+   "other": 121,
+   "annotated_namesake": 24,
+   "full_twin": 123,
+   "disguised_copy": 1,
+   "too_thin": 2
+  },
+  "states": {
+   "N": {
+    "kept": 490,
+    "unobservable": 6,
+    "conflict": 1
+   },
+   "T": {
+    "changed": 272,
+    "kept": 225
+   },
+   "B": {
+    "unobservable": 497
+   },
+   "W": {
+    "unobservable": 441,
+    "kept": 56
+   },
+   "C": {
+    "changed": 192,
+    "unobservable": 158,
+    "kept": 147
+   },
+   "W_N": {
+    "kept": 281,
+    "unobservable": 215,
+    "changed": 1
+   }
+  },
+  "sources": {
+   "N": 246,
+   "N+T": 110,
+   "C+N": 26,
+   "C+N+T": 112,
+   "C+T": 1,
+   "T": 2
+  },
+  "null": {
+   "real": {
+    "N": 0.9979633401221996,
+    "T": 0.45271629778672035,
+    "C": 0.4336283185840708
+   },
+   "shuffled_mean": {
+    "N": 0.01930753564154786,
+    "T": 0.008450704225352114,
+    "C": 0.005899705014749262
+   },
+   "harder": {
+    "N": 0.002044989775051125,
+    "T": 0.0,
+    "C": 0.0
+   },
+   "n": 497
+  }
+ }
+}

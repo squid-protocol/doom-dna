@@ -1,0 +1,171 @@
+{
+ "program": "chocolate-doom",
+ "cls": "DEV",
+ "B_observable": true,
+ "B_accepted": 377,
+ "B_cutoff": 0.0652077231018888,
+ "elig_p": 2161,
+ "T_observable": true,
+ "C_observable": true,
+ "C_cutoff": 0.8522959084225239,
+ "rewire_draws": 100,
+ "p_edges": 5281,
+ "hyb": {
+  "anchor": {
+   "ok": 582,
+   "unanchored": 103,
+   "ambiguous": 4
+  },
+  "kinds": {
+   "other": 126,
+   "full_twin": 365,
+   "namesake": 69,
+   "annotated_namesake": 20,
+   "disguised_copy": 2
+  },
+  "states": {
+   "N": {
+    "unobservable": 12,
+    "kept": 567,
+    "changed": 3
+   },
+   "T": {
+    "changed": 129,
+    "kept": 453
+   },
+   "B": {
+    "changed": 180,
+    "kept": 397,
+    "conflict": 5
+   },
+   "W": {
+    "unobservable": 423,
+    "kept": 159
+   },
+   "C": {
+    "changed": 87,
+    "kept": 285,
+    "unobservable": 210
+   },
+   "W_N": {
+    "unobservable": 260,
+    "kept": 321,
+    "changed": 1
+   }
+  },
+  "sources": {
+   "N": 89,
+   "B": 6,
+   "C+N": 22,
+   "B+C+N+T": 203,
+   "C+N+T": 45,
+   "B+N+T": 148,
+   "N+T": 55,
+   "B+N": 6,
+   "B+C+N": 5,
+   "B+T": 1,
+   "C": 1,
+   "T": 1
+  },
+  "null": {
+   "real": {
+    "N": 0.9947368421052631,
+    "T": 0.7783505154639175,
+    "B": 0.6821305841924399,
+    "C": 0.7661290322580645
+   },
+   "shuffled_mean": {
+    "N": 0.01775438596491228,
+    "T": 0.01470790378006873,
+    "B": 0.019175257731958762,
+    "C": 0.014623655913978495
+   },
+   "harder": {
+    "N": 0.0,
+    "T": 0.0051813471502590676,
+    "B": 0.018998272884283247,
+    "C": 0.0026954177897574125
+   },
+   "n": 582
+  }
+ },
+ "e12": {
+  "anchor": {
+   "ok": 580,
+   "unanchored": 105,
+   "ambiguous": 4
+  },
+  "kinds": {
+   "other": 126,
+   "full_twin": 365,
+   "namesake": 67,
+   "annotated_namesake": 20,
+   "disguised_copy": 2
+  },
+  "states": {
+   "N": {
+    "unobservable": 12,
+    "kept": 565,
+    "changed": 3
+   },
+   "T": {
+    "changed": 127,
+    "kept": 453
+   },
+   "B": {
+    "changed": 178,
+    "kept": 397,
+    "conflict": 5
+   },
+   "W": {
+    "unobservable": 421,
+    "kept": 159
+   },
+   "C": {
+    "changed": 85,
+    "kept": 285,
+    "unobservable": 210
+   },
+   "W_N": {
+    "unobservable": 259,
+    "kept": 320,
+    "changed": 1
+   }
+  },
+  "sources": {
+   "N": 87,
+   "B": 6,
+   "C+N": 22,
+   "B+C+N+T": 203,
+   "C+N+T": 45,
+   "B+N+T": 148,
+   "N+T": 55,
+   "B+N": 6,
+   "B+C+N": 5,
+   "B+T": 1,
+   "C": 1,
+   "T": 1
+  },
+  "null": {
+   "real": {
+    "N": 0.9947183098591549,
+    "T": 0.7810344827586206,
+    "B": 0.6844827586206896,
+    "C": 0.7702702702702703
+   },
+   "shuffled_mean": {
+    "N": 0.017464788732394366,
+    "T": 0.014620689655172416,
+    "B": 0.018620689655172412,
+    "C": 0.015135135135135137
+   },
+   "harder": {
+    "N": 0.0,
+    "T": 0.0017331022530329288,
+    "B": 0.01733102253032929,
+    "C": 0.0
+   },
+   "n": 580
+  }
+ }
+}

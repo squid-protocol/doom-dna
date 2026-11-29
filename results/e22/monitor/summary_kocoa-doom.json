@@ -1,0 +1,135 @@
+{
+ "program": "kocoa-doom",
+ "cls": "TR",
+ "B_observable": false,
+ "B_accepted": 0,
+ "B_cutoff": 0.0,
+ "elig_p": 1646,
+ "T_observable": false,
+ "C_observable": true,
+ "C_cutoff": 0.8663154977030711,
+ "rewire_draws": 25,
+ "p_edges": 3389,
+ "hyb": {
+  "anchor": {
+   "unanchored": 247,
+   "ok": 440,
+   "ambiguous": 2
+  },
+  "kinds": {
+   "namesake": 165,
+   "too_thin": 144,
+   "other": 131
+  },
+  "states": {
+   "N": {
+    "kept": 413,
+    "changed": 21,
+    "unobservable": 6
+   },
+   "T": {
+    "unobservable": 440
+   },
+   "B": {
+    "unobservable": 440
+   },
+   "W": {
+    "unobservable": 440
+   },
+   "C": {
+    "changed": 168,
+    "unobservable": 140,
+    "kept": 132
+   },
+   "W_N": {
+    "unobservable": 244,
+    "kept": 171,
+    "changed": 25
+   }
+  },
+  "sources": {
+   "N": 312,
+   "C+N": 106,
+   "C": 22
+  },
+  "null": {
+   "real": {
+    "N": 0.9516129032258065,
+    "T": null,
+    "C": 0.44
+   },
+   "shuffled_mean": {
+    "N": 0.02442396313364055,
+    "T": null,
+    "C": 0.009333333333333332
+   },
+   "harder": {
+    "N": 0.006928406466512702,
+    "T": null,
+    "C": 0.006711409395973154
+   },
+   "n": 440
+  }
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 483,
+   "ok": 205,
+   "ambiguous": 1
+  },
+  "kinds": {
+   "namesake": 27,
+   "other": 130,
+   "too_thin": 48
+  },
+  "states": {
+   "N": {
+    "kept": 88,
+    "changed": 111,
+    "unobservable": 6
+   },
+   "T": {
+    "unobservable": 205
+   },
+   "B": {
+    "unobservable": 205
+   },
+   "W": {
+    "unobservable": 205
+   },
+   "C": {
+    "changed": 30,
+    "kept": 131,
+    "unobservable": 44
+   },
+   "W_N": {
+    "unobservable": 188,
+    "kept": 13,
+    "changed": 4
+   }
+  },
+  "sources": {
+   "N": 76,
+   "C": 112,
+   "C+N": 17
+  },
+  "null": {
+   "real": {
+    "N": 0.44221105527638194,
+    "T": null,
+    "C": 0.8136645962732919
+   },
+   "shuffled_mean": {
+    "N": 0.02050251256281407,
+    "T": null,
+    "C": 0.038012422360248446
+   },
+   "harder": {
+    "N": 0.005050505050505051,
+    "T": null,
+    "C": 0.0
+   },
+   "n": 205
+  }
+ }
+}

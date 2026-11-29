@@ -1,0 +1,121 @@
+{
+ "program": "quake2",
+ "cls": "SA",
+ "B_observable": false,
+ "B_accepted": 33,
+ "B_cutoff": 0.04048494874817709,
+ "elig_p": 3505,
+ "T_observable": true,
+ "C_observable": false,
+ "C_cutoff": null,
+ "rewire_draws": 25,
+ "p_edges": 5475,
+ "hyb": {
+  "anchor": {
+   "unanchored": 677,
+   "ok": 12
+  },
+  "kinds": {
+   "too_thin": 2,
+   "namesake": 10
+  },
+  "states": {
+   "N": {
+    "unobservable": 2,
+    "kept": 10
+   },
+   "T": {
+    "kept": 2,
+    "changed": 10
+   },
+   "B": {
+    "unobservable": 12
+   },
+   "W": {
+    "unobservable": 12
+   },
+   "C": {
+    "unobservable": 12
+   },
+   "W_N": {
+    "unobservable": 12
+   }
+  },
+  "sources": {
+   "T": 2,
+   "N": 10
+  },
+  "null": {
+   "real": {
+    "N": 1.0,
+    "T": 0.16666666666666666,
+    "C": null
+   },
+   "shuffled_mean": {
+    "N": 0.84,
+    "T": 0.11333333333333333,
+    "C": null
+   },
+   "harder": {
+    "N": 0.0,
+    "T": 0.0,
+    "C": null
+   },
+   "n": 12
+  }
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 677,
+   "ok": 12
+  },
+  "kinds": {
+   "too_thin": 2,
+   "namesake": 10
+  },
+  "states": {
+   "N": {
+    "unobservable": 2,
+    "kept": 10
+   },
+   "T": {
+    "kept": 2,
+    "changed": 10
+   },
+   "B": {
+    "unobservable": 12
+   },
+   "W": {
+    "unobservable": 12
+   },
+   "C": {
+    "unobservable": 12
+   },
+   "W_N": {
+    "unobservable": 12
+   }
+  },
+  "sources": {
+   "T": 2,
+   "N": 10
+  },
+  "null": {
+   "real": {
+    "N": 1.0,
+    "T": 0.16666666666666666,
+    "C": null
+   },
+   "shuffled_mean": {
+    "N": 0.84,
+    "T": 0.11333333333333333,
+    "C": null
+   },
+   "harder": {
+    "N": 0.0,
+    "T": 0.0,
+    "C": null
+   },
+   "n": 12
+  }
+ }
+}

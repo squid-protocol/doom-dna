@@ -1,0 +1,132 @@
+{
+ "program": "room4doom",
+ "cls": "RW",
+ "B_observable": false,
+ "B_accepted": 3,
+ "B_cutoff": 0.0,
+ "elig_p": 3488,
+ "T_observable": false,
+ "C_observable": true,
+ "C_cutoff": 0.588543088204349,
+ "rewire_draws": 25,
+ "p_edges": 13554,
+ "hyb": {
+  "anchor": {
+   "unanchored": 484,
+   "ok": 204,
+   "ambiguous": 1
+  },
+  "kinds": {
+   "namesake": 116,
+   "too_thin": 66,
+   "other": 22
+  },
+  "states": {
+   "N": {
+    "kept": 194,
+    "changed": 10
+   },
+   "T": {
+    "unobservable": 204
+   },
+   "B": {
+    "unobservable": 204
+   },
+   "W": {
+    "unobservable": 204
+   },
+   "C": {
+    "changed": 116,
+    "unobservable": 66,
+    "kept": 22
+   },
+   "W_N": {
+    "unobservable": 136,
+    "kept": 65,
+    "changed": 3
+   }
+  },
+  "sources": {
+   "N": 182,
+   "C+N": 12,
+   "C": 10
+  },
+  "null": {
+   "real": {
+    "N": 0.9509803921568627,
+    "T": null,
+    "C": 0.15942028985507245
+   },
+   "shuffled_mean": {
+    "N": 0.047254901960784315,
+    "T": null,
+    "C": 0.006956521739130436
+   },
+   "harder": {
+    "N": 0.0,
+    "T": null,
+    "C": 0.0
+   },
+   "n": 204
+  }
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 592,
+   "ok": 96,
+   "ambiguous": 1
+  },
+  "kinds": {
+   "namesake": 39,
+   "too_thin": 35,
+   "other": 22
+  },
+  "states": {
+   "N": {
+    "kept": 82,
+    "changed": 14
+   },
+   "T": {
+    "unobservable": 96
+   },
+   "B": {
+    "unobservable": 96
+   },
+   "W": {
+    "unobservable": 96
+   },
+   "C": {
+    "changed": 39,
+    "unobservable": 35,
+    "kept": 22
+   },
+   "W_N": {
+    "unobservable": 87,
+    "kept": 9
+   }
+  },
+  "sources": {
+   "N": 74,
+   "C": 14,
+   "C+N": 8
+  },
+  "null": {
+   "real": {
+    "N": 0.8541666666666666,
+    "T": null,
+    "C": 0.36065573770491804
+   },
+   "shuffled_mean": {
+    "N": 0.08750000000000002,
+    "T": null,
+    "C": 0.04
+   },
+   "harder": {
+    "N": 0.0,
+    "T": null,
+    "C": 0.0
+   },
+   "n": 96
+  }
+ }
+}
