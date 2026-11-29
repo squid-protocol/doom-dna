@@ -25,9 +25,9 @@ Plan: `M6_AUDIT_PLAN.md` (pilot first, strict blinding as approved). 145 items: 
 
 ## Reading (pilot; descriptive; the claims below are about this sample of 120 targets, pooled over ports)
 * **Reader support falls along the states in the order the families predict:** every confirmed partner and 31 of 32 with-dissent partners are picked by both readers, against 20 of 28 suggested and 16 of 28 split. A split state is where one family agrees and another contradicts; the readers back it a little over half the time.
-* **Dissent does not make the partner less credible to the readers:** confirmed-with-dissent partners are picked as often as confirmed ones (31 against 32 of 32); the dissent in those pairs is mostly structure disagreeing with names and counts (earlier notes), and the readers side with the partner.
+* **Dissent does not make the partner less credible to the readers:** confirmed-with-dissent partners are picked as often as confirmed ones (31 against 32 of 32); the dissent in those pairs was not broken down by channel here (the map notes show structure contradicting most on the translated ports, which this pilot does not test), and the readers side with the partner.
 * **Port differences are large:** gore's partners are picked 30 of 30, Mocha 26, managed-doom 22, prboom-plus 21; on prboom-plus the readers rate most claimed partners SIMILAR, not SAME (strict consensus 9 of 30, broad 22 of 30; Claude gives SAME to 11 and Gemini to 18), consistent with a C port of a different generation that does the same job with different details.
-* **Readers find no candidate for 6 to 24% of the targets on three ports** (managed-doom 7 of 30, prboom-plus 6, Mocha 3, gore 0): either the claimed partner is not a port of the target or the anonymised body gave too little to see it.
+* **Both readers find no candidate for 10% to 23% of the targets on three ports** (managed-doom 7 of 30, prboom-plus 6, Mocha 3; gore 0): either the claimed partner is not a port of the target or the anonymised body gave too little to see it.
 
 ## Caveats (stated, not corrected)
 * The readers see anonymised code; with identifiers renamed they judge mostly structure and flow, so this audit is **not independent of the text and structure families** (independent of names and call counts and lesions only), and Claude is also the likely author of the analysis.
