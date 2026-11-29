@@ -13,6 +13,7 @@ Fixed now (not in the registration, decided before any rating):
   stratum's share of the program's emitted pairs; undecidable items are excluded from their stratum's denominator.
 * A-2 "Confirmed" = both readers say SAME. Decoys are a calibration check (their confirmed share is reported).
 * A-3 80-line cut per function; identifier masking as above.
+* A-4 (before any rating) tokens preceded by a digit or word character are not masked, so hex literals (0x70) stay intact.
 usage: python3 -I e22_audit_sample.py
 """
 import csv, json, random, re, sys
@@ -44,7 +45,7 @@ using namespace readonly sbyte ushort uint ulong decimal delegate event operator
 fixed stackalloc foreach goto lock base out virtual get set value yield dynamic library part show hide late required
 extension with mixin on factory static covariant external typedef Function void int double num dynamic
 """.split())
-TOK = re.compile(r"[A-Za-z_][A-Za-z0-9_\-!?*]*")
+TOK = re.compile(r"(?<![0-9A-Za-z_])[A-Za-z_][A-Za-z0-9_\-!?*]*")
 
 
 def strip_comments(text, ext):
