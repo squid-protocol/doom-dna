@@ -1,0 +1,110 @@
+{
+ "program": "mochadoom",
+ "cls": "TR",
+ "eligible": 1715,
+ "stat_mocha_c_functions": 36,
+ "V_primary": {
+  "layer": "V",
+  "minsz": 3,
+  "ref_obs": 316,
+  "port_obs": 917,
+  "ambiguous": 27,
+  "cutoff": 0.7380594662306227,
+  "identical_decoys": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.581424741136398,
+   "0.1": 0.5102576277097408
+  },
+  "decoy_emitted_mean": 0.88,
+  "entrapment": {
+   "emitted": 94,
+   "quake": 0
+  },
+  "n_emitted": 93
+ },
+ "V_s2": {
+  "layer": "V",
+  "minsz": 2,
+  "ref_obs": 432,
+  "port_obs": 1172,
+  "ambiguous": 47,
+  "cutoff": 1.0000000000000002,
+  "identical_decoys": 25,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.6593475317388806,
+   "0.1": 0.5683671507457094
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 41
+ },
+ "F_primary": {
+  "layer": "F",
+  "minsz": 3,
+  "ref_obs": 310,
+  "port_obs": 589,
+  "ambiguous": 55,
+  "cutoff": 0.878502960990036,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.703319958867177,
+   "0.1": 0.6062123261301271
+  },
+  "decoy_emitted_mean": 0.52,
+  "entrapment": {
+   "emitted": 66,
+   "quake": 0
+  },
+  "n_emitted": 67
+ },
+ "F_s2": {
+  "layer": "F",
+  "minsz": 2,
+  "ref_obs": 379,
+  "port_obs": 707,
+  "ambiguous": 90,
+  "cutoff": null,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.7760860174364976,
+   "0.1": 0.6651936578763411
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "V_mocha_all": {
+  "layer": "V",
+  "minsz": 3,
+  "ref_obs": 316,
+  "port_obs": 937,
+  "ambiguous": 30,
+  "cutoff": 0.7233229794049045,
+  "identical_decoys": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.5823600754495453,
+   "0.1": 0.5103588914285345
+  },
+  "decoy_emitted_mean": 1.04,
+  "n_emitted": 110
+ },
+ "F_mocha_all": {
+  "layer": "F",
+  "minsz": 3,
+  "ref_obs": 310,
+  "port_obs": 603,
+  "ambiguous": 56,
+  "cutoff": 0.8689600418006603,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.7015844783135309,
+   "0.1": 0.6068366850520055
+  },
+  "decoy_emitted_mean": 0.72,
+  "n_emitted": 77
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "program": "doom-ascii",
+ "cls": "VF",
+ "eligible": 894,
+ "V_primary": {
+  "layer": "V",
+  "minsz": 3,
+  "ref_obs": 316,
+  "port_obs": 387,
+  "ambiguous": 55,
+  "cutoff": 0.7692342094396734,
+  "identical_decoys": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.6821034561039314,
+   "0.1": 0.5968602876470548
+  },
+  "decoy_emitted_mean": 1.44,
+  "entrapment": {
+   "emitted": 165,
+   "quake": 0
+  },
+  "n_emitted": 165
+ },
+ "V_s2": {
+  "layer": "V",
+  "minsz": 2,
+  "ref_obs": 432,
+  "port_obs": 533,
+  "ambiguous": 69,
+  "cutoff": null,
+  "identical_decoys": 25,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.7454955154479617,
+   "0.1": 0.6530277391128391
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "F_primary": {
+  "layer": "F",
+  "minsz": 3,
+  "ref_obs": 310,
+  "port_obs": 353,
+  "ambiguous": 62,
+  "cutoff": 0.8466246596749039,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.7588748764144935,
+   "0.1": 0.6359485105856354
+  },
+  "decoy_emitted_mean": 1.64,
+  "entrapment": {
+   "emitted": 204,
+   "quake": 0
+  },
+  "n_emitted": 207
+ },
+ "F_s2": {
+  "layer": "F",
+  "minsz": 2,
+  "ref_obs": 379,
+  "port_obs": 449,
+  "ambiguous": 99,
+  "cutoff": 0.8825081835500355,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.761042516487857,
+   "0.1": 0.654156447218658
+  },
+  "decoy_emitted_mean": 1.96,
+  "n_emitted": 225
+ }
+}

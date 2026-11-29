@@ -1,0 +1,77 @@
+{
+ "program": "nugget-doom",
+ "cls": "BF",
+ "eligible": 3419,
+ "V_primary": {
+  "layer": "V",
+  "minsz": 3,
+  "ref_obs": 316,
+  "port_obs": 1802,
+  "ambiguous": 48,
+  "cutoff": 0.7428527702558128,
+  "identical_decoys": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.6192856920871768,
+   "0.1": 0.5463486905089588
+  },
+  "decoy_emitted_mean": 0.4,
+  "entrapment": {
+   "emitted": 45,
+   "quake": 2
+  },
+  "n_emitted": 44
+ },
+ "V_s2": {
+  "layer": "V",
+  "minsz": 2,
+  "ref_obs": 432,
+  "port_obs": 2408,
+  "ambiguous": 69,
+  "cutoff": null,
+  "identical_decoys": 25,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.758877907929439,
+   "0.1": 0.6144008975413131
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "F_primary": {
+  "layer": "F",
+  "minsz": 3,
+  "ref_obs": 310,
+  "port_obs": 1297,
+  "ambiguous": 62,
+  "cutoff": 0.9183845847538186,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.6972706596317546,
+   "0.1": 0.6026630037710045
+  },
+  "decoy_emitted_mean": 0.4,
+  "entrapment": {
+   "emitted": 45,
+   "quake": 0
+  },
+  "n_emitted": 48
+ },
+ "F_s2": {
+  "layer": "F",
+  "minsz": 2,
+  "ref_obs": 379,
+  "port_obs": 1716,
+  "ambiguous": 110,
+  "cutoff": null,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.7765129280177242,
+   "0.1": 0.6611378624617995
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ }
+}

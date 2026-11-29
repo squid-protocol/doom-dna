@@ -1,0 +1,78 @@
+{
+ "program": "doom-wasm",
+ "cls": "VF",
+ "eligible": 1789,
+ "stat_test_functions": 6,
+ "V_primary": {
+  "layer": "V",
+  "minsz": 3,
+  "ref_obs": 316,
+  "port_obs": 850,
+  "ambiguous": 48,
+  "cutoff": 0.7687463661908481,
+  "identical_decoys": 0,
+  "sweep": {
+   "0.001": 0.9999999999999998,
+   "0.05": 0.6901614915411414,
+   "0.1": 0.5945363097032945
+  },
+  "decoy_emitted_mean": 1.4,
+  "entrapment": {
+   "emitted": 160,
+   "quake": 0
+  },
+  "n_emitted": 161
+ },
+ "V_s2": {
+  "layer": "V",
+  "minsz": 2,
+  "ref_obs": 432,
+  "port_obs": 1176,
+  "ambiguous": 76,
+  "cutoff": null,
+  "identical_decoys": 25,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.7437129129992266,
+   "0.1": 0.6413258502398382
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "F_primary": {
+  "layer": "F",
+  "minsz": 3,
+  "ref_obs": 310,
+  "port_obs": 615,
+  "ambiguous": 66,
+  "cutoff": 0.8692269789614399,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.7671947241852135,
+   "0.1": 0.6422793820090509
+  },
+  "decoy_emitted_mean": 1.8,
+  "entrapment": {
+   "emitted": 205,
+   "quake": 0
+  },
+  "n_emitted": 206
+ },
+ "F_s2": {
+  "layer": "F",
+  "minsz": 2,
+  "ref_obs": 379,
+  "port_obs": 826,
+  "ambiguous": 115,
+  "cutoff": 0.9443123705211047,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.7713502424927279,
+   "0.1": 0.6558898685517636
+  },
+  "decoy_emitted_mean": 1.6,
+  "n_emitted": 221
+ }
+}

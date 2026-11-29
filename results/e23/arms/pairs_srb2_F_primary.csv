@@ -1,0 +1,14 @@
+ref_row,ref_name,port_row,port_name,port_file,cosine,shared,ref_size,port_size,margin_ref,margin_port,ratio
+401,P_SlideMove,4335,P_SlideCameraMove,src/p_map.c,1.0,5,5,5,0.168532,0.16215,0.9893617021276596
+493,P_LoadThings,4865,P_WriteThings,src/p_setup.c,1.0,5,5,5,0.33939,0.360148,0.9615384615384616
+17,AM_clipMline,122,AM_clipMline,src/am_map.c,1.0,4,4,4,0.121313,0.472427,0.928
+419,PIT_AddLineIntercepts,4388,PIT_AddLineIntercepts,src/p_maputl.c,1.0,10,10,10,0.183202,0.183202,0.9183673469387755
+427,PIT_AddThingIntercepts,4396,PIT_AddThingIntercepts,src/p_maputl.c,1.0,8,8,8,0.183202,0.183202,0.8813559322033898
+516,P_FindMinSurroundingLight,5076,P_FindMinSurroundingLight,src/p_spec.c,1.0,3,3,3,0.299738,0.13148,0.8333333333333334
+163,BindToLocalPort,6758,CServerSocket::writeUDP,tools/masterserver/ipcs.cpp,1.0,3,3,3,0.506978,0.463106,0.7727272727272727
+620,S_getChannel,1654,HW3S_GetSource,src/hardware/hw3sound.c,1.0,3,3,3,0.240762,0.313961,0.765625
+28,AM_drawThings,137,AM_drawThings,src/am_map.c,1.0,5,5,5,0.165026,0.332925,0.75
+500,P_LoadSubsectors,4913,P_LoadSubsectors,src/p_setup.c,1.0,4,4,4,0.54037,0.648633,0.5652173913043478
+532,P_RunThinkers,4547,P_RemoveSavegameMobj,src/p_mobj.c,1.0,3,3,3,0.354446,0.274162,0.5641025641025641
+515,P_InitPicAnims,5029,P_InitPicAnims,src/p_spec.c,1.0,7,7,7,0.208167,0.617293,0.5
+286,WritePCXfile,3347,WritePCXfile,src/m_misc.c,0.963292,16,16,17,0.446424,0.821898,0.9661016949152542

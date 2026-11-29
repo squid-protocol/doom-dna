@@ -1,0 +1,69 @@
+{
+ "program": "lua",
+ "cls": "UN",
+ "eligible": 1207,
+ "V_primary": {
+  "layer": "V",
+  "minsz": 3,
+  "ref_obs": 316,
+  "port_obs": 907,
+  "ambiguous": 0,
+  "cutoff": null,
+  "identical_decoys": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.6070196870119515,
+   "0.1": 0.6070196870119515
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "V_s2": {
+  "layer": "V",
+  "minsz": 2,
+  "ref_obs": 432,
+  "port_obs": 1051,
+  "ambiguous": 0,
+  "cutoff": null,
+  "identical_decoys": 25,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": 0.6772445459136356
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "F_primary": {
+  "layer": "F",
+  "minsz": 3,
+  "ref_obs": 310,
+  "port_obs": 241,
+  "ambiguous": 7,
+  "cutoff": null,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": 0.5466913757627347
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "F_s2": {
+  "layer": "F",
+  "minsz": 2,
+  "ref_obs": 379,
+  "port_obs": 384,
+  "ambiguous": 23,
+  "cutoff": null,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.5481800657799428,
+   "0.1": 0.5481800657799428
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ }
+}
