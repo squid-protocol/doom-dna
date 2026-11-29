@@ -1,0 +1,28 @@
+Review of [E20_AMENDMENT_2.md](file:///srv/storage_16tb/projects/doom-dna-worktrees/e13-demo-pilot/preregistration/E20_AMENDMENT_2.md) against [E20_SWAP_TEST.md](file:///srv/storage_16tb/projects/doom-dna-worktrees/e13-demo-pilot/preregistration/E20_SWAP_TEST.md) (v2), [E20_AMENDMENT_1.md](file:///srv/storage_16tb/projects/doom-dna-worktrees/e13-demo-pilot/preregistration/E20_AMENDMENT_1.md) (v2), and [FEASIBILITY_PASS2.md](file:///srv/storage_16tb/projects/doom-dna-worktrees/e13-demo-pilot/results/e20/FEASIBILITY_PASS2.md).
+
+**P0 — Critical**
+
+1. **Broken blinding, misordered freeze, and pass-decoy reclassification (§1–2).** Freezing analysis code and audit protocols at `(v)` *after* decoy runs `(iii-c)` and gate evaluation `(iv)` creates forking paths (e.g., host control failures could influence eligibility or scoring). Text-auditing passing decoys at `(iv)` directly contradicts "no per-host decoy outcome is read," is unblinded (100% of audited pairs are passing decoys), and reclassifying passes out of the decoy rate is equivalent to dropping them.
+   *Fix:* Move `(v)` (freeze code, FAIL rubric, and pass-audit rubric) **before `(iii-c)`**. Execute `(iii-b)`–`(iv)` via an isolated runner that seals raw logs (checksummed, unread) and emits **only** minimal gate aggregates (omit per-file rates for sparse files). Evaluate the gate and primary S1 on **raw unadjusted passes**; defer text audits until after `(vi)`, interleaved blindly with method passes, as sensitivity only.
+
+2. **Invalid cluster upper bound and ignored donor/file clustering (§3).** Pass 2's "cluster-adjusted" bound plugged empirical `ICC = 0` into 0/32 passes across 5 hosts (`UB = 8.9%`), ignoring clustering entirely (host-level exact 95% UB is 45.1%). Amendment 2 leaves the cluster estimator undefined and ignores **donor clustering** (common `A_*` signatures reuse identical prboom-plus donors across hosts) and **file clustering** (8 files vs S1's 10).
+   *Fix:* Specify a non-degenerate bound—exact Clopper-Pearson on host-level any-pass indicators (needing >=20 hosts for 0 passes to yield UB <=15%) or a pre-specified ICC floor (>=0.2). Cap per-donor reuse (or sample without replacement), require >=20 distinct donors, and compute donor- and file-clustered bounds alongside host-clustered.
+
+3. **Broken exclusion-list scope (§1 iii-b).** Excluding "every function proposed by any channel at any rank for any confirmatory host" has two bugs: global exclusion across hosts removes valid donors proposed for *other* hosts, and "at any rank" is undefined for full-ranking channels (lesion D, call counts, F0/F1c), emptying the pool. Renamed or functionally equivalent true twins can still enter as decoys.
+   *Fix:* Scope `decoy_exclusions.json` to **host–donor pairs `(X, Y)`** and bound continuous channels explicitly (all E12 tiers plus top-k per channel from the frozen manifest).
+
+**P1 — Major**
+
+4. **Post-selection conditioning and vacuous lift threshold (§3).** Using confirmatory hosts avoids splitting a scarce host pool, but gating S1's own paired control arm at `<=10%` truncates the baseline (winner's curse) and distorts bootstrap CI coverage. Meanwhile, `max(0.25, 2 × decoy rate)` is **dead code** for confirmatory S1: whenever `rate <= 10%`, `2 × rate <= 0.20 < 0.25`.
+   *Fix:* Fix confirmatory S1 lift at `0.25`; disclose post-selection conditioning as a limit (and report non-S1 confirmatory hosts separately if any exist).
+
+5. **Arithmetic contradiction, joint S1 power, and host selection (§1, §3).** At `<=2` decoys/host, 15 hosts yield at most 30 decoys (`<40`); 40 decoys require **>=20 hosts**. Pass 2 yielded bound Tier-1 decoys on only 5/20 (25%) hosts (mostly `A_*` actions), threatening both the 40-decoy gate and S1's `>=30` hosts / `>=10` files floor.
+   *Fix:* Require **>=20 hosts** and **>=10 files**, forbid raising the 2/host cap, specify host-weighted vs pooled gate rates, and make `(iii)` verify the **joint** count (`>=30` hosts, `>=10` files with *both* a scorable strong-tier swap and `>=1` bound decoy).
+
+6. **Incomplete disclosure of A1 v2 override (§6).** A1 v2 committed that Pass 2 is final ("no Pass 3") and gate failure makes S1 exploratory.
+   *Fix:* Explicitly disclose overriding A1 v2's no-rescue rule (noting controls-only blindness and 0/32 passes), or retain S1 as exploratory.
+
+**P2 — Moderate**
+
+7. **Missing controls and stopping clauses (§1, §3).** Step `(iii-c)` omits E20 v2's `shim-without-body`/`constant-return` controls, confirmatory S5 stopping rules, and Tier-2 decoy timing; §3 omits file-count failure and `rate <= 10%` with `UB > 15%` from the downgrade clause.
+   *Fix:* Restore all E20 v2 controls/S5 gates in `(iii-c)`, explicitly downgrade S1 if file count fails or `UB > 15%`, and state Tier-2 timing.
