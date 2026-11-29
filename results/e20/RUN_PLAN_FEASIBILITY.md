@@ -1,0 +1,28 @@
+# E20 feasibility phase: run plan (written 2026-11-28, before the controls run)
+
+Governing text: `preregistration/E20_SWAP_TEST.md`, section "v2" (the owner's active call-out rule included). Controls only: no method-chosen pair (E12, SFS, names, fingerprints, call counts, lesion distance) was computed or read for any host function. Thresholds are not changed.
+
+## Frozen inputs (committed with this plan)
+* `results/e20/feasibility_functions.json`: 20 host functions, seed-frozen random draw (seed 20260428, `random.Random(...).sample` on the name-sorted stratum), stratified by body-size tercile (7 / 6 / 7), from the eligible set (chocolate-doom screened scope of 230, not E15-inert, entered by >= 5 of 77 demos, every instrumented callee entered by >= 1 demo: 150 eligible; hot functions allowed). Script: `demo/harness/e20/draw_feasibility.py`. The 20 are excluded from confirmatory S1.
+* `demo/harness/e20/e20_shim_pb.h`: the ONE donor-level shim for prboom-plus (RNG stream macros, compatibility flags pinned to vanilla, `comp[]` all ones and `comp_*` indices 0, `MF_FRIEND`/`MF_BOUNCES`/`CF_NOTARGET` 0, names). Frozen by this commit. Any change after a control outcome is read is a dated entry in `COMMANDS.md` and all controls are re-run.
+* `results/e20/control_plan.json`: the control alternates (X, kind, donor function Y), drawn by `plan_controls.py` from clean coverage and signatures only.
+* `results/e20/donor_conformance_prboom_plus.json`: conformant demos (clean digests only): 77 of 77.
+
+## Harness
+Host = chocolate-doom (the E13/E15 instrumented source, `choc-mut-base`). Each switched host function X becomes a counting dispatcher `X` that calls the host body `X__e20host` (noinline) or an alternate `X_swap_<id>` chosen by `E20_SWAP="X=<id>"`; file statics of the 16 simulation files are exported (the `static` keyword removed) so alternates can name host state. Alternates are generated mechanically from (X, Y) only and compiled in SEPARATE translation units: host-file prelude (macros, types, extern host state, prototypes), the frozen shim, donor macro/type lines the body uses (verbatim, `#ifndef`-guarded), donor helpers compiled verbatim with prefixed names, prefixed copies of donor statics that have no host counterpart, Y's body renamed and noinline, and a wrapper `X_swap_<id>` that increments a RUNTIME COUNTER and calls Y with X's parameters. Callees bind mechanically: exact name of an active host function, else prefix-stripped name (`EV_ P_ A_ T_ PIT_ PTR_`) of an active host function, else a donor helper compiled verbatim (depth <= 3, <= 5 helpers), else UNSCORABLE. No control-flow edits; budget <= 60 lines (generated glue lines plus shim lines the donor text uses) else UNSCORABLE. The digest compare is the in-engine early abort on ALL columns (p_tick copy with the cosmetic M_Random index added; the player's angle is skipped only while the reference player is dead, as in E15).
+
+## Controls per host function X (digest vs the host's own clean digest, on every demo that enters X)
+(a) identity swap: X's own text through the donor pipeline (donor = host); (b) no-op stub (`return 0` / empty); (c) constant return (`1`, or a scratch buffer for pointers; not applicable to void X); (d) shim-without-body: the host body called through the alternate path; (e) positive control: the same-name prboom-plus function when it is in the E15 A3 identical or near-identical list, else "none"; (f) decoys: 2 size-matched (body 0.5x to 2x) signature-compatible prboom-plus functions that are not name-agree with X, 1 semantically wrong signature-compatible function (other source file, body size outside 0.5x-2x), 1 within-engine decoy (random same-signature function of the host). "Signature-compatible" = identical normalised return and parameter types (prboom-plus `dboolean` read as `boolean`). Decoy candidates must be donor-eligible (v2) and pass the binding test, here mechanical generation and compilation of the pair (nothing is run); candidates that fail are skipped in seeded order and COUNTED (skipped_unbindable) as the pair-level UNSCORABLE rate.
+
+## Labels
+PASS = identical on all columns and rows on every reaching demo AND the swapped body's execution counter > 0 on every completed reaching demo. FAIL = divergence, crash, hang (6x clean time, 15 s floor) or run-length change on any reaching demo. VOID = counter zero (never PASS). UNSCORABLE = cannot bind or compile under the frozen shim/budget (counted, never FAIL). Observable X = its no-op stub FAILS.
+
+## Gates (not changed)
+Identity pass >= 95% of attempted X (v2; v1's 100% is reported alongside); stub must FAIL on observable X (stub fail rate = observability share); positive control >= 95%; decoy pass rate in the observable stratum <= 10% to proceed confirmatorily, 10-30% exploratory only, > 30% stops the study. Also reported: UNSCORABLE and VOID rates, glue lines, run cost, hazards.
+
+## Process
+1. Switch-off gate (all switches off, all 77 demos, byte-identical to the clean host digests): PASSED on the frozen build (`results/e20/switch_off_gate.json`).
+2. Harness validation: one function (A_FirePistol), identity swap only: 65 of 65 reaching demos identical, counter = clean entries = dispatch count (this is the only control result printed before the freeze).
+3. Commit + push as FROZEN; then run all controls once (`run_swaps.py`), summarise (`summarise.py`) into `FEASIBILITY.md`.
+4. If a shim defect is found through identity or stub failures: fix, dated entry in `COMMANDS.md`, re-run ALL controls, report both runs. The shim is never tuned on decoy outcomes.
+Large outputs go to `/srv/storage_16tb/projects/doom-e7-work/e20/` with checksums.

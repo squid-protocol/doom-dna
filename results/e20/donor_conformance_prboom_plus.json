@@ -1,0 +1,1010 @@
+{
+"rule": "all columns common to both engines (all but the cosmetic M_Random index) incl. the gameplay RNG index, every row, equal length",
+"n_demos": 77,
+"n_conformant": 77,
+"conformant": [
+"b0000",
+"b0001",
+"b0002",
+"b0003",
+"b0004",
+"b0005",
+"b0006",
+"b0007",
+"b0008",
+"b0009",
+"b0010",
+"b0011",
+"c0000",
+"c0001",
+"c0002",
+"c0003",
+"c0004",
+"c0005",
+"c0006",
+"c0007",
+"c0008",
+"c0009",
+"f0001",
+"f0008",
+"f0044",
+"f0047",
+"f0052",
+"f0054",
+"f0057",
+"f0062",
+"f0074",
+"f0080",
+"f0112",
+"f0149",
+"g0012",
+"g0018",
+"g0021",
+"g0038",
+"g0063",
+"g0071",
+"g0097",
+"p0006",
+"p0010",
+"s0000",
+"s0001",
+"s0002",
+"s0003",
+"s0004",
+"s0005",
+"s0006",
+"s0007",
+"s0008",
+"s0009",
+"s0010",
+"s0011",
+"s0012",
+"s0013",
+"s0014",
+"s0015",
+"s0016",
+"s0017",
+"s0018",
+"s0019",
+"v0000",
+"v0006",
+"v0016",
+"v0026",
+"v0052",
+"v0072",
+"v0084",
+"v0087",
+"v0113",
+"v0126",
+"v0128",
+"x0014",
+"x0043",
+"x0056"
+],
+"per_demo": {
+"b0000": {
+"rows_ch": 1211,
+"rows_pb": 1211,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 1051
+},
+"first_divergence": null
+},
+"b0001": {
+"rows_ch": 1678,
+"rows_pb": 1678,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 1518
+},
+"first_divergence": null
+},
+"b0002": {
+"rows_ch": 4008,
+"rows_pb": 4008,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3848
+},
+"first_divergence": null
+},
+"b0003": {
+"rows_ch": 1876,
+"rows_pb": 1876,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 1716
+},
+"first_divergence": null
+},
+"b0004": {
+"rows_ch": 3110,
+"rows_pb": 3110,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2950
+},
+"first_divergence": null
+},
+"b0005": {
+"rows_ch": 1918,
+"rows_pb": 1918,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 1758
+},
+"first_divergence": null
+},
+"b0006": {
+"rows_ch": 1172,
+"rows_pb": 1172,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 1063
+},
+"first_divergence": null
+},
+"b0007": {
+"rows_ch": 1172,
+"rows_pb": 1172,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 1063
+},
+"first_divergence": null
+},
+"b0008": {
+"rows_ch": 1172,
+"rows_pb": 1172,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 1063
+},
+"first_divergence": null
+},
+"b0009": {
+"rows_ch": 1172,
+"rows_pb": 1172,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 1063
+},
+"first_divergence": null
+},
+"b0010": {
+"rows_ch": 5485,
+"rows_pb": 5485,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 5041
+},
+"first_divergence": null
+},
+"b0011": {
+"rows_ch": 5485,
+"rows_pb": 5485,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 5041
+},
+"first_divergence": null
+},
+"c0000": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2979
+},
+"first_divergence": null
+},
+"c0001": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2989
+},
+"first_divergence": null
+},
+"c0002": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2992
+},
+"first_divergence": null
+},
+"c0003": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2962
+},
+"first_divergence": null
+},
+"c0004": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2959
+},
+"first_divergence": null
+},
+"c0005": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2988
+},
+"first_divergence": null
+},
+"c0006": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2953
+},
+"first_divergence": null
+},
+"c0007": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2897
+},
+"first_divergence": null
+},
+"c0008": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2982
+},
+"first_divergence": null
+},
+"c0009": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2978
+},
+"first_divergence": null
+},
+"f0001": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3969
+},
+"first_divergence": null
+},
+"f0008": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3980
+},
+"first_divergence": null
+},
+"f0044": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3988
+},
+"first_divergence": null
+},
+"f0047": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 4000
+},
+"first_divergence": null
+},
+"f0052": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3994
+},
+"first_divergence": null
+},
+"f0054": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3999
+},
+"first_divergence": null
+},
+"f0057": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3905
+},
+"first_divergence": null
+},
+"f0062": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3946
+},
+"first_divergence": null
+},
+"f0074": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3997
+},
+"first_divergence": null
+},
+"f0080": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3959
+},
+"first_divergence": null
+},
+"f0112": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3991
+},
+"first_divergence": null
+},
+"f0149": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3996
+},
+"first_divergence": null
+},
+"g0012": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2989
+},
+"first_divergence": null
+},
+"g0018": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2988
+},
+"first_divergence": null
+},
+"g0021": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2975
+},
+"first_divergence": null
+},
+"g0038": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2954
+},
+"first_divergence": null
+},
+"g0063": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2981
+},
+"first_divergence": null
+},
+"g0071": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2971
+},
+"first_divergence": null
+},
+"g0097": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2951
+},
+"first_divergence": null
+},
+"p0006": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3982
+},
+"first_divergence": null
+},
+"p0010": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3985
+},
+"first_divergence": null
+},
+"s0000": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3982
+},
+"first_divergence": null
+},
+"s0001": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3982
+},
+"first_divergence": null
+},
+"s0002": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3966
+},
+"first_divergence": null
+},
+"s0003": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3990
+},
+"first_divergence": null
+},
+"s0004": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3849
+},
+"first_divergence": null
+},
+"s0005": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3982
+},
+"first_divergence": null
+},
+"s0006": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3972
+},
+"first_divergence": null
+},
+"s0007": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3828
+},
+"first_divergence": null
+},
+"s0008": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3987
+},
+"first_divergence": null
+},
+"s0009": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3863
+},
+"first_divergence": null
+},
+"s0010": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3982
+},
+"first_divergence": null
+},
+"s0011": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3982
+},
+"first_divergence": null
+},
+"s0012": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3982
+},
+"first_divergence": null
+},
+"s0013": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3957
+},
+"first_divergence": null
+},
+"s0014": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3883
+},
+"first_divergence": null
+},
+"s0015": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3923
+},
+"first_divergence": null
+},
+"s0016": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3990
+},
+"first_divergence": null
+},
+"s0017": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3644
+},
+"first_divergence": null
+},
+"s0018": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3982
+},
+"first_divergence": null
+},
+"s0019": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3982
+},
+"first_divergence": null
+},
+"v0000": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3968
+},
+"first_divergence": null
+},
+"v0006": {
+"rows_ch": 3768,
+"rows_pb": 3768,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3763
+},
+"first_divergence": null
+},
+"v0016": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3985
+},
+"first_divergence": null
+},
+"v0026": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3967
+},
+"first_divergence": null
+},
+"v0052": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3973
+},
+"first_divergence": null
+},
+"v0072": {
+"rows_ch": 3672,
+"rows_pb": 3672,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3644
+},
+"first_divergence": null
+},
+"v0084": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3937
+},
+"first_divergence": null
+},
+"v0087": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3989
+},
+"first_divergence": null
+},
+"v0113": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3950
+},
+"first_divergence": null
+},
+"v0126": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3983
+},
+"first_divergence": null
+},
+"v0128": {
+"rows_ch": 4000,
+"rows_pb": 4000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 3985
+},
+"first_divergence": null
+},
+"x0014": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2995
+},
+"first_divergence": null
+},
+"x0043": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2966
+},
+"first_divergence": null
+},
+"x0056": {
+"rows_ch": 3000,
+"rows_pb": 3000,
+"same_len": true,
+"conformant": true,
+"mismatching_rows": {
+"state": 0,
+"gameplay_rng": 0,
+"menu_rng": 2968
+},
+"first_divergence": null
+}
+}
+}

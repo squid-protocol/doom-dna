@@ -1,0 +1,1531 @@
+{
+ "switched": [
+  "T_LightFlash",
+  "P_RemoveActivePlat",
+  "P_FindSectorFromLineTag",
+  "A_PosAttack",
+  "A_FatRaise",
+  "A_FirePistol",
+  "P_SpawnGlowingLight",
+  "PIT_StompThing",
+  "P_GivePower",
+  "P_SpawnFireFlicker",
+  "T_MoveFloor",
+  "A_CPosAttack",
+  "P_DivlineSide",
+  "EV_DoDoor",
+  "P_SpawnMobj",
+  "P_CalcHeight",
+  "P_NightmareRespawn",
+  "P_TouchSpecialThing",
+  "P_RespawnSpecials",
+  "A_Chase"
+ ],
+ "alts": [
+  {
+   "id": 1,
+   "X": "T_LightFlash",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "T_LightFlash",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   }
+  },
+  {
+   "id": 2,
+   "X": "T_LightFlash",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 3,
+   "X": "T_LightFlash",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 4,
+   "X": "T_LightFlash",
+   "kind": "donor",
+   "role": "positive_near_identical",
+   "Y": "T_LightFlash",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_lights"
+   }
+  },
+  {
+   "id": 5,
+   "X": "P_RemoveActivePlat",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_RemoveActivePlat",
+   "donor": {
+    "tree": "host",
+    "stem": "p_plats"
+   }
+  },
+  {
+   "id": 6,
+   "X": "P_RemoveActivePlat",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 7,
+   "X": "P_RemoveActivePlat",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 8,
+   "X": "P_RemoveActivePlat",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_AddActivePlat",
+   "donor": {
+    "tree": "host",
+    "stem": "p_plats"
+   }
+  },
+  {
+   "id": 9,
+   "X": "P_FindSectorFromLineTag",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_FindSectorFromLineTag",
+   "donor": {
+    "tree": "host",
+    "stem": "p_spec"
+   }
+  },
+  {
+   "id": 10,
+   "X": "P_FindSectorFromLineTag",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 11,
+   "X": "P_FindSectorFromLineTag",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 12,
+   "X": "P_FindSectorFromLineTag",
+   "kind": "const",
+   "role": "const",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 13,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "A_PosAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 14,
+   "X": "A_PosAttack",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 15,
+   "X": "A_PosAttack",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 16,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_size",
+   "Y": "A_FaceTarget",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 17,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_size",
+   "Y": "A_BruisAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 18,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_FaceTarget",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 19,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "A_FatRaise",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 20,
+   "X": "A_FatRaise",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 21,
+   "X": "A_FatRaise",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 22,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "positive_identical",
+   "Y": "A_FatRaise",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 23,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_size",
+   "Y": "A_BabyMetal",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 24,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_size",
+   "Y": "A_Pain",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 25,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "P_ExplodeMissile",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_mobj"
+   }
+  },
+  {
+   "id": 26,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_TroopAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 27,
+   "X": "A_FirePistol",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "A_FirePistol",
+   "donor": {
+    "tree": "host",
+    "stem": "p_pspr"
+   }
+  },
+  {
+   "id": 28,
+   "X": "A_FirePistol",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 29,
+   "X": "A_FirePistol",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 30,
+   "X": "A_FirePistol",
+   "kind": "donor",
+   "role": "decoy_size",
+   "Y": "A_Raise",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   }
+  },
+  {
+   "id": 31,
+   "X": "A_FirePistol",
+   "kind": "donor",
+   "role": "decoy_size",
+   "Y": "A_ReFire",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   }
+  },
+  {
+   "id": 32,
+   "X": "A_FirePistol",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_Raise",
+   "donor": {
+    "tree": "host",
+    "stem": "p_pspr"
+   }
+  },
+  {
+   "id": 33,
+   "X": "P_SpawnGlowingLight",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_SpawnGlowingLight",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   }
+  },
+  {
+   "id": 34,
+   "X": "P_SpawnGlowingLight",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 35,
+   "X": "P_SpawnGlowingLight",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 36,
+   "X": "P_SpawnGlowingLight",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_SpawnLightFlash",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   }
+  },
+  {
+   "id": 37,
+   "X": "PIT_StompThing",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "PIT_StompThing",
+   "donor": {
+    "tree": "host",
+    "stem": "p_map"
+   }
+  },
+  {
+   "id": 38,
+   "X": "PIT_StompThing",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 39,
+   "X": "PIT_StompThing",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 40,
+   "X": "PIT_StompThing",
+   "kind": "const",
+   "role": "const",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 41,
+   "X": "PIT_StompThing",
+   "kind": "donor",
+   "role": "decoy_size",
+   "Y": "PIT_RadiusAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_map"
+   }
+  },
+  {
+   "id": 42,
+   "X": "PIT_StompThing",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "PIT_VileCheck",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 43,
+   "X": "PIT_StompThing",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "PIT_RadiusAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_map"
+   }
+  },
+  {
+   "id": 44,
+   "X": "P_GivePower",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_GivePower",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   }
+  },
+  {
+   "id": 45,
+   "X": "P_GivePower",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 46,
+   "X": "P_GivePower",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 47,
+   "X": "P_GivePower",
+   "kind": "const",
+   "role": "const",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 48,
+   "X": "P_GivePower",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_GiveArmor",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   }
+  },
+  {
+   "id": 49,
+   "X": "P_SpawnFireFlicker",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_SpawnFireFlicker",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   }
+  },
+  {
+   "id": 50,
+   "X": "P_SpawnFireFlicker",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 51,
+   "X": "P_SpawnFireFlicker",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 52,
+   "X": "P_SpawnFireFlicker",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_SpawnGlowingLight",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   }
+  },
+  {
+   "id": 53,
+   "X": "T_MoveFloor",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "T_MoveFloor",
+   "donor": {
+    "tree": "host",
+    "stem": "p_floor"
+   }
+  },
+  {
+   "id": 54,
+   "X": "T_MoveFloor",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 55,
+   "X": "T_MoveFloor",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 56,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "A_CPosAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 57,
+   "X": "A_CPosAttack",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 58,
+   "X": "A_CPosAttack",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 59,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_size",
+   "Y": "A_TroopAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 60,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_size",
+   "Y": "A_FatAttack2",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 61,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_SkullAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 62,
+   "X": "P_DivlineSide",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_DivlineSide",
+   "donor": {
+    "tree": "host",
+    "stem": "p_sight"
+   }
+  },
+  {
+   "id": 63,
+   "X": "P_DivlineSide",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 64,
+   "X": "P_DivlineSide",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 65,
+   "X": "P_DivlineSide",
+   "kind": "const",
+   "role": "const",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 66,
+   "X": "P_DivlineSide",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_PointOnDivlineSide",
+   "donor": {
+    "tree": "host",
+    "stem": "p_maputl"
+   }
+  },
+  {
+   "id": 67,
+   "X": "EV_DoDoor",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "EV_DoDoor",
+   "donor": {
+    "tree": "host",
+    "stem": "p_doors"
+   }
+  },
+  {
+   "id": 68,
+   "X": "EV_DoDoor",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 69,
+   "X": "EV_DoDoor",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 70,
+   "X": "EV_DoDoor",
+   "kind": "const",
+   "role": "const",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 71,
+   "X": "P_SpawnMobj",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_SpawnMobj",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   }
+  },
+  {
+   "id": 72,
+   "X": "P_SpawnMobj",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 73,
+   "X": "P_SpawnMobj",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 74,
+   "X": "P_SpawnMobj",
+   "kind": "const",
+   "role": "const",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 75,
+   "X": "P_CalcHeight",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_CalcHeight",
+   "donor": {
+    "tree": "host",
+    "stem": "p_user"
+   }
+  },
+  {
+   "id": 76,
+   "X": "P_CalcHeight",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 77,
+   "X": "P_CalcHeight",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 78,
+   "X": "P_CalcHeight",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "P_SetupPsprites",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   }
+  },
+  {
+   "id": 79,
+   "X": "P_CalcHeight",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_FireWeapon",
+   "donor": {
+    "tree": "host",
+    "stem": "p_pspr"
+   }
+  },
+  {
+   "id": 80,
+   "X": "P_NightmareRespawn",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_NightmareRespawn",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   }
+  },
+  {
+   "id": 81,
+   "X": "P_NightmareRespawn",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 82,
+   "X": "P_NightmareRespawn",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 83,
+   "X": "P_NightmareRespawn",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "A_FatAttack1",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 84,
+   "X": "P_NightmareRespawn",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_Look",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 85,
+   "X": "P_TouchSpecialThing",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_TouchSpecialThing",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   }
+  },
+  {
+   "id": 86,
+   "X": "P_TouchSpecialThing",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 87,
+   "X": "P_TouchSpecialThing",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 88,
+   "X": "P_TouchSpecialThing",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_KillMobj",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   }
+  },
+  {
+   "id": 89,
+   "X": "P_RespawnSpecials",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_RespawnSpecials",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   }
+  },
+  {
+   "id": 90,
+   "X": "P_RespawnSpecials",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 91,
+   "X": "P_RespawnSpecials",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 92,
+   "X": "P_RespawnSpecials",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "P_MapEnd",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_map"
+   }
+  },
+  {
+   "id": 93,
+   "X": "A_Chase",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "A_Chase",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 94,
+   "X": "A_Chase",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 95,
+   "X": "A_Chase",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 96,
+   "X": "A_Chase",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "P_ExplodeMissile",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_mobj"
+   }
+  },
+  {
+   "id": 97,
+   "X": "A_Chase",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_SetThingPosition",
+   "donor": {
+    "tree": "host",
+    "stem": "p_maputl"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "X": "T_LightFlash",
+   "sig_candidates": 0,
+   "size_matched": 0,
+   "wrong_pool": 0,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "decoy_wrong": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "within_pool": 0
+  },
+  {
+   "X": "P_RemoveActivePlat",
+   "sig_candidates": 2,
+   "size_matched": 1,
+   "wrong_pool": 0,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 1,
+    "skipped": [
+     [
+      "P_AddActivePlat",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900007.c:76:3: error: unknown type name \u2018platlist_t\u2019; did you mean \u2018plat_t\u2019?"
+     ]
+    ]
+   },
+   "decoy_wrong": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "within_pool": 2
+  },
+  {
+   "X": "P_FindSectorFromLineTag",
+   "sig_candidates": 0,
+   "size_matched": 0,
+   "wrong_pool": 0,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "decoy_wrong": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "within_pool": 0
+  },
+  {
+   "X": "A_PosAttack",
+   "sig_candidates": 38,
+   "size_matched": 20,
+   "wrong_pool": 6,
+   "decoy_size": {
+    "taken": 2,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "decoy_wrong": {
+    "taken": 0,
+    "skipped_unbindable": 6,
+    "skipped": [
+     [
+      "P_SetThingPosition",
+      "bind: helper depth > 3"
+     ],
+     [
+      "P_SlideMove",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900017.c:515:10: error: too many arguments to function \u2018P_TryMove\u2019"
+     ],
+     [
+      "P_ZMovement",
+      "bind: unbound callee sentient"
+     ],
+     [
+      "P_NightmareRespawn",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900017.c:522:5: error: \u2018mobj_t\u2019 {aka \u2018struct mobj_s\u2019} has no member named \u2018index\u2019"
+     ],
+     [
+      "P_RemoveMobj",
+      "bind: unbound callee Z_BFree"
+     ],
+     [
+      "P_UnsetThingPosition",
+      "orage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900017.c:484:7: error: \u2018sector_list\u2019 undeclared (first use in this function); did you mean \u2018sector_t\u2019?"
+     ]
+    ]
+   },
+   "within_pool": 42
+  },
+  {
+   "X": "A_FatRaise",
+   "sig_candidates": 38,
+   "size_matched": 7,
+   "wrong_pool": 9,
+   "decoy_size": {
+    "taken": 2,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "decoy_wrong": {
+    "taken": 1,
+    "skipped_unbindable": 2,
+    "skipped": [
+     [
+      "P_RemoveMobj",
+      "bind: unbound callee Z_BFree"
+     ],
+     [
+      "P_CheckMissileSpawn",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900024.c:475:8: error: too many arguments to function \u2018P_TryMove\u2019"
+     ]
+    ]
+   },
+   "within_pool": 42
+  },
+  {
+   "X": "A_FirePistol",
+   "sig_candidates": 9,
+   "size_matched": 3,
+   "wrong_pool": 0,
+   "decoy_size": {
+    "taken": 2,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "decoy_wrong": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "within_pool": 9
+  },
+  {
+   "X": "P_SpawnGlowingLight",
+   "sig_candidates": 2,
+   "size_matched": 2,
+   "wrong_pool": 0,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 2,
+    "skipped": [
+     [
+      "P_SpawnLightFlash",
+      "work/e20/plan_scratch/alt/alt_900035.c:147:29: error: incompatible types when assigning to type \u2018think_t\u2019 {aka \u2018actionf_t\u2019} from type \u2018void (*)(lightflash_t *)\u2019"
+     ],
+     [
+      "P_SpawnFireFlicker",
+      "ork/e20/plan_scratch/alt/alt_900035.c:148:29: error: incompatible types when assigning to type \u2018think_t\u2019 {aka \u2018actionf_t\u2019} from type \u2018void (*)(fireflicker_t *)\u2019"
+     ]
+    ]
+   },
+   "decoy_wrong": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "within_pool": 2
+  },
+  {
+   "X": "PIT_StompThing",
+   "sig_candidates": 10,
+   "size_matched": 4,
+   "wrong_pool": 4,
+   "decoy_size": {
+    "taken": 1,
+    "skipped_unbindable": 3,
+    "skipped": [
+     [
+      "P_ThingHeightClip",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900040.c:390:8: error: \u2018mobj_t\u2019 {aka \u2018struct mobj_s\u2019} has no member named \u2018dropoffz\u2019"
+     ],
+     [
+      "P_CheckMeleeRange",
+      "7-work/e20/plan_scratch/alt/alt_900040.c:383:30: error: \u2018doom_12_compatibility\u2019 undeclared (first use in this function); did you mean \u2018doom_1666_compatibility\u2019?"
+     ],
+     [
+      "P_HitFriend",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900041.c:379:6: error: too many arguments to function \u2018P_AimLineAttack\u2019"
+     ]
+    ]
+   },
+   "decoy_wrong": {
+    "taken": 1,
+    "skipped_unbindable": 2,
+    "skipped": [
+     [
+      "P_CheckMissileRange",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900041.c:453:6: error: too many arguments to function \u2018P_AimLineAttack\u2019"
+     ],
+     [
+      "PIT_AddThingIntercepts",
+      "bind: unbound callee realloc"
+     ]
+    ]
+   },
+   "within_pool": 10
+  },
+  {
+   "X": "P_GivePower",
+   "sig_candidates": 2,
+   "size_matched": 0,
+   "wrong_pool": 0,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "decoy_wrong": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "within_pool": 2
+  },
+  {
+   "X": "P_SpawnFireFlicker",
+   "sig_candidates": 2,
+   "size_matched": 2,
+   "wrong_pool": 0,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 2,
+    "skipped": [
+     [
+      "P_SpawnLightFlash",
+      "work/e20/plan_scratch/alt/alt_900051.c:147:29: error: incompatible types when assigning to type \u2018think_t\u2019 {aka \u2018actionf_t\u2019} from type \u2018void (*)(lightflash_t *)\u2019"
+     ],
+     [
+      "P_SpawnGlowingLight",
+      "om-e7-work/e20/plan_scratch/alt/alt_900051.c:147:25: error: incompatible types when assigning to type \u2018think_t\u2019 {aka \u2018actionf_t\u2019} from type \u2018void (*)(glow_t *)\u2019"
+     ]
+    ]
+   },
+   "decoy_wrong": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "within_pool": 2
+  },
+  {
+   "X": "T_MoveFloor",
+   "sig_candidates": 0,
+   "size_matched": 0,
+   "wrong_pool": 0,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "decoy_wrong": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "within_pool": 0
+  },
+  {
+   "X": "A_CPosAttack",
+   "sig_candidates": 38,
+   "size_matched": 20,
+   "wrong_pool": 6,
+   "decoy_size": {
+    "taken": 2,
+    "skipped_unbindable": 1,
+    "skipped": [
+     [
+      "P_BulletSlope",
+      "bind: unbound callee comperr"
+     ]
+    ]
+   },
+   "decoy_wrong": {
+    "taken": 0,
+    "skipped_unbindable": 6,
+    "skipped": [
+     [
+      "P_NightmareRespawn",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900060.c:522:5: error: \u2018mobj_t\u2019 {aka \u2018struct mobj_s\u2019} has no member named \u2018index\u2019"
+     ],
+     [
+      "P_UnsetThingPosition",
+      "orage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900060.c:484:7: error: \u2018sector_list\u2019 undeclared (first use in this function); did you mean \u2018sector_t\u2019?"
+     ],
+     [
+      "P_ZMovement",
+      "bind: unbound callee sentient"
+     ],
+     [
+      "P_SetThingPosition",
+      "bind: helper depth > 3"
+     ],
+     [
+      "P_RemoveMobj",
+      "bind: unbound callee Z_BFree"
+     ],
+     [
+      "P_SlideMove",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900060.c:515:10: error: too many arguments to function \u2018P_TryMove\u2019"
+     ]
+    ]
+   },
+   "within_pool": 42
+  },
+  {
+   "X": "P_DivlineSide",
+   "sig_candidates": 0,
+   "size_matched": 0,
+   "wrong_pool": 0,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "decoy_wrong": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "within_pool": 1
+  },
+  {
+   "X": "EV_DoDoor",
+   "sig_candidates": 0,
+   "size_matched": 0,
+   "wrong_pool": 0,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "decoy_wrong": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "within_pool": 0
+  },
+  {
+   "X": "P_SpawnMobj",
+   "sig_candidates": 0,
+   "size_matched": 0,
+   "wrong_pool": 0,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "decoy_wrong": {
+    "taken": 0,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "within_pool": 0
+  },
+  {
+   "X": "P_CalcHeight",
+   "sig_candidates": 11,
+   "size_matched": 2,
+   "wrong_pool": 7,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 2,
+    "skipped": [
+     [
+      "P_DeathThink",
+      "bind: unbound callee R_SmoothPlaying_Reset"
+     ],
+     [
+      "P_MovePlayer",
+      "bind: unbound callee R_SmoothPlaying_Add"
+     ]
+    ]
+   },
+   "decoy_wrong": {
+    "taken": 1,
+    "skipped_unbindable": 1,
+    "skipped": [
+     [
+      "P_PlayerInSpecialSector",
+      "bind: unbound callee SetCustomMessage"
+     ]
+    ]
+   },
+   "within_pool": 10
+  },
+  {
+   "X": "P_NightmareRespawn",
+   "sig_candidates": 38,
+   "size_matched": 6,
+   "wrong_pool": 29,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 6,
+    "skipped": [
+     [
+      "P_UnsetThingPosition",
+      "orage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900082.c:243:7: error: \u2018sector_list\u2019 undeclared (first use in this function); did you mean \u2018sector_t\u2019?"
+     ],
+     [
+      "P_BulletSlope",
+      "bind: unbound callee comperr"
+     ],
+     [
+      "P_RemoveMobj",
+      "bind: unbound callee Z_BFree"
+     ],
+     [
+      "P_SetThingPosition",
+      "bind: helper depth > 3"
+     ],
+     [
+      "A_Tracer",
+      "v/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900082.c:238:16: error: \u2018basetic\u2019 undeclared (first use in this function); did you mean \u2018gametic\u2019?"
+     ],
+     [
+      "A_Look",
+      "bind: helper depth > 3"
+     ]
+    ]
+   },
+   "decoy_wrong": {
+    "taken": 1,
+    "skipped_unbindable": 0,
+    "skipped": []
+   },
+   "within_pool": 42
+  },
+  {
+   "X": "P_TouchSpecialThing",
+   "sig_candidates": 2,
+   "size_matched": 1,
+   "wrong_pool": 1,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 1,
+    "skipped": [
+     [
+      "P_KillMobj",
+      "bind: unbound callee P_UpdateThinker"
+     ]
+    ]
+   },
+   "decoy_wrong": {
+    "taken": 0,
+    "skipped_unbindable": 1,
+    "skipped": [
+     [
+      "P_NoiseAlert",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900087.c:178:3: error: too many arguments to function \u2018P_RecursiveSound\u2019"
+     ]
+    ]
+   },
+   "within_pool": 2
+  },
+  {
+   "X": "P_RespawnSpecials",
+   "sig_candidates": 11,
+   "size_matched": 5,
+   "wrong_pool": 6,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 5,
+    "skipped": [
+     [
+      "P_UpdateSpecials",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900091.c:213:8: error: unknown type name \u2018anim_t\u2019"
+     ],
+     [
+      "P_InitTagLists",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900091.c:219:15: error: \u2018sector_t\u2019 has no member named \u2018firsttag\u2019"
+     ],
+     [
+      "P_SpawnBrainTargets",
+      "bind: unbound callee realloc"
+     ],
+     [
+      "P_InitPicAnims",
+      "bind: unbound callee LittleLong"
+     ],
+     [
+      "P_InitSwitchList",
+      "bind: unbound callee LittleShort"
+     ]
+    ]
+   },
+   "decoy_wrong": {
+    "taken": 1,
+    "skipped_unbindable": 4,
+    "skipped": [
+     [
+      "check_intercept",
+      "bind: unbound callee realloc"
+     ],
+     [
+      "P_RemoveAllActivePlats",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900091.c:219:5: error: unknown type name \u2018platlist_t\u2019; did you mean \u2018plat_t\u2019?"
+     ],
+     [
+      "MarkAnimatedTextures",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900091.c:213:8: error: unknown type name \u2018anim_t\u2019"
+     ],
+     [
+      "P_RemoveAllActiveCeilings",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900091.c:219:5: error: unknown type name \u2018ceilinglist_t\u2019; did you mean \u2018ceiling_t\u2019?"
+     ]
+    ]
+   },
+   "within_pool": 3
+  },
+  {
+   "X": "A_Chase",
+   "sig_candidates": 39,
+   "size_matched": 8,
+   "wrong_pool": 4,
+   "decoy_size": {
+    "taken": 0,
+    "skipped_unbindable": 8,
+    "skipped": [
+     [
+      "A_VileChase",
+      "bind: unbound callee comperr"
+     ],
+     [
+      "P_RemoveMobj",
+      "bind: unbound callee Z_BFree"
+     ],
+     [
+      "P_SetThingPosition",
+      "bind: helper depth > 3"
+     ],
+     [
+      "P_NightmareRespawn",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900095.c:522:5: error: \u2018mobj_t\u2019 {aka \u2018struct mobj_s\u2019} has no member named \u2018index\u2019"
+     ],
+     [
+      "A_Look",
+      "bind: helper depth > 3"
+     ],
+     [
+      "P_SlideMove",
+      "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900095.c:515:10: error: too many arguments to function \u2018P_TryMove\u2019"
+     ],
+     [
+      "P_UnsetThingPosition",
+      "orage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900095.c:484:7: error: \u2018sector_list\u2019 undeclared (first use in this function); did you mean \u2018sector_t\u2019?"
+     ],
+     [
+      "A_Tracer",
+      "v/storage_16tb/projects/doom-e7-work/e20/plan_scratch/alt/alt_900095.c:478:16: error: \u2018basetic\u2019 undeclared (first use in this function); did you mean \u2018gametic\u2019?"
+     ]
+    ]
+   },
+   "decoy_wrong": {
+    "taken": 1,
+    "skipped_unbindable": 1,
+    "skipped": [
+     [
+      "P_ZMovement",
+      "bind: unbound callee sentient"
+     ]
+    ]
+   },
+   "within_pool": 42
+  }
+ ]
+}
