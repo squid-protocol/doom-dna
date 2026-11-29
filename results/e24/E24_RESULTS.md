@@ -54,5 +54,31 @@ Hand-written from the generated files:
 * **Sensitivities not run (runner choice R-9):** the E23-unchanged call vocabulary. Mocha's snapshots include its vendored C files.
 * **The mixed model** was fitted with lineage fixed effects (statsmodels unavailable; R-8).
 
-## Descriptive lineages
-Eternity, fastdoom, edge-classic, the child ports, translations and controls are run separately and reported in `E24_SCORES_DESCRIPTIVE.md` when complete.
+## Descriptive lineages (`E24_SCORES_DESCRIPTIVE.md`, presentation code `measure/e24_descriptive.py`)
+**Ports not run:** fastdoom and managed-doom have no kept snapshot after the registered exclusions.
+
+**Retention at the last snapshot, by port:**
+
+| port | span | names | fields | comments | code text | body shape | call vocabulary |
+|---|---|---|---|---|---|---|---|
+| crispy-doom (child of chocolate-doom) | 21 years | 0.57 | 0.68 | 0.49 | 0.51 | 0.40 | 0.40 |
+| dsda-doom (child of prboom-plus) | 27 years | 0.64 | 0.34 | 0.23 | 0.18 | n/a | 0.08 |
+| eternity | 21 years | 0.62 | 0.15 | 0.19 | 0.10 | n/a | n/a (cohort of 2) |
+
+* **nugget-doom:** the same single burst at the last snapshot as woof.
+* **Mocha (Java):** once translated, every layer stays flat for 11 years.
+* **Kocoa (Kotlin):** flat, then a collapse at one snapshot (names 1.00 → 0.14, comments 0.96 → 0.15). A rewrite event, not gradual decay.
+* **edge-classic:** cohorts too small to read.
+
+**Controls fail the registered tolerance:** 14 of 25 snapshots are at or under 1 partner per 1,000 eligible functions on every layer, against the 90% bar.
+
+| control | worst layer | rate | snapshots within tolerance |
+|---|---|---|---|
+| rust-doom | names | 16.8 per 1,000 | 0 of 6 |
+| libuv | fields | 2.05 per 1,000 (1 to 2 pairs) | 2 of 6 |
+| nginx | call vocabulary | 1.18 per 1,000 | 5 of 6 |
+| curl | none | 0 | 6 of 6 |
+| helion | none | 0 | 1 of 1 |
+
+* **rust-doom** is the known false-friend effect. It is a rewrite reusing DOOM's names, and names have no decoy cutoff.
+* **libuv and nginx** are a pair or two of generic field or callee matches under the lineage-pooled cutoffs.
