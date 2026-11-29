@@ -1,0 +1,879 @@
+{
+ "switch_off_gate": [
+  77,
+  77
+ ],
+ "identity": {
+  "pass_": 20,
+  "n": 20,
+  "failed": []
+ },
+ "observable_X": 20,
+ "unobservable_X": [],
+ "per_role": {
+  "const": {
+   "PASS": 0,
+   "FAIL": 6,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 6,
+   "fail_kinds": {
+    "hang": 1,
+    "div": 4,
+    "crash": 1
+   }
+  },
+  "decoy_strict": {
+   "PASS": 0,
+   "FAIL": 32,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 32,
+   "fail_kinds": {
+    "div": 30,
+    "crash": 1,
+    "length": 1
+   }
+  },
+  "decoy_within": {
+   "PASS": 0,
+   "FAIL": 35,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 35,
+   "fail_kinds": {
+    "div": 32,
+    "length": 2,
+    "crash": 1
+   }
+  },
+  "decoy_wrong": {
+   "PASS": 0,
+   "FAIL": 11,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 11,
+   "fail_kinds": {
+    "div": 10,
+    "length": 1
+   }
+  },
+  "identity": {
+   "PASS": 20,
+   "FAIL": 0,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 20,
+   "fail_kinds": {}
+  },
+  "panel_identical": {
+   "PASS": 29,
+   "FAIL": 0,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 29,
+   "fail_kinds": {}
+  },
+  "panel_near": {
+   "PASS": 27,
+   "FAIL": 0,
+   "VOID": 0,
+   "UNSCORABLE": 16,
+   "n": 43,
+   "fail_kinds": {}
+  },
+  "pos_cr": {
+   "PASS": 20,
+   "FAIL": 0,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 20,
+   "fail_kinds": {}
+  },
+  "pos_dg": {
+   "PASS": 20,
+   "FAIL": 0,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 20,
+   "fail_kinds": {}
+  },
+  "rewrite": {
+   "PASS": 20,
+   "FAIL": 0,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 20,
+   "fail_kinds": {}
+  },
+  "shimbody": {
+   "PASS": 20,
+   "FAIL": 0,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 20,
+   "fail_kinds": {}
+  },
+  "stub": {
+   "PASS": 0,
+   "FAIL": 20,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 20,
+   "fail_kinds": {
+    "div": 18,
+    "hang": 1,
+    "crash": 1
+   }
+  },
+  "t2_decoy_strict": {
+   "PASS": 0,
+   "FAIL": 1,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 1,
+   "fail_kinds": {
+    "div": 1
+   }
+  },
+  "t2_identity": {
+   "PASS": 7,
+   "FAIL": 28,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 35,
+   "fail_kinds": {
+    "crash": 8,
+    "div": 19,
+    "length": 1
+   }
+  },
+  "t2_stub": {
+   "PASS": 0,
+   "FAIL": 20,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 20,
+   "fail_kinds": {
+    "div": 18,
+    "hang": 1,
+    "crash": 1
+   }
+  }
+ },
+ "stub_fail": {
+  "fail": 20,
+  "n": 20
+ },
+ "rewrite": {
+  "PASS": 20,
+  "FAIL": 0,
+  "VOID": 0,
+  "UNSCORABLE": 0,
+  "n": 20,
+  "fail_kinds": {}
+ },
+ "decoy": {
+  "gate_set_observable": {
+   "k": 0,
+   "n": 32,
+   "rate": 0.0,
+   "upper95_one_sided": 0.0894,
+   "cp95_two_sided": [
+    0.0,
+    0.1089
+   ],
+   "void": 0,
+   "X_with_decoy": 5,
+   "icc": 0.0,
+   "deff": 1.0,
+   "upper95_cluster_adjusted": 0.0894,
+   "cluster_any_pass": {
+    "clusters": 5,
+    "with_pass": 0,
+    "upper95_one_sided": 0.4507
+   },
+   "per_cluster_n": {
+    "A_PosAttack": 11,
+    "A_CPosAttack": 11,
+    "A_FatRaise": 7,
+    "A_FirePistol": 2,
+    "PIT_StompThing": 1
+   }
+  },
+  "gate_set_all_identity_pass": {
+   "k": 0,
+   "n": 32,
+   "rate": 0.0,
+   "upper95_one_sided": 0.0894,
+   "cp95_two_sided": [
+    0.0,
+    0.1089
+   ],
+   "void": 0,
+   "X_with_decoy": 5,
+   "icc": 0.0,
+   "deff": 1.0,
+   "upper95_cluster_adjusted": 0.0894,
+   "cluster_any_pass": {
+    "clusters": 5,
+    "with_pass": 0,
+    "upper95_one_sided": 0.4507
+   },
+   "per_cluster_n": {
+    "A_PosAttack": 11,
+    "A_CPosAttack": 11,
+    "A_FatRaise": 7,
+    "A_FirePistol": 2,
+    "PIT_StompThing": 1
+   }
+  },
+  "strict": {
+   "k": 0,
+   "n": 32,
+   "rate": 0.0,
+   "upper95_one_sided": 0.0894,
+   "cp95_two_sided": [
+    0.0,
+    0.1089
+   ],
+   "void": 0,
+   "X_with_decoy": 5,
+   "icc": 0.0,
+   "deff": 1.0,
+   "upper95_cluster_adjusted": 0.0894,
+   "cluster_any_pass": {
+    "clusters": 5,
+    "with_pass": 0,
+    "upper95_one_sided": 0.4507
+   },
+   "per_cluster_n": {
+    "A_PosAttack": 11,
+    "A_CPosAttack": 11,
+    "A_FatRaise": 7,
+    "A_FirePistol": 2,
+    "PIT_StompThing": 1
+   }
+  },
+  "relaxed": {
+   "k": 0,
+   "n": 0,
+   "rate": null,
+   "upper95_one_sided": null,
+   "cp95_two_sided": null,
+   "void": 0,
+   "X_with_decoy": 0,
+   "icc": 0.0,
+   "deff": 1.0,
+   "cluster_any_pass": {
+    "clusters": 0,
+    "with_pass": 0,
+    "upper95_one_sided": null
+   },
+   "per_cluster_n": {}
+  },
+  "wrong_body": {
+   "k": 0,
+   "n": 11,
+   "rate": 0.0,
+   "upper95_one_sided": 0.2384,
+   "cp95_two_sided": [
+    0.0,
+    0.2849
+   ],
+   "void": 0,
+   "X_with_decoy": 6,
+   "icc": 0.0,
+   "deff": 1.0,
+   "upper95_cluster_adjusted": 0.2384,
+   "cluster_any_pass": {
+    "clusters": 6,
+    "with_pass": 0,
+    "upper95_one_sided": 0.393
+   },
+   "per_cluster_n": {
+    "P_CalcHeight": 3,
+    "P_NightmareRespawn": 3,
+    "P_RespawnSpecials": 2,
+    "A_FatRaise": 1,
+    "PIT_StompThing": 1,
+    "A_Chase": 1
+   }
+  },
+  "within_engine": {
+   "k": 0,
+   "n": 35,
+   "rate": 0.0,
+   "upper95_one_sided": 0.082,
+   "cp95_two_sided": [
+    0.0,
+    0.1
+   ],
+   "void": 0,
+   "X_with_decoy": 14,
+   "icc": 0.0,
+   "deff": 1.0,
+   "upper95_cluster_adjusted": 0.082,
+   "cluster_any_pass": {
+    "clusters": 14,
+    "with_pass": 0,
+    "upper95_one_sided": 0.1926
+   },
+   "per_cluster_n": {
+    "A_PosAttack": 3,
+    "A_FatRaise": 3,
+    "A_FirePistol": 3,
+    "PIT_StompThing": 3,
+    "A_CPosAttack": 3,
+    "P_CalcHeight": 3,
+    "P_NightmareRespawn": 3,
+    "A_Chase": 3
+   }
+  },
+  "tier2_strict": {
+   "k": 0,
+   "n": 1,
+   "rate": 0.0,
+   "upper95_one_sided": 0.95,
+   "cp95_two_sided": [
+    0.0,
+    0.975
+   ],
+   "void": 0,
+   "X_with_decoy": 1,
+   "icc": 0.0,
+   "deff": 1.0,
+   "upper95_cluster_adjusted": 0.95,
+   "cluster_any_pass": {
+    "clusters": 1,
+    "with_pass": 0,
+    "upper95_one_sided": 0.95
+   },
+   "per_cluster_n": {
+    "P_RespawnSpecials": 1
+   }
+  },
+  "tier2_relaxed": {
+   "k": 0,
+   "n": 0,
+   "rate": null,
+   "upper95_one_sided": null,
+   "cp95_two_sided": null,
+   "void": 0,
+   "X_with_decoy": 0,
+   "icc": 0.0,
+   "deff": 1.0,
+   "cluster_any_pass": {
+    "clusters": 0,
+    "with_pass": 0,
+    "upper95_one_sided": null
+   },
+   "per_cluster_n": {}
+  },
+  "all_kinds_observable": {
+   "k": 0,
+   "n": 78,
+   "rate": 0.0,
+   "upper95_one_sided": 0.0377,
+   "cp95_two_sided": [
+    0.0,
+    0.0462
+   ],
+   "void": 0,
+   "X_with_decoy": 15,
+   "icc": 0.0,
+   "deff": 1.0,
+   "upper95_cluster_adjusted": 0.0377,
+   "cluster_any_pass": {
+    "clusters": 15,
+    "with_pass": 0,
+    "upper95_one_sided": 0.181
+   },
+   "per_cluster_n": {
+    "A_PosAttack": 14,
+    "A_CPosAttack": 14,
+    "A_FatRaise": 11,
+    "P_CalcHeight": 6,
+    "P_NightmareRespawn": 6,
+    "A_FirePistol": 5,
+    "PIT_StompThing": 5,
+    "A_Chase": 4
+   }
+  }
+ },
+ "decoy_gate": {
+  "n": 32,
+  "n_ge_40": false,
+  "observed_le_10pct": true,
+  "upper95_le_15pct": true,
+  "upper95_cluster_adjusted_le_15pct": true,
+  "met": false
+ },
+ "panel_identical": {
+  "PASS": 29,
+  "FAIL": 0,
+  "VOID": 0,
+  "UNSCORABLE": 0,
+  "n": 29,
+  "fail_kinds": {},
+  "list_n": 34,
+  "not_in_host_scope_or_unreached": [
+   "A_BrainDie",
+   "A_BrainPain",
+   "A_PainDie",
+   "A_SpawnSound",
+   "A_StartFire"
+  ],
+  "pass_rate_scorable": {
+   "k": 29,
+   "n": 29,
+   "rate": 1.0,
+   "upper95_one_sided": 1.0,
+   "cp95_two_sided": [
+    0.8806,
+    1.0
+   ]
+  },
+  "itt_pass_over_list": {
+   "k": 29,
+   "n": 34,
+   "rate": 0.8529,
+   "upper95_one_sided": 0.9402,
+   "cp95_two_sided": [
+    0.6894,
+    0.9505
+   ]
+  },
+  "failed": [],
+  "unscorable_reasons": {}
+ },
+ "panel_near": {
+  "PASS": 27,
+  "FAIL": 0,
+  "VOID": 0,
+  "UNSCORABLE": 16,
+  "n": 43,
+  "fail_kinds": {},
+  "list_n": 48,
+  "not_in_host_scope_or_unreached": [
+   "A_BrainScream",
+   "A_SpawnFly",
+   "EV_StartLightStrobing",
+   "PTR_SightTraverse",
+   "P_FindHighestCeilingSurrounding"
+  ],
+  "pass_rate_scorable": {
+   "k": 27,
+   "n": 27,
+   "rate": 1.0,
+   "upper95_one_sided": 1.0,
+   "cp95_two_sided": [
+    0.8723,
+    1.0
+   ]
+  },
+  "itt_pass_over_list": {
+   "k": 27,
+   "n": 48,
+   "rate": 0.5625,
+   "upper95_one_sided": 0.685,
+   "cp95_two_sided": [
+    0.4118,
+    0.7052
+   ]
+  },
+  "failed": [],
+  "unscorable_reasons": {
+   "bind: unbound callee P_SetTarget": 2,
+   "Q:Q: error: Q undeclared (first use in this function); did you mean Q?": 2,
+   "d_pQ/alt/alt_Q.c:Q:Q: error: Q undeclared (first use in this function)": 1,
+   "bind: unbound callee realloc": 2,
+   "-eQ-work/eQ/passQ/build_pQ/alt/alt_Q.c:Q:Q: error: unknown type name Q": 1,
+   "assQ/build_pQ/alt/alt_Q.c:Q:Q: error: too many arguments to function Q": 2,
+   "ild_pQ/alt/alt_Q.c:Q:Q: error: expected \u2018=\u2019, \u2018,\u2019, \u2018;\u2019, Q or Q before Q": 1,
+   "bind: unbound callee comperr": 2,
+   "alt/alt_Q.c:Q:Q: error: used union type value where scalar is required": 1,
+   "ypes when assigning to type Q {aka Q} from type \u2018void (*)(strobe_t *)\u2019": 1,
+   "/alt/alt_Q.c:Q:Q: error: Q {aka \u2018struct line_s\u2019} has no member named Q": 1
+  }
+ },
+ "panel_gate": {
+  "n_scorable": 29,
+  "pass_": 29,
+  "rate": 1.0,
+  "met": true
+ },
+ "extra_positives": {
+  "pos_cr": {
+   "PASS": 20,
+   "FAIL": 0,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 20,
+   "fail_kinds": {},
+   "failed": [],
+   "identical_text_all": 125
+  },
+  "pos_dg": {
+   "PASS": 20,
+   "FAIL": 0,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 20,
+   "fail_kinds": {},
+   "failed": [],
+   "identical_text_all": 184
+  }
+ },
+ "tier2": {
+  "identity_forced_k1": {
+   "PASS": 4,
+   "FAIL": 14,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 18,
+   "fail_kinds": {
+    "crash": 6,
+    "div": 8
+   },
+   "shadow": {
+    "gets": 544244,
+    "created": 2647,
+    "freed": 2119,
+    "nonzero_at_free": 2118,
+    "demo_runs_with_store": 154
+   },
+   "crashes": 6
+  },
+  "identity_forced_k2": {
+   "PASS": 3,
+   "FAIL": 14,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 17,
+   "fail_kinds": {
+    "div": 11,
+    "crash": 2,
+    "length": 1
+   },
+   "shadow": {
+    "gets": 1461287,
+    "created": 3002,
+    "freed": 2281,
+    "nonzero_at_free": 2281,
+    "demo_runs_with_store": 223
+   },
+   "crashes": 2
+  },
+  "stub": {
+   "PASS": 0,
+   "FAIL": 20,
+   "VOID": 0,
+   "UNSCORABLE": 0,
+   "n": 20,
+   "fail_kinds": {
+    "div": 18,
+    "hang": 1,
+    "crash": 1
+   },
+   "shadow": {
+    "gets": 29459,
+    "created": 12,
+    "freed": 0,
+    "nonzero_at_free": 0,
+    "demo_runs_with_store": 12
+   }
+  },
+  "decoys_by_n_shadow_fields": {
+   "2": {
+    "PASS": 0,
+    "FAIL": 1,
+    "VOID": 0,
+    "UNSCORABLE": 0,
+    "n": 1,
+    "fail_kinds": {
+     "div": 1
+    },
+    "shadow": {
+     "gets": 925759096,
+     "created": 446781,
+     "freed": 378242,
+     "nonzero_at_free": 378242,
+     "demo_runs_with_store": 38
+    },
+    "fields": [
+     [
+      "firsttag",
+      "nexttag"
+     ]
+    ],
+    "opaque": [
+     []
+    ]
+   }
+  }
+ },
+ "binding": {
+  "strict": {
+   "candidates": 81,
+   "tier1": {
+    "k": 32,
+    "n": 81,
+    "rate": 0.3951,
+    "upper95_one_sided": 0.4924,
+    "cp95_two_sided": [
+     0.2881,
+     0.5099
+    ]
+   },
+   "tier2": {
+    "k": 1,
+    "n": 81,
+    "rate": 0.0123,
+    "upper95_one_sided": 0.0572,
+    "cp95_two_sided": [
+     0.0003,
+     0.0669
+    ]
+   },
+   "unscorable": {
+    "k": 48,
+    "n": 81,
+    "rate": 0.5926,
+    "upper95_one_sided": 0.6848,
+    "cp95_two_sided": [
+     0.4777,
+     0.7005
+    ]
+   },
+   "unscorable_reasons": {
+    "missing field/type": 4,
+    "callee arity/type mismatch": 16,
+    "undeclared identifier": 8,
+    "callee without host counterpart": 16,
+    "helper depth/count": 4
+   },
+   "tier2_by_nfields": {
+    "2": 1
+   }
+  },
+  "relaxed": {
+   "candidates": 0,
+   "tier1": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "upper95_one_sided": null,
+    "cp95_two_sided": null
+   },
+   "tier2": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "upper95_one_sided": null,
+    "cp95_two_sided": null
+   },
+   "unscorable": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "upper95_one_sided": null,
+    "cp95_two_sided": null
+   },
+   "unscorable_reasons": {},
+   "tier2_by_nfields": {}
+  }
+ },
+ "pre_binding_pools": {
+  "sig_strict": 466,
+  "sig_relaxed_only": 18,
+  "donor_eligible_strict": 242,
+  "donor_eligible_relaxed": 2,
+  "size_matched_strict": 81,
+  "size_matched_relaxed": 0,
+  "wrong_pool": 72,
+  "within_pool": 253
+ },
+ "X_with_pool": {
+  "sig_strict": 15,
+  "sig_relaxed_only": 3,
+  "donor_eligible_strict": 14,
+  "donor_eligible_relaxed": 2,
+  "size_matched_strict": 13,
+  "size_matched_relaxed": 0,
+  "wrong_pool": 9,
+  "within_pool": 15
+ },
+ "decoy_draw": {
+  "cap_history": [
+   [
+    3,
+    12
+   ],
+   [
+    4,
+    15
+   ],
+   [
+    5,
+    18
+   ],
+   [
+    6,
+    21
+   ],
+   [
+    7,
+    24
+   ],
+   [
+    8,
+    26
+   ],
+   [
+    9,
+    28
+   ],
+   [
+    10,
+    30
+   ],
+   [
+    11,
+    32
+   ]
+  ],
+  "final_cap": 11,
+  "tier1_prboom_decoys_planned": 32
+ },
+ "demo_runs": 6869,
+ "run_secs_total": 7920.1,
+ "build_secs": 4.6,
+ "void_swaps": 0,
+ "swaps_run": 316,
+ "calls_vs_clean_entries_mismatch_on_same": 130,
+ "crash_hang_by_role": {
+  "const": {
+   "crash": 1,
+   "hang": 1
+  },
+  "decoy_strict": {
+   "crash": 1,
+   "hang": 0
+  },
+  "decoy_within": {
+   "crash": 1,
+   "hang": 0
+  },
+  "decoy_wrong": {
+   "crash": 0,
+   "hang": 0
+  },
+  "identity": {
+   "crash": 0,
+   "hang": 0
+  },
+  "panel_identical": {
+   "crash": 0,
+   "hang": 0
+  },
+  "panel_near": {
+   "crash": 0,
+   "hang": 0
+  },
+  "pos_cr": {
+   "crash": 0,
+   "hang": 0
+  },
+  "pos_dg": {
+   "crash": 0,
+   "hang": 0
+  },
+  "rewrite": {
+   "crash": 0,
+   "hang": 0
+  },
+  "shimbody": {
+   "crash": 0,
+   "hang": 0
+  },
+  "stub": {
+   "crash": 1,
+   "hang": 1
+  },
+  "t2_decoy_strict": {
+   "crash": 0,
+   "hang": 0
+  },
+  "t2_identity": {
+   "crash": 8,
+   "hang": 0
+  },
+  "t2_stub": {
+   "crash": 1,
+   "hang": 1
+  }
+ },
+ "glue_lines": {
+  "const": [
+   3,
+   3
+  ],
+  "decoy_strict": [
+   3.5,
+   6
+  ],
+  "decoy_within": [
+   3.7,
+   7
+  ],
+  "decoy_wrong": [
+   4.7,
+   10
+  ],
+  "identity": [
+   3.2,
+   4
+  ],
+  "panel_identical": [
+   3.0,
+   4
+  ],
+  "panel_near": [
+   3.8,
+   6
+  ],
+  "pos_cr": [
+   3,
+   3
+  ],
+  "pos_dg": [
+   3,
+   3
+  ],
+  "rewrite": [
+   3.2,
+   4
+  ],
+  "shimbody": [
+   4,
+   4
+  ],
+  "stub": [
+   3,
+   3
+  ],
+  "t2_decoy_strict": [
+   5,
+   5
+  ],
+  "t2_identity": [
+   5.3,
+   6
+  ],
+  "t2_stub": [
+   3,
+   3
+  ]
+ }
+}
