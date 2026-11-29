@@ -1,0 +1,47 @@
+Prioritised review of [E20_SWAP_TEST.md](file:///srv/storage_16tb/projects/doom-dna-worktrees/e13-demo-pilot/preregistration/E20_SWAP_TEST.md) (read-only; no outcomes read).
+
+### P0 — Blocking methodological and validity defects
+
+1. **UNSCORABLE asymmetry, callee-binding circularity, and unblinded glue.**
+   Dropping pair-level `UNSCORABLE` swaps from the denominator inflates precision for channels that propose signature-incompatible or hard-to-glue wrong functions, while decoys are pre-filtered to be signature-compatible. Worse, resolving donor callees inside a shim either reuses names (penalising renamed twins) or relies on human twin knowledge (circular), and writing per-pair shims unblinded risks differential effort across channels.
+   *Change:* Freeze a **single donor-level shim header** per donor during feasibility (no bespoke semantic edits per pair), blind any per-pair wrapper generation to proposing channel/decoy status, and fix a mechanical callee-binding rule (exact/prefix-stripped host match or compiling donor helpers verbatim). Separate **host-level** `UNSCORABLE` (identity swap fails; drop `X`) from **pair-level** `UNSCORABLE`; report pair-level `UNSCORABLE` per channel and require S1 to hold under an intent-to-treat sensitivity treating pair-level `UNSCORABLE` as `FAIL`.
+
+2. **Host universe drops E15 "hot" functions; `d(X)` is noisy and leaks into channel D.**
+   Inheriting "the 140 E15-usable functions" excludes E15's **hot** class (core physics/thinkers with kill rate `>= 0.9` on `>= 90%` of demos)—precisely the highest-power functions for a swap test—while `d(X) >= 0.30` (lesions killed on `>= 1` demo) admits noisy small-lesion denominators and double-dips the E15 lesion data used by channel D (favouring D on high-signal functions).
+   *Change:* Expand the host universe to all non-inert reached functions (including hot functions; restrict only D-based S2/S4 rows to E15-usable). Require `>= 4` executed lesions per `X` (as in E15) and add a **no-op/stub negative control** (empty/return-0 body) per `X`: require the stub to `FAIL` as the primary observability gate, using `d(X)` only for stratification.
+
+3. **S1 underspecified, under-clustered, and too weak a confirmatory bar.**
+   S1 does not state whether it runs on `prboom-plus` alone, pools all three donors, or runs per donor (multiplicity); does not define the paired estimator across 1 strong-tier pick vs 2 decoys; clusters by host function rather than **source file** (ignoring shared-file shim/reach correlation, unlike [E19_TWIN_ASSEMBLY.md](file:///srv/storage_16tb/projects/doom-dna-worktrees/e13-demo-pilot/preregistration/E19_TWIN_ASSEMBLY.md)); and tests only against random decoys (a 0.30 lift over 15% decoys passes at 45% precision).
+   *Change:* Fix one primary donor (`prboom-plus`, or pre-specified Holm family across donors), define paired difference per `X` as `I(strong_pass) - mean(I(decoy_pass))`, specify one- vs two-sided 95% CI, cluster-bootstrap by **source file** (minimum 10 files and 30 `X`), verify `N >= 30` from manifests *before* freeze, and report non-identical-text (`< 0.90` token similarity) and name-disagree strata alongside S1.
+
+4. **Train/test leakage and collider bias in S4.**
+   Per [E17_DIVERGENT_PORT_SCREENS.md](file:///srv/storage_16tb/projects/doom-dna-worktrees/e13-demo-pilot/preregistration/E17_DIVERGENT_PORT_SCREENS.md), `sfs_frozen.json` was fitted on `prboom-plus` pairs, making SFS AUC on `prboom-plus` in-sample leakage. Computing AUC on the union of channels' top-1 picks plus decoys also induces severe ascertainment/collider bias.
+   *Change:* Evaluate SFS AUC strictly out-of-sample (exclude `prboom-plus` or label it in-sample), and restrict S4 AUCs to an unselected candidate frame (all E12 pairs within tier, or inverse-probability-weighted / exhaustive S3 pairs).
+
+5. **Build-switch bypass, C translation-unit hazards, and digest mismatch.**
+   Inlining or function-pointer tables (`states[]` action pointers) can bypass `X_swap_k` while the switch-off check still passes, causing silent 100% `PASS`es. Compiling `X_swap_k` inside host `.c` files risks `static` symbol collisions and macro pollution. Also, [E15_ROLE_SCREEN.md](file:///srv/storage_16tb/projects/doom-dna-worktrees/e13-demo-pilot/preregistration/E15_ROLE_SCREEN.md) A3 verified `prboom-plus` conformance **excluding** the RNG index, whereas E20 demands exact RNG-index equality.
+   *Change:* Isolate `X_swap_k` in separate translation units (explicit `extern` host state), mark switched entry points `noinline`, assert a **runtime call counter** proving `X_swap_k` executed on every reaching demo, and align digest columns (including dead-angle and RNG handling) with the donor conformance check before feasibility.
+
+### P1 — Major control, lineage, and recall defects
+
+6. **Contradictory/permissive S5 gates and weak glue controls.**
+   Requiring 100% identity-swap pass contradicts dropping `X` when its identity swap fails; a `<= 20%` decoy pass rate tolerates an unacceptably high false-positive rate; `doomgeneric` positive controls do not validate `prboom-plus`/`crispy-doom`/Boom shims; and host identity swaps do not detect donor-shim false negatives.
+   *Change:* Set identity-swap gate to `>= 95%` of *attempted* `X` (still dropping failed `X`), tighten decoy pass gate to `<= 5%` (`<= 10%` in low-`d(X)`), exclude method-proposed/name-agree partners from decoy draws explicitly, and make **identical-text pairs from each donor** the per-donor positive control (`>= 95%`).
+
+7. **Shared C-fork lineage, missing donor channels, and non-conformant demos.**
+   `crispy-doom` forks `chocolate-doom` directly, and excluding only verbatim-identical text leaves `>= 0.90` token-similar copies (48 in `prboom-plus` alone). Moreover, `crispy-doom` and `woof`/`dsda-doom` lack E15 lesion screens and E19 call counts, and up to 10% of demos may diverge in clean donor replay.
+   *Change:* Stratify (or exclude from primary S1) near-identical text (`>= 0.90` normalised token similarity), separate near-clone (`crispy-doom`) from Boom-diverged donors, state which channels exist per donor (never pooling missing-channel donors), and intersect reaching demos with donor-conformant demos (reporting non-conformant demo outcomes separately).
+
+8. **S3 recall design is hand-picked, underpowered, and signature-truncated.**
+   Hand-choosing 10 functions risks selection bias (authors know E15–E19), `n = 10` gives ~40pp CIs, and signature-compatibility excludes refactored twins while risking false-positive passers.
+   *Change:* Replace hand-picking with a **seed-frozen stratified random sample** (`>= 15–20` functions if feasible), label recall as *within signature-compatible passers*, and audit every unfound passer manually.
+
+### P2 — Governance and case study
+
+9. **Feasibility contamination, missing uninterpretable outcomes, and stopping rules.**
+   Tuning shims/rules on the 20 feasibility functions leaks if they re-enter S1. E20 also lacks uninterpretable-outcome criteria, a deterministic `woof` vs `dsda-doom` tie-break (and failure fallback), and a mid-run crash/hang abort rule.
+   *Change:* Exclude the 20 feasibility functions from confirmatory S1 (or freeze donor shims strictly and report S1 with/without them); pre-declare uninterpretable outcomes (e.g., pair-level `UNSCORABLE > 25%` or `> 15pp` strong-vs-decoy gap, `< 30` clusters, `> 50%` near-identical passers, S5 failure); fix the Boom tie-break and hang-retry/abort rules.
+
+10. **Repair case study R (`puredoom` host) is uncontrolled.**
+    Swapping known weapon suspects into a different host is an `N = 1` debugging demo vulnerable to host-shim bugs.
+    *Change:* Freeze the candidate weapon list before running, add a `puredoom` identity-swap control (must preserve the desync) and non-weapon decoy swaps, and keep R strictly descriptive.
