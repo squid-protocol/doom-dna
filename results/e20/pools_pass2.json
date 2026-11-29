@@ -1,0 +1,658 @@
+{
+"candidates": [
+{
+"X": "P_RemoveActivePlat",
+"sig": "strict",
+"Y": "P_AddActivePlat",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900001.c:76:3: error: unknown type name \u2018platlist_t\u2019; did you mean \u2018plat_t\u2019?",
+"reason2": "bind: tier2: field list has 2 different declarations"
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_BruisAttack",
+"tier": 1,
+"glue": 4,
+"reason": null
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_CPosAttack",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900003.c:464:11: error: too many arguments to function \u2018P_AimLineAttack\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_CPosRefire",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900004.c:480:6: error: too many arguments to function \u2018P_AimLineAttack\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_FaceTarget",
+"tier": 1,
+"glue": 4,
+"reason": null
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_FatAttack1",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_FatAttack2",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_Fire",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_HeadAttack",
+"tier": 1,
+"glue": 4,
+"reason": null
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_PlayerScream",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_SPosAttack",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900014.c:464:11: error: too many arguments to function \u2018P_AimLineAttack\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_SargAttack",
+"tier": null,
+"reason": "pile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900015.c:460:30: error: \u2018doom_12_compatibility\u2019 undeclared (first use in this function); did you mean \u2018doom_1666_compatibility\u2019?",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_Scream",
+"tier": 1,
+"glue": 4,
+"reason": null
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_SkelMissile",
+"tier": null,
+"reason": "bind: unbound callee P_SetTarget",
+"reason2": "bind: unbound callee P_SetTarget"
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_SkullAttack",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_SpidRefire",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900021.c:477:6: error: too many arguments to function \u2018P_AimLineAttack\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_TroopAttack",
+"tier": 1,
+"glue": 4,
+"reason": null
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "A_VileTarget",
+"tier": null,
+"reason": "bind: unbound callee P_SetTarget",
+"reason2": "bind: unbound callee P_SetTarget"
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "P_BulletSlope",
+"tier": null,
+"reason": "bind: unbound callee comperr",
+"reason2": "bind: unbound callee comperr"
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "P_CheckMissileSpawn",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900027.c:475:8: error: too many arguments to function \u2018P_TryMove\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_PosAttack",
+"sig": "strict",
+"Y": "P_ExplodeMissile",
+"tier": 1,
+"glue": 4,
+"reason": null
+},
+{
+"X": "A_FatRaise",
+"sig": "strict",
+"Y": "A_BabyMetal",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_FatRaise",
+"sig": "strict",
+"Y": "A_Explode",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_FatRaise",
+"sig": "strict",
+"Y": "A_Fall",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_FatRaise",
+"sig": "strict",
+"Y": "A_Metal",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_FatRaise",
+"sig": "strict",
+"Y": "A_Pain",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_FatRaise",
+"sig": "strict",
+"Y": "A_VileStart",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_FatRaise",
+"sig": "strict",
+"Y": "A_XScream",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_FirePistol",
+"sig": "strict",
+"Y": "A_FireShotgun",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900039.c:369:10: error: \u2018compatibility\u2019 undeclared (first use in this function); did you mean \u2018mbf_compatibility\u2019?",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_FirePistol",
+"sig": "strict",
+"Y": "A_Raise",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_FirePistol",
+"sig": "strict",
+"Y": "A_ReFire",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "P_SpawnGlowingLight",
+"sig": "strict",
+"Y": "P_SpawnFireFlicker",
+"tier": null,
+"reason": "e: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900042.c:148:29: error: incompatible types when assigning to type \u2018think_t\u2019 {aka \u2018actionf_t\u2019} from type \u2018void (*)(fireflicker_t *)\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "P_SpawnGlowingLight",
+"sig": "strict",
+"Y": "P_SpawnLightFlash",
+"tier": null,
+"reason": "le: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900043.c:147:29: error: incompatible types when assigning to type \u2018think_t\u2019 {aka \u2018actionf_t\u2019} from type \u2018void (*)(lightflash_t *)\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "PIT_StompThing",
+"sig": "strict",
+"Y": "PIT_RadiusAttack",
+"tier": 1,
+"glue": 6,
+"reason": null
+},
+{
+"X": "PIT_StompThing",
+"sig": "strict",
+"Y": "P_CheckMeleeRange",
+"tier": null,
+"reason": "pile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900046.c:383:30: error: \u2018doom_12_compatibility\u2019 undeclared (first use in this function); did you mean \u2018doom_1666_compatibility\u2019?",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "PIT_StompThing",
+"sig": "strict",
+"Y": "P_HitFriend",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900047.c:379:6: error: too many arguments to function \u2018P_AimLineAttack\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "PIT_StompThing",
+"sig": "strict",
+"Y": "P_ThingHeightClip",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900048.c:390:8: error: \u2018mobj_t\u2019 {aka \u2018struct mobj_s\u2019} has no member named \u2018dropoffz\u2019",
+"reason2": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/e20_shim_pb.h:6:18: error: conflicting types for \u2018boolean\u2019; have \u2018_Bool\u2019"
+},
+{
+"X": "P_SpawnFireFlicker",
+"sig": "strict",
+"Y": "P_SpawnGlowingLight",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900050.c:147:25: error: incompatible types when assigning to type \u2018think_t\u2019 {aka \u2018actionf_t\u2019} from type \u2018void (*)(glow_t *)\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "P_SpawnFireFlicker",
+"sig": "strict",
+"Y": "P_SpawnLightFlash",
+"tier": null,
+"reason": "le: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900052.c:147:29: error: incompatible types when assigning to type \u2018think_t\u2019 {aka \u2018actionf_t\u2019} from type \u2018void (*)(lightflash_t *)\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_BruisAttack",
+"tier": 1,
+"glue": 4,
+"reason": null
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_CPosRefire",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900056.c:480:6: error: too many arguments to function \u2018P_AimLineAttack\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_FaceTarget",
+"tier": 1,
+"glue": 4,
+"reason": null
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_FatAttack1",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_FatAttack2",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_Fire",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_HeadAttack",
+"tier": 1,
+"glue": 4,
+"reason": null
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_PlayerScream",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_PosAttack",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900067.c:463:11: error: too many arguments to function \u2018P_AimLineAttack\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_SPosAttack",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900068.c:464:11: error: too many arguments to function \u2018P_AimLineAttack\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_SargAttack",
+"tier": null,
+"reason": "pile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900069.c:460:30: error: \u2018doom_12_compatibility\u2019 undeclared (first use in this function); did you mean \u2018doom_1666_compatibility\u2019?",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_Scream",
+"tier": 1,
+"glue": 4,
+"reason": null
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_SkelMissile",
+"tier": null,
+"reason": "bind: unbound callee P_SetTarget",
+"reason2": "bind: unbound callee P_SetTarget"
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_SkullAttack",
+"tier": 1,
+"glue": 3,
+"reason": null
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_SpidRefire",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900075.c:477:6: error: too many arguments to function \u2018P_AimLineAttack\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_TroopAttack",
+"tier": 1,
+"glue": 4,
+"reason": null
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "A_VileTarget",
+"tier": null,
+"reason": "bind: unbound callee P_SetTarget",
+"reason2": "bind: unbound callee P_SetTarget"
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "P_BulletSlope",
+"tier": null,
+"reason": "bind: unbound callee comperr",
+"reason2": "bind: unbound callee comperr"
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "P_CheckMissileSpawn",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900083.c:475:8: error: too many arguments to function \u2018P_TryMove\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_CPosAttack",
+"sig": "strict",
+"Y": "P_ExplodeMissile",
+"tier": 1,
+"glue": 4,
+"reason": null
+},
+{
+"X": "P_CalcHeight",
+"sig": "strict",
+"Y": "P_DeathThink",
+"tier": null,
+"reason": "bind: unbound callee R_SmoothPlaying_Reset",
+"reason2": "bind: unbound callee R_SmoothPlaying_Reset"
+},
+{
+"X": "P_CalcHeight",
+"sig": "strict",
+"Y": "P_MovePlayer",
+"tier": null,
+"reason": "bind: unbound callee R_SmoothPlaying_Add",
+"reason2": "bind: unbound callee R_SmoothPlaying_Add"
+},
+{
+"X": "P_NightmareRespawn",
+"sig": "strict",
+"Y": "A_Look",
+"tier": null,
+"reason": "bind: helper depth > 3",
+"reason2": "bind: helper depth > 3"
+},
+{
+"X": "P_NightmareRespawn",
+"sig": "strict",
+"Y": "A_Tracer",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900092.c:238:16: error: \u2018basetic\u2019 undeclared (first use in this function); did you mean \u2018gametic\u2019?",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "P_NightmareRespawn",
+"sig": "strict",
+"Y": "P_BulletSlope",
+"tier": null,
+"reason": "bind: unbound callee comperr",
+"reason2": "bind: unbound callee comperr"
+},
+{
+"X": "P_NightmareRespawn",
+"sig": "strict",
+"Y": "P_RemoveMobj",
+"tier": null,
+"reason": "bind: unbound callee Z_BFree",
+"reason2": "bind: unbound callee Z_BFree"
+},
+{
+"X": "P_NightmareRespawn",
+"sig": "strict",
+"Y": "P_SetThingPosition",
+"tier": null,
+"reason": "bind: helper depth > 3",
+"reason2": "bind: helper depth > 3"
+},
+{
+"X": "P_NightmareRespawn",
+"sig": "strict",
+"Y": "P_UnsetThingPosition",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900100.c:243:7: error: \u2018sector_list\u2019 undeclared (first use in this function); did you mean \u2018sector_t\u2019?",
+"reason2": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900123.c:246:7: error: \u2018sector_list\u2019 undeclared (first use in this function); did you mean \u2018sector_t\u2019?"
+},
+{
+"X": "P_TouchSpecialThing",
+"sig": "strict",
+"Y": "P_KillMobj",
+"tier": null,
+"reason": "bind: unbound callee P_UpdateThinker",
+"reason2": "bind: unbound callee P_UpdateThinker"
+},
+{
+"X": "P_RespawnSpecials",
+"sig": "strict",
+"Y": "P_InitPicAnims",
+"tier": null,
+"reason": "bind: unbound callee LittleLong",
+"reason2": "bind: unbound callee LittleLong"
+},
+{
+"X": "P_RespawnSpecials",
+"sig": "strict",
+"Y": "P_InitSwitchList",
+"tier": null,
+"reason": "bind: unbound callee LittleShort",
+"reason2": "bind: unbound callee LittleShort"
+},
+{
+"X": "P_RespawnSpecials",
+"sig": "strict",
+"Y": "P_InitTagLists",
+"tier": 2,
+"nfields": 2,
+"fields": [
+"firsttag",
+"nexttag"
+],
+"opaque": [],
+"glue": 5,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900107.c:219:15: error: \u2018sector_t\u2019 has no member named \u2018firsttag\u2019"
+},
+{
+"X": "P_RespawnSpecials",
+"sig": "strict",
+"Y": "P_SpawnBrainTargets",
+"tier": null,
+"reason": "bind: unbound callee realloc",
+"reason2": "bind: unbound callee realloc"
+},
+{
+"X": "P_RespawnSpecials",
+"sig": "strict",
+"Y": "P_UpdateSpecials",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900110.c:213:8: error: unknown type name \u2018anim_t\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_Chase",
+"sig": "strict",
+"Y": "A_Look",
+"tier": null,
+"reason": "bind: helper depth > 3",
+"reason2": "bind: helper depth > 3"
+},
+{
+"X": "A_Chase",
+"sig": "strict",
+"Y": "A_Tracer",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900113.c:478:16: error: \u2018basetic\u2019 undeclared (first use in this function); did you mean \u2018gametic\u2019?",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_Chase",
+"sig": "strict",
+"Y": "A_VileChase",
+"tier": null,
+"reason": "bind: unbound callee comperr",
+"reason2": "bind: unbound callee comperr"
+},
+{
+"X": "A_Chase",
+"sig": "strict",
+"Y": "P_NightmareRespawn",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900116.c:522:5: error: \u2018mobj_t\u2019 {aka \u2018struct mobj_s\u2019} has no member named \u2018index\u2019",
+"reason2": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900128.c:531:27: error: \u2018MF_RESSURECTED\u2019 undeclared (first use in this function)"
+},
+{
+"X": "A_Chase",
+"sig": "strict",
+"Y": "P_RemoveMobj",
+"tier": null,
+"reason": "bind: unbound callee Z_BFree",
+"reason2": "bind: unbound callee Z_BFree"
+},
+{
+"X": "A_Chase",
+"sig": "strict",
+"Y": "P_SetThingPosition",
+"tier": null,
+"reason": "bind: helper depth > 3",
+"reason2": "bind: helper depth > 3"
+},
+{
+"X": "A_Chase",
+"sig": "strict",
+"Y": "P_SlideMove",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900122.c:515:10: error: too many arguments to function \u2018P_TryMove\u2019",
+"reason2": "bind: tier2: no field to shadow"
+},
+{
+"X": "A_Chase",
+"sig": "strict",
+"Y": "P_UnsetThingPosition",
+"tier": null,
+"reason": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900126.c:484:7: error: \u2018sector_list\u2019 undeclared (first use in this function); did you mean \u2018sector_t\u2019?",
+"reason2": "compile: /srv/storage_16tb/projects/doom-e7-work/e20/plan_scratch2/alt/alt_900130.c:487:7: error: \u2018sector_list\u2019 undeclared (first use in this function); did you mean \u2018sector_t\u2019?"
+}
+]
+}

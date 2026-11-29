@@ -1,0 +1,5267 @@
+{
+ "switched": [
+  "T_LightFlash",
+  "P_RemoveActivePlat",
+  "P_FindSectorFromLineTag",
+  "A_PosAttack",
+  "A_FatRaise",
+  "A_FirePistol",
+  "P_SpawnGlowingLight",
+  "PIT_StompThing",
+  "P_GivePower",
+  "P_SpawnFireFlicker",
+  "T_MoveFloor",
+  "A_CPosAttack",
+  "P_DivlineSide",
+  "EV_DoDoor",
+  "P_SpawnMobj",
+  "P_CalcHeight",
+  "P_NightmareRespawn",
+  "P_TouchSpecialThing",
+  "P_RespawnSpecials",
+  "A_Chase",
+  "A_BabyMetal",
+  "A_BspiAttack",
+  "A_CloseShotgun2",
+  "A_CyberAttack",
+  "A_Explode",
+  "A_Fall",
+  "A_FireCrackle",
+  "A_Hoof",
+  "A_LoadShotgun2",
+  "A_Metal",
+  "A_OpenShotgun2",
+  "A_Pain",
+  "A_PainAttack",
+  "A_SkelWhoosh",
+  "A_SkullAttack",
+  "A_VileAttack",
+  "A_VileStart",
+  "A_XScream",
+  "P_DropWeapon",
+  "P_FindLowestFloorSurrounding",
+  "P_FindMinSurroundingLight",
+  "P_LineAttack",
+  "P_SetupPsprites",
+  "P_SubstNullMobj",
+  "T_Glow",
+  "T_StrobeFlash",
+  "getSector",
+  "getSide",
+  "A_BruisAttack",
+  "A_FatAttack1",
+  "A_FatAttack2",
+  "A_FatAttack3",
+  "A_Fire",
+  "A_HeadAttack",
+  "A_Lower",
+  "A_Raise",
+  "A_ReFire",
+  "A_Scream",
+  "A_SkelFist",
+  "A_SkelMissile",
+  "A_Tracer",
+  "A_TroopAttack",
+  "A_WeaponReady",
+  "EV_DoLockedDoor",
+  "PIT_AddLineIntercepts",
+  "PIT_AddThingIntercepts",
+  "PIT_RadiusAttack",
+  "PTR_AimTraverse",
+  "PTR_ShootTraverse",
+  "PTR_SlideTraverse",
+  "P_AproxDistance",
+  "P_ChangeSector",
+  "P_CheckMissileSpawn",
+  "P_CheckPosition",
+  "P_ExplodeMissile",
+  "P_FindHighestFloorSurrounding",
+  "P_FindLowestCeilingSurrounding",
+  "P_FireWeapon",
+  "P_GiveAmmo",
+  "P_GiveArmor",
+  "P_GiveBody",
+  "P_GiveCard",
+  "P_MakeDivline",
+  "P_RadiusAttack",
+  "P_SetPsprite",
+  "P_SpawnMissile",
+  "P_SpawnPuff",
+  "P_SpawnStrobeFlash",
+  "P_StartButton",
+  "T_FireFlicker",
+  "A_FaceTarget",
+  "A_SPosAttack",
+  "EV_DoPlat",
+  "P_BoxOnLineSide",
+  "P_CrossBSPNode",
+  "P_NewChaseDir",
+  "P_SetThingPosition",
+  "P_ShootSpecialLine",
+  "P_SlideMove",
+  "P_UnsetThingPosition",
+  "getNextSector",
+  "A_Light0",
+  "A_VileTarget",
+  "P_BringUpWeapon",
+  "P_DeathThink",
+  "P_Move",
+  "P_PointOnDivlineSide"
+ ],
+ "alts": [
+  {
+   "id": 1,
+   "X": "T_LightFlash",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "T_LightFlash",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   }
+  },
+  {
+   "id": 2,
+   "X": "T_LightFlash",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 3,
+   "X": "T_LightFlash",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 4,
+   "X": "T_LightFlash",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "T_LightFlash",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 5,
+   "X": "T_LightFlash",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "T_LightFlash",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "sector"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 6,
+   "X": "T_LightFlash",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "T_LightFlash",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "count",
+    "maxlight"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 7,
+   "X": "T_LightFlash",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 8,
+   "X": "P_RemoveActivePlat",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_RemoveActivePlat",
+   "donor": {
+    "tree": "host",
+    "stem": "p_plats"
+   }
+  },
+  {
+   "id": 9,
+   "X": "P_RemoveActivePlat",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 10,
+   "X": "P_RemoveActivePlat",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 11,
+   "X": "P_RemoveActivePlat",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "P_RemoveActivePlat",
+   "donor": {
+    "tree": "host",
+    "stem": "p_plats"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 12,
+   "X": "P_RemoveActivePlat",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_AddActivePlat",
+   "donor": {
+    "tree": "host",
+    "stem": "p_plats"
+   },
+   "tier": 1
+  },
+  {
+   "id": 13,
+   "X": "P_RemoveActivePlat",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "T_PlatRaise",
+   "donor": {
+    "tree": "host",
+    "stem": "p_plats"
+   },
+   "tier": 1
+  },
+  {
+   "id": 14,
+   "X": "P_RemoveActivePlat",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_RemoveActivePlat",
+   "donor": {
+    "tree": "host",
+    "stem": "p_plats"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "specialdata"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 15,
+   "X": "P_RemoveActivePlat",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_RemoveActivePlat",
+   "donor": {
+    "tree": "host",
+    "stem": "p_plats"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "specialdata",
+    "thinker"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 16,
+   "X": "P_RemoveActivePlat",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 17,
+   "X": "P_FindSectorFromLineTag",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_FindSectorFromLineTag",
+   "donor": {
+    "tree": "host",
+    "stem": "p_spec"
+   }
+  },
+  {
+   "id": 18,
+   "X": "P_FindSectorFromLineTag",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 19,
+   "X": "P_FindSectorFromLineTag",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 20,
+   "X": "P_FindSectorFromLineTag",
+   "kind": "const",
+   "role": "const",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 21,
+   "X": "P_FindSectorFromLineTag",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "P_FindSectorFromLineTag",
+   "donor": {
+    "tree": "host",
+    "stem": "p_spec"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 22,
+   "X": "P_FindSectorFromLineTag",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 23,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "A_PosAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 24,
+   "X": "A_PosAttack",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 25,
+   "X": "A_PosAttack",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 26,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "A_PosAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 27,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_Fire",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 28,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_FatAttack1",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 29,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_PlayerScream",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 30,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "P_ExplodeMissile",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_mobj"
+   },
+   "tier": 1
+  },
+  {
+   "id": 31,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_Scream",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 32,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_BruisAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 33,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_FatAttack2",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 34,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_TroopAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 35,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_SkullAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 36,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_HeadAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 37,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_FaceTarget",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 38,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_Metal",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 39,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_FatAttack2",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 40,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_FatAttack1",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 41,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "A_PosAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "target"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 42,
+   "X": "A_PosAttack",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "A_PosAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "angle",
+    "target"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 43,
+   "X": "A_PosAttack",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 44,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "A_FatRaise",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 45,
+   "X": "A_FatRaise",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 46,
+   "X": "A_FatRaise",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 47,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "A_FatRaise",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 48,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_Pain",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 49,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_Metal",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 50,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_XScream",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 51,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_BabyMetal",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 52,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_Explode",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 53,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_VileStart",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 54,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_Fall",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 55,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "P_ExplodeMissile",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_mobj"
+   },
+   "tier": 1
+  },
+  {
+   "id": 56,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_Scream",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 57,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_BspiAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 58,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_ZMovement",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   },
+   "tier": 1
+  },
+  {
+   "id": 59,
+   "X": "A_FatRaise",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 60,
+   "X": "A_FirePistol",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "A_FirePistol",
+   "donor": {
+    "tree": "host",
+    "stem": "p_pspr"
+   }
+  },
+  {
+   "id": 61,
+   "X": "A_FirePistol",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 62,
+   "X": "A_FirePistol",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 63,
+   "X": "A_FirePistol",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "A_FirePistol",
+   "donor": {
+    "tree": "host",
+    "stem": "p_pspr"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 64,
+   "X": "A_FirePistol",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_Raise",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 65,
+   "X": "A_FirePistol",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_ReFire",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 66,
+   "X": "A_FirePistol",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_Raise",
+   "donor": {
+    "tree": "host",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 67,
+   "X": "A_FirePistol",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_Light2",
+   "donor": {
+    "tree": "host",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 68,
+   "X": "A_FirePistol",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_ReFire",
+   "donor": {
+    "tree": "host",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 69,
+   "X": "A_FirePistol",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "A_FirePistol",
+   "donor": {
+    "tree": "host",
+    "stem": "p_pspr"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "mo"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 70,
+   "X": "A_FirePistol",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "A_FirePistol",
+   "donor": {
+    "tree": "host",
+    "stem": "p_pspr"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "flashstate",
+    "mo"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 71,
+   "X": "A_FirePistol",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 72,
+   "X": "P_SpawnGlowingLight",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_SpawnGlowingLight",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   }
+  },
+  {
+   "id": 73,
+   "X": "P_SpawnGlowingLight",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 74,
+   "X": "P_SpawnGlowingLight",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 75,
+   "X": "P_SpawnGlowingLight",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "P_SpawnGlowingLight",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 76,
+   "X": "P_SpawnGlowingLight",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_SpawnLightFlash",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   },
+   "tier": 1
+  },
+  {
+   "id": 77,
+   "X": "P_SpawnGlowingLight",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_SpawnFireFlicker",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   },
+   "tier": 1
+  },
+  {
+   "id": 78,
+   "X": "P_SpawnGlowingLight",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_SpawnGlowingLight",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "direction"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 79,
+   "X": "P_SpawnGlowingLight",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_SpawnGlowingLight",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "direction",
+    "thinker"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 80,
+   "X": "P_SpawnGlowingLight",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 81,
+   "X": "PIT_StompThing",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "PIT_StompThing",
+   "donor": {
+    "tree": "host",
+    "stem": "p_map"
+   }
+  },
+  {
+   "id": 82,
+   "X": "PIT_StompThing",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 83,
+   "X": "PIT_StompThing",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 84,
+   "X": "PIT_StompThing",
+   "kind": "const",
+   "role": "const",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 85,
+   "X": "PIT_StompThing",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "PIT_StompThing",
+   "donor": {
+    "tree": "host",
+    "stem": "p_map"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 86,
+   "X": "PIT_StompThing",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "PIT_RadiusAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 87,
+   "X": "PIT_StompThing",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "PIT_VileCheck",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 88,
+   "X": "PIT_StompThing",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_CheckMeleeRange",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 89,
+   "X": "PIT_StompThing",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_ThingHeightClip",
+   "donor": {
+    "tree": "host",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 90,
+   "X": "PIT_StompThing",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "PIT_AddThingIntercepts",
+   "donor": {
+    "tree": "host",
+    "stem": "p_maputl"
+   },
+   "tier": 1
+  },
+  {
+   "id": 91,
+   "X": "PIT_StompThing",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "PIT_StompThing",
+   "donor": {
+    "tree": "host",
+    "stem": "p_map"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "player"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 92,
+   "X": "PIT_StompThing",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 93,
+   "X": "P_GivePower",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_GivePower",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   }
+  },
+  {
+   "id": 94,
+   "X": "P_GivePower",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 95,
+   "X": "P_GivePower",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 96,
+   "X": "P_GivePower",
+   "kind": "const",
+   "role": "const",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 97,
+   "X": "P_GivePower",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "P_GivePower",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 98,
+   "X": "P_GivePower",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_GiveArmor",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   },
+   "tier": 1
+  },
+  {
+   "id": 99,
+   "X": "P_GivePower",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_GiveBody",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   },
+   "tier": 1
+  },
+  {
+   "id": 100,
+   "X": "P_GivePower",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_GivePower",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "mo"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 101,
+   "X": "P_GivePower",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_GivePower",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "mo",
+    "powers"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 102,
+   "X": "P_GivePower",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 103,
+   "X": "P_SpawnFireFlicker",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_SpawnFireFlicker",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   }
+  },
+  {
+   "id": 104,
+   "X": "P_SpawnFireFlicker",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 105,
+   "X": "P_SpawnFireFlicker",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 106,
+   "X": "P_SpawnFireFlicker",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "P_SpawnFireFlicker",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 107,
+   "X": "P_SpawnFireFlicker",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_SpawnLightFlash",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   },
+   "tier": 1
+  },
+  {
+   "id": 108,
+   "X": "P_SpawnFireFlicker",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_SpawnGlowingLight",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   },
+   "tier": 1
+  },
+  {
+   "id": 109,
+   "X": "P_SpawnFireFlicker",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_SpawnFireFlicker",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "acp1"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 110,
+   "X": "P_SpawnFireFlicker",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_SpawnFireFlicker",
+   "donor": {
+    "tree": "host",
+    "stem": "p_lights"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "acp1",
+    "count"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 111,
+   "X": "P_SpawnFireFlicker",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 112,
+   "X": "T_MoveFloor",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "T_MoveFloor",
+   "donor": {
+    "tree": "host",
+    "stem": "p_floor"
+   }
+  },
+  {
+   "id": 113,
+   "X": "T_MoveFloor",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 114,
+   "X": "T_MoveFloor",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 115,
+   "X": "T_MoveFloor",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "T_MoveFloor",
+   "donor": {
+    "tree": "host",
+    "stem": "p_floor"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 116,
+   "X": "T_MoveFloor",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "T_MoveFloor",
+   "donor": {
+    "tree": "host",
+    "stem": "p_floor"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "newspecial"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 117,
+   "X": "T_MoveFloor",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "T_MoveFloor",
+   "donor": {
+    "tree": "host",
+    "stem": "p_floor"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "special",
+    "thinker"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 118,
+   "X": "T_MoveFloor",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 119,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "A_CPosAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 120,
+   "X": "A_CPosAttack",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 121,
+   "X": "A_CPosAttack",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 122,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "A_CPosAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 123,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_PlayerScream",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 124,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_SkullAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 125,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_Fire",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 126,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_FatAttack2",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 127,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_FaceTarget",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 128,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_FatAttack1",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 129,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_TroopAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 130,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "P_ExplodeMissile",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_mobj"
+   },
+   "tier": 1
+  },
+  {
+   "id": 131,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_HeadAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 132,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_Scream",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 133,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_strict",
+   "Y": "A_BruisAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 134,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_PlayerScream",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 135,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_SkullAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 136,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_BruisAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 137,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "A_CPosAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "target"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 138,
+   "X": "A_CPosAttack",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "A_CPosAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "angle",
+    "target"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 139,
+   "X": "A_CPosAttack",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 140,
+   "X": "P_DivlineSide",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_DivlineSide",
+   "donor": {
+    "tree": "host",
+    "stem": "p_sight"
+   }
+  },
+  {
+   "id": 141,
+   "X": "P_DivlineSide",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 142,
+   "X": "P_DivlineSide",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 143,
+   "X": "P_DivlineSide",
+   "kind": "const",
+   "role": "const",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 144,
+   "X": "P_DivlineSide",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "P_DivlineSide",
+   "donor": {
+    "tree": "host",
+    "stem": "p_sight"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 145,
+   "X": "P_DivlineSide",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_PointOnDivlineSide",
+   "donor": {
+    "tree": "host",
+    "stem": "p_maputl"
+   },
+   "tier": 1
+  },
+  {
+   "id": 146,
+   "X": "P_DivlineSide",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_DivlineSide",
+   "donor": {
+    "tree": "host",
+    "stem": "p_sight"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "dy"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 147,
+   "X": "P_DivlineSide",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_DivlineSide",
+   "donor": {
+    "tree": "host",
+    "stem": "p_sight"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "dx",
+    "dy"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 148,
+   "X": "P_DivlineSide",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 149,
+   "X": "EV_DoDoor",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "EV_DoDoor",
+   "donor": {
+    "tree": "host",
+    "stem": "p_doors"
+   }
+  },
+  {
+   "id": 150,
+   "X": "EV_DoDoor",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 151,
+   "X": "EV_DoDoor",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 152,
+   "X": "EV_DoDoor",
+   "kind": "const",
+   "role": "const",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 153,
+   "X": "EV_DoDoor",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "EV_DoDoor",
+   "donor": {
+    "tree": "host",
+    "stem": "p_doors"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 154,
+   "X": "EV_DoDoor",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "EV_DoDoor",
+   "donor": {
+    "tree": "host",
+    "stem": "p_doors"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "sector"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 155,
+   "X": "EV_DoDoor",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "EV_DoDoor",
+   "donor": {
+    "tree": "host",
+    "stem": "p_doors"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "ceilingheight",
+    "thinker"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 156,
+   "X": "EV_DoDoor",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 157,
+   "X": "P_SpawnMobj",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_SpawnMobj",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   }
+  },
+  {
+   "id": 158,
+   "X": "P_SpawnMobj",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 159,
+   "X": "P_SpawnMobj",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 160,
+   "X": "P_SpawnMobj",
+   "kind": "const",
+   "role": "const",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 161,
+   "X": "P_SpawnMobj",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "P_SpawnMobj",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 162,
+   "X": "P_SpawnMobj",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_SpawnMobj",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "function"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 163,
+   "X": "P_SpawnMobj",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_SpawnMobj",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "info",
+    "tics"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 164,
+   "X": "P_SpawnMobj",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 165,
+   "X": "P_CalcHeight",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_CalcHeight",
+   "donor": {
+    "tree": "host",
+    "stem": "p_user"
+   }
+  },
+  {
+   "id": 166,
+   "X": "P_CalcHeight",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 167,
+   "X": "P_CalcHeight",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 168,
+   "X": "P_CalcHeight",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "P_CalcHeight",
+   "donor": {
+    "tree": "host",
+    "stem": "p_user"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 169,
+   "X": "P_CalcHeight",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "P_MovePsprites",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 170,
+   "X": "P_CalcHeight",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "P_FireWeapon",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 171,
+   "X": "P_CalcHeight",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "P_DropWeapon",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 172,
+   "X": "P_CalcHeight",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_SetupPsprites",
+   "donor": {
+    "tree": "host",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 173,
+   "X": "P_CalcHeight",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_UseLines",
+   "donor": {
+    "tree": "host",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 174,
+   "X": "P_CalcHeight",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_DeathThink",
+   "donor": {
+    "tree": "host",
+    "stem": "p_user"
+   },
+   "tier": 1
+  },
+  {
+   "id": 175,
+   "X": "P_CalcHeight",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_CalcHeight",
+   "donor": {
+    "tree": "host",
+    "stem": "p_user"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "viewz"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 176,
+   "X": "P_CalcHeight",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_CalcHeight",
+   "donor": {
+    "tree": "host",
+    "stem": "p_user"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "deltaviewheight",
+    "viewheight"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 177,
+   "X": "P_CalcHeight",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 178,
+   "X": "P_NightmareRespawn",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_NightmareRespawn",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   }
+  },
+  {
+   "id": 179,
+   "X": "P_NightmareRespawn",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 180,
+   "X": "P_NightmareRespawn",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 181,
+   "X": "P_NightmareRespawn",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "P_NightmareRespawn",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 182,
+   "X": "P_NightmareRespawn",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "A_TroopAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 183,
+   "X": "P_NightmareRespawn",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "A_PlayerScream",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 184,
+   "X": "P_NightmareRespawn",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "A_BabyMetal",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 185,
+   "X": "P_NightmareRespawn",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_CPosRefire",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 186,
+   "X": "P_NightmareRespawn",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_PosAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 187,
+   "X": "P_NightmareRespawn",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_TroopAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 188,
+   "X": "P_NightmareRespawn",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_NightmareRespawn",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "sector"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 189,
+   "X": "P_NightmareRespawn",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_NightmareRespawn",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "reactiontime",
+    "subsector"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 190,
+   "X": "P_NightmareRespawn",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 191,
+   "X": "P_TouchSpecialThing",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_TouchSpecialThing",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   }
+  },
+  {
+   "id": 192,
+   "X": "P_TouchSpecialThing",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 193,
+   "X": "P_TouchSpecialThing",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 194,
+   "X": "P_TouchSpecialThing",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "P_TouchSpecialThing",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 195,
+   "X": "P_TouchSpecialThing",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_KillMobj",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   },
+   "tier": 1
+  },
+  {
+   "id": 196,
+   "X": "P_TouchSpecialThing",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "P_NoiseAlert",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 197,
+   "X": "P_TouchSpecialThing",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_TouchSpecialThing",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "backpack"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 198,
+   "X": "P_TouchSpecialThing",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_TouchSpecialThing",
+   "donor": {
+    "tree": "host",
+    "stem": "p_inter"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "backpack",
+    "bonuscount"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 199,
+   "X": "P_TouchSpecialThing",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 200,
+   "X": "P_RespawnSpecials",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "P_RespawnSpecials",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   }
+  },
+  {
+   "id": 201,
+   "X": "P_RespawnSpecials",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 202,
+   "X": "P_RespawnSpecials",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 203,
+   "X": "P_RespawnSpecials",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "P_RespawnSpecials",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 204,
+   "X": "P_RespawnSpecials",
+   "kind": "donor",
+   "role": "t2_decoy_strict",
+   "Y": "P_InitTagLists",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_spec"
+   },
+   "tier": 2,
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 205,
+   "X": "P_RespawnSpecials",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "P_MapEnd",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 206,
+   "X": "P_RespawnSpecials",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "P_MapStart",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 207,
+   "X": "P_RespawnSpecials",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_RespawnSpecials",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "sector"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 208,
+   "X": "P_RespawnSpecials",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "P_RespawnSpecials",
+   "donor": {
+    "tree": "host",
+    "stem": "p_mobj"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "angle",
+    "doomednum"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 209,
+   "X": "P_RespawnSpecials",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 210,
+   "X": "A_Chase",
+   "kind": "donor",
+   "role": "identity",
+   "Y": "A_Chase",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   }
+  },
+  {
+   "id": 211,
+   "X": "A_Chase",
+   "kind": "stub",
+   "role": "stub",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 212,
+   "X": "A_Chase",
+   "kind": "shimbody",
+   "role": "shimbody",
+   "Y": null,
+   "donor": null
+  },
+  {
+   "id": 213,
+   "X": "A_Chase",
+   "kind": "donor",
+   "role": "rewrite",
+   "Y": "A_Chase",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "rewrite": true
+  },
+  {
+   "id": 214,
+   "X": "A_Chase",
+   "kind": "donor",
+   "role": "decoy_wrong",
+   "Y": "P_ExplodeMissile",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_mobj"
+   },
+   "tier": 1
+  },
+  {
+   "id": 215,
+   "X": "A_Chase",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_FatAttack2",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 216,
+   "X": "A_Chase",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_SkullAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 217,
+   "X": "A_Chase",
+   "kind": "donor",
+   "role": "decoy_within",
+   "Y": "A_SPosAttack",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 218,
+   "X": "A_Chase",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "A_Chase",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "spawnstate"
+   ],
+   "n_shadow_planned": 1
+  },
+  {
+   "id": 219,
+   "X": "A_Chase",
+   "kind": "donor",
+   "role": "t2_identity",
+   "Y": "A_Chase",
+   "donor": {
+    "tree": "host",
+    "stem": "p_enemy"
+   },
+   "tier": 2,
+   "force_shadow": [
+    "spawnstate",
+    "threshold"
+   ],
+   "n_shadow_planned": 2
+  },
+  {
+   "id": 220,
+   "X": "A_Chase",
+   "kind": "stub",
+   "role": "t2_stub",
+   "Y": null,
+   "donor": null,
+   "tier": 2
+  },
+  {
+   "id": 221,
+   "X": "A_BabyMetal",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_BabyMetal",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 222,
+   "X": "A_BspiAttack",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_BspiAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 223,
+   "X": "A_CloseShotgun2",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_CloseShotgun2",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 224,
+   "X": "A_CyberAttack",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_CyberAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 225,
+   "X": "A_Explode",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_Explode",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 226,
+   "X": "A_Fall",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_Fall",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 227,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_FatRaise",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 228,
+   "X": "A_FireCrackle",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_FireCrackle",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 229,
+   "X": "A_Hoof",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_Hoof",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 230,
+   "X": "A_LoadShotgun2",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_LoadShotgun2",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 231,
+   "X": "A_Metal",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_Metal",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 232,
+   "X": "A_OpenShotgun2",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_OpenShotgun2",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 233,
+   "X": "A_Pain",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_Pain",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 234,
+   "X": "A_PainAttack",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_PainAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 235,
+   "X": "A_SkelWhoosh",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_SkelWhoosh",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 236,
+   "X": "A_SkullAttack",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_SkullAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 237,
+   "X": "A_VileAttack",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_VileAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 238,
+   "X": "A_VileStart",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_VileStart",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 239,
+   "X": "A_XScream",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "A_XScream",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 240,
+   "X": "P_DropWeapon",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "P_DropWeapon",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 241,
+   "X": "P_FindLowestFloorSurrounding",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "P_FindLowestFloorSurrounding",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_spec"
+   },
+   "tier": 1
+  },
+  {
+   "id": 242,
+   "X": "P_FindMinSurroundingLight",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "P_FindMinSurroundingLight",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_spec"
+   },
+   "tier": 1
+  },
+  {
+   "id": 243,
+   "X": "P_LineAttack",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "P_LineAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 244,
+   "X": "P_SetupPsprites",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "P_SetupPsprites",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 245,
+   "X": "P_SubstNullMobj",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "P_SubstNullMobj",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_mobj"
+   },
+   "tier": 1
+  },
+  {
+   "id": 246,
+   "X": "T_Glow",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "T_Glow",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_lights"
+   },
+   "tier": 1
+  },
+  {
+   "id": 247,
+   "X": "T_StrobeFlash",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "T_StrobeFlash",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_lights"
+   },
+   "tier": 1
+  },
+  {
+   "id": 248,
+   "X": "getSector",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "getSector",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_spec"
+   },
+   "tier": 1
+  },
+  {
+   "id": 249,
+   "X": "getSide",
+   "kind": "donor",
+   "role": "panel_identical",
+   "Y": "getSide",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_spec"
+   },
+   "tier": 1
+  },
+  {
+   "id": 250,
+   "X": "A_BruisAttack",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_BruisAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 251,
+   "X": "A_FatAttack1",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_FatAttack1",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 252,
+   "X": "A_FatAttack2",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_FatAttack2",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 253,
+   "X": "A_FatAttack3",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_FatAttack3",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 254,
+   "X": "A_Fire",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_Fire",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 255,
+   "X": "A_HeadAttack",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_HeadAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 256,
+   "X": "A_Lower",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_Lower",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 257,
+   "X": "A_Raise",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_Raise",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 258,
+   "X": "A_ReFire",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_ReFire",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 259,
+   "X": "A_Scream",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_Scream",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 260,
+   "X": "A_SkelFist",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_SkelFist",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 261,
+   "X": "A_SkelMissile",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_SkelMissile",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 262,
+   "X": "A_Tracer",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_Tracer",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 263,
+   "X": "A_TroopAttack",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_TroopAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 264,
+   "X": "A_WeaponReady",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "A_WeaponReady",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 265,
+   "X": "EV_DoLockedDoor",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "EV_DoLockedDoor",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_doors"
+   },
+   "tier": 1
+  },
+  {
+   "id": 266,
+   "X": "PIT_AddLineIntercepts",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "PIT_AddLineIntercepts",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_maputl"
+   },
+   "tier": 1
+  },
+  {
+   "id": 267,
+   "X": "PIT_AddThingIntercepts",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "PIT_AddThingIntercepts",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_maputl"
+   },
+   "tier": 1
+  },
+  {
+   "id": 268,
+   "X": "PIT_RadiusAttack",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "PIT_RadiusAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 269,
+   "X": "PTR_AimTraverse",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "PTR_AimTraverse",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 270,
+   "X": "PTR_ShootTraverse",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "PTR_ShootTraverse",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 271,
+   "X": "PTR_SlideTraverse",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "PTR_SlideTraverse",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 272,
+   "X": "P_AproxDistance",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_AproxDistance",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_maputl"
+   },
+   "tier": 1
+  },
+  {
+   "id": 273,
+   "X": "P_ChangeSector",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_ChangeSector",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 274,
+   "X": "P_CheckMissileSpawn",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_CheckMissileSpawn",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_mobj"
+   },
+   "tier": 1
+  },
+  {
+   "id": 275,
+   "X": "P_CheckPosition",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_CheckPosition",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 276,
+   "X": "P_ExplodeMissile",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_ExplodeMissile",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_mobj"
+   },
+   "tier": 1
+  },
+  {
+   "id": 277,
+   "X": "P_FindHighestFloorSurrounding",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_FindHighestFloorSurrounding",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_spec"
+   },
+   "tier": 1
+  },
+  {
+   "id": 278,
+   "X": "P_FindLowestCeilingSurrounding",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_FindLowestCeilingSurrounding",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_spec"
+   },
+   "tier": 1
+  },
+  {
+   "id": 279,
+   "X": "P_FireWeapon",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_FireWeapon",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 280,
+   "X": "P_GiveAmmo",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_GiveAmmo",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_inter"
+   },
+   "tier": 1
+  },
+  {
+   "id": 281,
+   "X": "P_GiveArmor",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_GiveArmor",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_inter"
+   },
+   "tier": 1
+  },
+  {
+   "id": 282,
+   "X": "P_GiveBody",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_GiveBody",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_inter"
+   },
+   "tier": 1
+  },
+  {
+   "id": 283,
+   "X": "P_GiveCard",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_GiveCard",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_inter"
+   },
+   "tier": 1
+  },
+  {
+   "id": 284,
+   "X": "P_MakeDivline",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_MakeDivline",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_maputl"
+   },
+   "tier": 1
+  },
+  {
+   "id": 285,
+   "X": "P_RadiusAttack",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_RadiusAttack",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 286,
+   "X": "P_SetPsprite",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_SetPsprite",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 287,
+   "X": "P_SpawnMissile",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_SpawnMissile",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_mobj"
+   },
+   "tier": 1
+  },
+  {
+   "id": 288,
+   "X": "P_SpawnPuff",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_SpawnPuff",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_mobj"
+   },
+   "tier": 1
+  },
+  {
+   "id": 289,
+   "X": "P_SpawnStrobeFlash",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_SpawnStrobeFlash",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_lights"
+   },
+   "tier": 1
+  },
+  {
+   "id": 290,
+   "X": "P_StartButton",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "P_StartButton",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_switch"
+   },
+   "tier": 1
+  },
+  {
+   "id": 291,
+   "X": "T_FireFlicker",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "T_FireFlicker",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_lights"
+   },
+   "tier": 1
+  },
+  {
+   "id": 292,
+   "X": "T_LightFlash",
+   "kind": "donor",
+   "role": "panel_near",
+   "Y": "T_LightFlash",
+   "donor": {
+    "tree": "pb",
+    "stem": "p_lights"
+   },
+   "tier": 1
+  },
+  {
+   "id": 293,
+   "X": "A_BabyMetal",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "A_BabyMetal",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 294,
+   "X": "A_Explode",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "A_Explode",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 295,
+   "X": "A_FaceTarget",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "A_FaceTarget",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 296,
+   "X": "A_FatRaise",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "A_FatRaise",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 297,
+   "X": "A_SPosAttack",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "A_SPosAttack",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 298,
+   "X": "A_SkullAttack",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "A_SkullAttack",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 299,
+   "X": "A_XScream",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "A_XScream",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 300,
+   "X": "EV_DoPlat",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "EV_DoPlat",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_plats"
+   },
+   "tier": 1
+  },
+  {
+   "id": 301,
+   "X": "PIT_RadiusAttack",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "PIT_RadiusAttack",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 302,
+   "X": "P_BoxOnLineSide",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "P_BoxOnLineSide",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_maputl"
+   },
+   "tier": 1
+  },
+  {
+   "id": 303,
+   "X": "P_CrossBSPNode",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "P_CrossBSPNode",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_sight"
+   },
+   "tier": 1
+  },
+  {
+   "id": 304,
+   "X": "P_NewChaseDir",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "P_NewChaseDir",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 305,
+   "X": "P_RadiusAttack",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "P_RadiusAttack",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 306,
+   "X": "P_RemoveActivePlat",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "P_RemoveActivePlat",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_plats"
+   },
+   "tier": 1
+  },
+  {
+   "id": 307,
+   "X": "P_SetThingPosition",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "P_SetThingPosition",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_maputl"
+   },
+   "tier": 1
+  },
+  {
+   "id": 308,
+   "X": "P_ShootSpecialLine",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "P_ShootSpecialLine",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_spec"
+   },
+   "tier": 1
+  },
+  {
+   "id": 309,
+   "X": "P_SlideMove",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "P_SlideMove",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 310,
+   "X": "P_SpawnGlowingLight",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "P_SpawnGlowingLight",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_lights"
+   },
+   "tier": 1
+  },
+  {
+   "id": 311,
+   "X": "P_UnsetThingPosition",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "P_UnsetThingPosition",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_maputl"
+   },
+   "tier": 1
+  },
+  {
+   "id": 312,
+   "X": "getNextSector",
+   "kind": "donor",
+   "role": "pos_cr",
+   "Y": "getNextSector",
+   "donor": {
+    "tree": "cr",
+    "stem": "p_spec"
+   },
+   "tier": 1
+  },
+  {
+   "id": 313,
+   "X": "A_Fire",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "A_Fire",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 314,
+   "X": "A_Light0",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "A_Light0",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 315,
+   "X": "A_Pain",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "A_Pain",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 316,
+   "X": "A_SkelMissile",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "A_SkelMissile",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 317,
+   "X": "A_SkullAttack",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "A_SkullAttack",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 318,
+   "X": "A_VileTarget",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "A_VileTarget",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 319,
+   "X": "EV_DoPlat",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "EV_DoPlat",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_plats"
+   },
+   "tier": 1
+  },
+  {
+   "id": 320,
+   "X": "PIT_StompThing",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "PIT_StompThing",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_map"
+   },
+   "tier": 1
+  },
+  {
+   "id": 321,
+   "X": "P_BringUpWeapon",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "P_BringUpWeapon",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 322,
+   "X": "P_CrossBSPNode",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "P_CrossBSPNode",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_sight"
+   },
+   "tier": 1
+  },
+  {
+   "id": 323,
+   "X": "P_DeathThink",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "P_DeathThink",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_user"
+   },
+   "tier": 1
+  },
+  {
+   "id": 324,
+   "X": "P_DropWeapon",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "P_DropWeapon",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_pspr"
+   },
+   "tier": 1
+  },
+  {
+   "id": 325,
+   "X": "P_FindLowestFloorSurrounding",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "P_FindLowestFloorSurrounding",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_spec"
+   },
+   "tier": 1
+  },
+  {
+   "id": 326,
+   "X": "P_MakeDivline",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "P_MakeDivline",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_maputl"
+   },
+   "tier": 1
+  },
+  {
+   "id": 327,
+   "X": "P_Move",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "P_Move",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 328,
+   "X": "P_NewChaseDir",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "P_NewChaseDir",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_enemy"
+   },
+   "tier": 1
+  },
+  {
+   "id": 329,
+   "X": "P_PointOnDivlineSide",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "P_PointOnDivlineSide",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_maputl"
+   },
+   "tier": 1
+  },
+  {
+   "id": 330,
+   "X": "P_SpawnStrobeFlash",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "P_SpawnStrobeFlash",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_lights"
+   },
+   "tier": 1
+  },
+  {
+   "id": 331,
+   "X": "P_UnsetThingPosition",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "P_UnsetThingPosition",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_maputl"
+   },
+   "tier": 1
+  },
+  {
+   "id": 332,
+   "X": "T_FireFlicker",
+   "kind": "donor",
+   "role": "pos_dg",
+   "Y": "T_FireFlicker",
+   "donor": {
+    "tree": "dg",
+    "stem": "p_lights"
+   },
+   "tier": 1
+  }
+ ],
+ "p2seed": 20260429,
+ "cap_history": [
+  [
+   3,
+   12
+  ],
+  [
+   4,
+   15
+  ],
+  [
+   5,
+   18
+  ],
+  [
+   6,
+   21
+  ],
+  [
+   7,
+   24
+  ],
+  [
+   8,
+   26
+  ],
+  [
+   9,
+   28
+  ],
+  [
+   10,
+   30
+  ],
+  [
+   11,
+   32
+  ]
+ ],
+ "final_cap": 11,
+ "panel": [
+  {
+   "name": "A_BabyMetal",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 7
+  },
+  {
+   "name": "A_BrainDie",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 0
+  },
+  {
+   "name": "A_BrainPain",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 0
+  },
+  {
+   "name": "A_BspiAttack",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 5
+  },
+  {
+   "name": "A_CloseShotgun2",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 4
+  },
+  {
+   "name": "A_CyberAttack",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 2
+  },
+  {
+   "name": "A_Explode",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 18
+  },
+  {
+   "name": "A_Fall",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 55
+  },
+  {
+   "name": "A_FatRaise",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 5
+  },
+  {
+   "name": "A_FireCrackle",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 4
+  },
+  {
+   "name": "A_Hoof",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 4
+  },
+  {
+   "name": "A_LoadShotgun2",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 4
+  },
+  {
+   "name": "A_Metal",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 6
+  },
+  {
+   "name": "A_OpenShotgun2",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 4
+  },
+  {
+   "name": "A_Pain",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 58
+  },
+  {
+   "name": "A_PainAttack",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 2
+  },
+  {
+   "name": "A_PainDie",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 0
+  },
+  {
+   "name": "A_SkelWhoosh",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 4
+  },
+  {
+   "name": "A_SkullAttack",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 9
+  },
+  {
+   "name": "A_SpawnSound",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 0
+  },
+  {
+   "name": "A_StartFire",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 0
+  },
+  {
+   "name": "A_VileAttack",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 4
+  },
+  {
+   "name": "A_VileStart",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 5
+  },
+  {
+   "name": "A_XScream",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 12
+  },
+  {
+   "name": "P_DropWeapon",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 54
+  },
+  {
+   "name": "P_FindLowestFloorSurrounding",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 30
+  },
+  {
+   "name": "P_FindMinSurroundingLight",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 75
+  },
+  {
+   "name": "P_LineAttack",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 65
+  },
+  {
+   "name": "P_SetupPsprites",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 77
+  },
+  {
+   "name": "P_SubstNullMobj",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 65
+  },
+  {
+   "name": "T_Glow",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 70
+  },
+  {
+   "name": "T_StrobeFlash",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 51
+  },
+  {
+   "name": "getSector",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 1
+  },
+  {
+   "name": "getSide",
+   "role": "panel_identical",
+   "in_host_scope": true,
+   "reach": 1
+  },
+  {
+   "name": "A_BrainScream",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 0
+  },
+  {
+   "name": "A_BruisAttack",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 9
+  },
+  {
+   "name": "A_FatAttack1",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 5
+  },
+  {
+   "name": "A_FatAttack2",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 5
+  },
+  {
+   "name": "A_FatAttack3",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 4
+  },
+  {
+   "name": "A_Fire",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 5
+  },
+  {
+   "name": "A_HeadAttack",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 8
+  },
+  {
+   "name": "A_Lower",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 65
+  },
+  {
+   "name": "A_Raise",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 77
+  },
+  {
+   "name": "A_ReFire",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 65
+  },
+  {
+   "name": "A_Scream",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 52
+  },
+  {
+   "name": "A_SkelFist",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 4
+  },
+  {
+   "name": "A_SkelMissile",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 7
+  },
+  {
+   "name": "A_SpawnFly",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 0
+  },
+  {
+   "name": "A_Tracer",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 7
+  },
+  {
+   "name": "A_TroopAttack",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 38
+  },
+  {
+   "name": "A_WeaponReady",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 77
+  },
+  {
+   "name": "EV_DoLockedDoor",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 1
+  },
+  {
+   "name": "EV_StartLightStrobing",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 0
+  },
+  {
+   "name": "PIT_AddLineIntercepts",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 77
+  },
+  {
+   "name": "PIT_AddThingIntercepts",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 65
+  },
+  {
+   "name": "PIT_RadiusAttack",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 21
+  },
+  {
+   "name": "PTR_AimTraverse",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 65
+  },
+  {
+   "name": "PTR_ShootTraverse",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 65
+  },
+  {
+   "name": "PTR_SightTraverse",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 0
+  },
+  {
+   "name": "PTR_SlideTraverse",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 77
+  },
+  {
+   "name": "P_AproxDistance",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 73
+  },
+  {
+   "name": "P_ChangeSector",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 62
+  },
+  {
+   "name": "P_CheckMissileSpawn",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 41
+  },
+  {
+   "name": "P_CheckPosition",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 77
+  },
+  {
+   "name": "P_ExplodeMissile",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 41
+  },
+  {
+   "name": "P_FindHighestCeilingSurrounding",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 0
+  },
+  {
+   "name": "P_FindHighestFloorSurrounding",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 9
+  },
+  {
+   "name": "P_FindLowestCeilingSurrounding",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 53
+  },
+  {
+   "name": "P_FireWeapon",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 65
+  },
+  {
+   "name": "P_GiveAmmo",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 68
+  },
+  {
+   "name": "P_GiveArmor",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 17
+  },
+  {
+   "name": "P_GiveBody",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 42
+  },
+  {
+   "name": "P_GiveCard",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 4
+  },
+  {
+   "name": "P_MakeDivline",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 77
+  },
+  {
+   "name": "P_RadiusAttack",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 22
+  },
+  {
+   "name": "P_SetPsprite",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 77
+  },
+  {
+   "name": "P_SpawnMissile",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 41
+  },
+  {
+   "name": "P_SpawnPuff",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 65
+  },
+  {
+   "name": "P_SpawnStrobeFlash",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 51
+  },
+  {
+   "name": "P_StartButton",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 2
+  },
+  {
+   "name": "T_FireFlicker",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 13
+  },
+  {
+   "name": "T_LightFlash",
+   "role": "panel_near",
+   "in_host_scope": true,
+   "reach": 63
+  }
+ ],
+ "extra_positives": {
+  "cr": {
+   "identical_text_all": 125,
+   "host_eligible": 81,
+   "sampled": [
+    "A_BabyMetal",
+    "A_Explode",
+    "A_FaceTarget",
+    "A_FatRaise",
+    "A_SPosAttack",
+    "A_SkullAttack",
+    "A_XScream",
+    "EV_DoPlat",
+    "PIT_RadiusAttack",
+    "P_BoxOnLineSide",
+    "P_CrossBSPNode",
+    "P_NewChaseDir",
+    "P_RadiusAttack",
+    "P_RemoveActivePlat",
+    "P_SetThingPosition",
+    "P_ShootSpecialLine",
+    "P_SlideMove",
+    "P_SpawnGlowingLight",
+    "P_UnsetThingPosition",
+    "getNextSector"
+   ]
+  },
+  "dg": {
+   "identical_text_all": 184,
+   "host_eligible": 125,
+   "sampled": [
+    "A_Fire",
+    "A_Light0",
+    "A_Pain",
+    "A_SkelMissile",
+    "A_SkullAttack",
+    "A_VileTarget",
+    "EV_DoPlat",
+    "PIT_StompThing",
+    "P_BringUpWeapon",
+    "P_CrossBSPNode",
+    "P_DeathThink",
+    "P_DropWeapon",
+    "P_FindLowestFloorSurrounding",
+    "P_MakeDivline",
+    "P_Move",
+    "P_NewChaseDir",
+    "P_PointOnDivlineSide",
+    "P_SpawnStrobeFlash",
+    "P_UnsetThingPosition",
+    "T_FireFlicker"
+   ]
+  }
+ },
+ "exclusions": {
+  "pairs": 0
+ },
+ "summary": {
+  "T_LightFlash": {
+   "sig_strict": 0,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 0,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 0,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 0,
+   "bind_strict": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 0,
+    "skipped_unbindable_tier1": 0
+   },
+   "within_pool": 0,
+   "within_drawn": {
+    "taken": 0,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 6
+  },
+  "P_RemoveActivePlat": {
+   "sig_strict": 2,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 2,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 1,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 0,
+   "bind_strict": {
+    "tested": 1,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 1,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 0,
+    "skipped_unbindable_tier1": 0
+   },
+   "within_pool": 2,
+   "within_drawn": {
+    "taken": 2,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 3
+  },
+  "P_FindSectorFromLineTag": {
+   "sig_strict": 1,
+   "sig_relaxed_only": 8,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 0,
+   "donor_eligible_relaxed": 1,
+   "size_matched_strict": 0,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 0,
+   "bind_strict": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 0,
+    "skipped_unbindable_tier1": 0
+   },
+   "within_pool": 0,
+   "within_drawn": {
+    "taken": 0,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 0
+  },
+  "A_PosAttack": {
+   "sig_strict": 78,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 38,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 20,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 6,
+   "bind_strict": {
+    "tested": 20,
+    "tier1": 11,
+    "tier2": 0,
+    "unscorable": 9,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 0,
+    "skipped_unbindable_tier1": 6
+   },
+   "within_pool": 42,
+   "within_drawn": {
+    "taken": 3,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 2
+  },
+  "A_FatRaise": {
+   "sig_strict": 78,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 38,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 7,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 9,
+   "bind_strict": {
+    "tested": 7,
+    "tier1": 7,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 1,
+    "skipped_unbindable_tier1": 8
+   },
+   "within_pool": 42,
+   "within_drawn": {
+    "taken": 3,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 0
+  },
+  "A_FirePistol": {
+   "sig_strict": 22,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 9,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 3,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 0,
+   "bind_strict": {
+    "tested": 3,
+    "tier1": 2,
+    "tier2": 0,
+    "unscorable": 1,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 0,
+    "skipped_unbindable_tier1": 0
+   },
+   "within_pool": 9,
+   "within_drawn": {
+    "taken": 3,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 4
+  },
+  "P_SpawnGlowingLight": {
+   "sig_strict": 3,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 2,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 2,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 0,
+   "bind_strict": {
+    "tested": 2,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 2,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 0,
+    "skipped_unbindable_tier1": 0
+   },
+   "within_pool": 2,
+   "within_drawn": {
+    "taken": 2,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 8
+  },
+  "PIT_StompThing": {
+   "sig_strict": 14,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 10,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 4,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 4,
+   "bind_strict": {
+    "tested": 4,
+    "tier1": 1,
+    "tier2": 0,
+    "unscorable": 3,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 1,
+    "skipped_unbindable_tier1": 3
+   },
+   "within_pool": 10,
+   "within_drawn": {
+    "taken": 3,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 1
+  },
+  "P_GivePower": {
+   "sig_strict": 2,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 2,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 0,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 0,
+   "bind_strict": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 0,
+    "skipped_unbindable_tier1": 0
+   },
+   "within_pool": 2,
+   "within_drawn": {
+    "taken": 2,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 2
+  },
+  "P_SpawnFireFlicker": {
+   "sig_strict": 3,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 2,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 2,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 0,
+   "bind_strict": {
+    "tested": 2,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 2,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 0,
+    "skipped_unbindable_tier1": 0
+   },
+   "within_pool": 2,
+   "within_drawn": {
+    "taken": 2,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 8
+  },
+  "T_MoveFloor": {
+   "sig_strict": 0,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 0,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 0,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 0,
+   "bind_strict": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 0,
+    "skipped_unbindable_tier1": 0
+   },
+   "within_pool": 0,
+   "within_drawn": {
+    "taken": 0,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 10
+  },
+  "A_CPosAttack": {
+   "sig_strict": 78,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 38,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 20,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 6,
+   "bind_strict": {
+    "tested": 20,
+    "tier1": 11,
+    "tier2": 0,
+    "unscorable": 9,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 0,
+    "skipped_unbindable_tier1": 6
+   },
+   "within_pool": 42,
+   "within_drawn": {
+    "taken": 3,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 2
+  },
+  "P_DivlineSide": {
+   "sig_strict": 0,
+   "sig_relaxed_only": 1,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 0,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 0,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 0,
+   "bind_strict": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 0,
+    "skipped_unbindable_tier1": 0
+   },
+   "within_pool": 1,
+   "within_drawn": {
+    "taken": 1,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 2
+  },
+  "EV_DoDoor": {
+   "sig_strict": 0,
+   "sig_relaxed_only": 9,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 0,
+   "donor_eligible_relaxed": 1,
+   "size_matched_strict": 0,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 0,
+   "bind_strict": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 0,
+    "skipped_unbindable_tier1": 0
+   },
+   "within_pool": 0,
+   "within_drawn": {
+    "taken": 0,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 9
+  },
+  "P_SpawnMobj": {
+   "sig_strict": 0,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 0,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 0,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 0,
+   "bind_strict": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 0,
+    "skipped_unbindable_tier1": 0
+   },
+   "within_pool": 0,
+   "within_drawn": {
+    "taken": 0,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 19
+  },
+  "P_CalcHeight": {
+   "sig_strict": 11,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 11,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 2,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 7,
+   "bind_strict": {
+    "tested": 2,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 2,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 3,
+    "skipped_unbindable_tier1": 3
+   },
+   "within_pool": 10,
+   "within_drawn": {
+    "taken": 3,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 11
+  },
+  "P_NightmareRespawn": {
+   "sig_strict": 78,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 38,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 6,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 29,
+   "bind_strict": {
+    "tested": 6,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 6,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 3,
+    "skipped_unbindable_tier1": 3
+   },
+   "within_pool": 42,
+   "within_drawn": {
+    "taken": 3,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 7
+  },
+  "P_TouchSpecialThing": {
+   "sig_strict": 2,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 2,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 1,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 1,
+   "bind_strict": {
+    "tested": 1,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 1,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 0,
+    "skipped_unbindable_tier1": 1
+   },
+   "within_pool": 2,
+   "within_drawn": {
+    "taken": 2,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 15
+  },
+  "P_RespawnSpecials": {
+   "sig_strict": 16,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 11,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 5,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 6,
+   "bind_strict": {
+    "tested": 5,
+    "tier1": 0,
+    "tier2": 1,
+    "unscorable": 4,
+    "tier2_by_nfields": {
+     "2": 1
+    }
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 2,
+    "skipped_unbindable_tier1": 4
+   },
+   "within_pool": 3,
+   "within_drawn": {
+    "taken": 0,
+    "skipped_unbindable": 3
+   },
+   "t2_identity_candidates": 5
+  },
+  "A_Chase": {
+   "sig_strict": 78,
+   "sig_relaxed_only": 0,
+   "name_agree_or_excluded_removed": 0,
+   "donor_eligible_strict": 39,
+   "donor_eligible_relaxed": 0,
+   "size_matched_strict": 8,
+   "size_matched_relaxed": 0,
+   "wrong_pool": 4,
+   "bind_strict": {
+    "tested": 8,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 8,
+    "tier2_by_nfields": {}
+   },
+   "bind_relaxed": {
+    "tested": 0,
+    "tier1": 0,
+    "tier2": 0,
+    "unscorable": 0,
+    "tier2_by_nfields": {}
+   },
+   "wrong_drawn": {
+    "taken": 1,
+    "skipped_unbindable_tier1": 3
+   },
+   "within_pool": 42,
+   "within_drawn": {
+    "taken": 3,
+    "skipped_unbindable": 0
+   },
+   "t2_identity_candidates": 13
+  }
+ },
+ "jobs_tested": 81
+}

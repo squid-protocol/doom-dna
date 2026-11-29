@@ -9,3 +9,10 @@ Data root `/srv/storage_16tb/projects/doom-e7-work/demo-study`; large outputs `/
 4. `gate.py build_v4/chocolate-doom`: 77 of 77 byte-identical (also 77 of 77 for the first gate build, which had no alternates).
 5. Validation: `run_swaps.py build_v2 ... --ids 27` (identity of A_FirePistol): 65 of 65 same, counters consistent. Build v4 is the frozen build (sha256 in `checksums_frozen.txt`).
 6. 2026-11-28: all 97 controls run once on the frozen build (`run_swaps.py build_v4 controls_run1.jsonl --workers 6`, 373 s); `summarise.py` -> feasibility_summary.json; no shim change, no second run.
+
+## Pass 2 (2026-11-28; Amendment 1 v2 steps i and ii; plan in `RUN_PLAN_PASS2.md`)
+Python = screen-venv with `PYTHONPATH=/tmp/e20stub` as before; data root as above; pass-2 outputs in `/srv/storage_16tb/projects/doom-e7-work/e20/pass2/`.
+1. Harness extended (not rewritten): `build_e20.py` (donor trees pb/cr/dg, Tier-2 rule, rewritten control, hooked `z_zone.c`), `e20_rt.c` (shadow store), `e20_t2.py`, `plan_pass2.py`, `summarise_pass2.py`, `run_swaps.py` (shadow counters), shims `e20_shim_cr.h`, `e20_shim_dg.h`. Regression: the extended generator reproduces all 97 pass-1 alternate sources byte for byte.
+2. `plan_pass2.py feasibility_functions.json donor_conformance_prboom_plus.json decoy_exclusions.json plan_pass2.json pools_pass2.json` (binding tests only, nothing run; `decoy_exclusions.json` empty). One mid-way fix before any swap was run: the typedef indexer missed macro-wrapped struct typedefs and function-pointer typedefs (Tier-2 forced identity could not bind), fixed and the plan re-drawn; no outcome had been read.
+3. `build_e20.py plan_pass2.json build_p2` (316 of 332 alternates compile; the 16 UNSCORABLE are near-identical panel functions); `gate.py build_p2/chocolate-doom gate_p2.json 6`: 77 of 77 byte-identical on the hooked build; validation `run_swaps.py build_p2 validate_identity_A_FirePistol.jsonl --ids 60 --workers 1`: 65 of 65 identical, counters consistent.
+4. Frozen by the commit titled "FROZEN (binder and rules) before pass 2"; its hash is recorded in the entry below.

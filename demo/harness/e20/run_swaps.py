@@ -25,7 +25,7 @@ def one(alt, demo):
     t0 = time.time(); tmo = int(min(150, max(15, 6 * ctime.get(demo, 10))))
     try: rc = subprocess.run(["nice", "-n", "10", str(binary), "-iwad", str(wadpath(demo)), "-timedemo", "demo1", "-nodraw", "-nosound", "-nomusic", "-nogui"], cwd=home, env=env, timeout=tmo, capture_output=True).returncode
     except subprocess.TimeoutExpired: rc = -9
-    secs = time.time() - t0; out, tic = "crash", None; calls = ex = None
+    secs = time.time() - t0; out, tic = "crash", None; calls = ex = None; sh = None
     if rc == -9: out = "hang"
     elif vf.exists():
         w = vf.read_text().split()
@@ -35,9 +35,10 @@ def one(alt, demo):
         for l in cf.read_text().splitlines():
             p = l.split()
             if p[0] == alt["X"]: calls, ex = int(p[1]), int(p[2])
+            if p[0] == "#shadow" and int(p[1]) == alt["id"]: sh = [int(v) for v in p[2:6]]   # Tier-2 store: gets, records created, records freed, records non-zero when freed
     shutil.rmtree(home, ignore_errors=True)
     if out == "same" and not ex: out = "void"
-    return dict(alt=alt["id"], demo=demo, outcome=out, tic=tic, rc=rc, calls=calls, exec=ex, clean_entries=reach[fid[alt["X"]]][demo], secs=round(secs, 2))
+    return dict(alt=alt["id"], demo=demo, outcome=out, tic=tic, rc=rc, calls=calls, exec=ex, clean_entries=reach[fid[alt["X"]]][demo], secs=round(secs, 2), shadow=sh)
 def job(alt):
     rows = []
     for d in sorted(reach[fid[alt["X"]]]):

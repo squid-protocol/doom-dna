@@ -1,0 +1,5 @@
+{
+ "rule": "Amendment 1 v2 item 4: a decoy may not be a name-agree partner or be proposed by any channel at any rank. Name-agree after prefix stripping (EV_ P_ A_ T_ PIT_ PTR_) is applied inside plan_pass2.py. This file lists the remaining exclusions as [host function X, donor function Y] pairs.",
+ "status": "EMPTY for the pass-2 controls (no channel proposal was computed or read for any host function). The coverage step (v2 step iii) fills it from the channels' proposals at every rank before any confirmatory decoy is drawn.",
+ "excluded_pairs": []
+}
