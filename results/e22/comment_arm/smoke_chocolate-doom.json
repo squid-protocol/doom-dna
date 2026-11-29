@@ -1,0 +1,28 @@
+{
+ "program": "chocolate-doom",
+ "functions": 2557,
+ "eligible": 2161,
+ "functions_with_lines": 1479,
+ "banners": 119,
+ "stat_blocks_boiler": 182,
+ "stat_headers": 1054,
+ "stat_lines_unattached": 2509,
+ "stat_lines_on_ineligible": 156,
+ "line_classes": {
+  "prose": 6066,
+  "name": 1746,
+  "code": 14
+ },
+ "observable_docs_primary": 1306,
+ "unobservable_share_primary": 0.3957,
+ "observable_docs_unmasked": 1340,
+ "unobservable_share_unmasked": 0.3799,
+ "observable_docs_codekept": 1307,
+ "unobservable_share_codekept": 0.3952,
+ "linuxdoom_eligible": 689,
+ "linuxdoom_observable_docs": 433,
+ "linuxdoom_doc_leak": {
+  "name": 328,
+  "prose": 105
+ }
+}
