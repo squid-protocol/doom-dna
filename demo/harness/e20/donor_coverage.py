@@ -240,7 +240,18 @@ def report(out):
             if reach: break
         pooled[key]["smallest_donor_subsets_reaching_30_hosts_10_files"] = reach or "none of the checked donor combinations"
         pooled[key]["hosts_available_in_total"] = len(hosts)
-    summary = dict(script="demo/harness/e20/donor_coverage.py", binder_frozen_commit="bb6c814", confirmatory_hosts=len(hosts), hosts_files=len({h["file"] for h in hosts}), stage_a=A["stageA"], stage_b_donors=donors, stage_b_meta=Bm, stage_b=stageB, pooled_projection=pooled,
+        acc = set(); seq = []
+        for n in names: acc |= sets[n][key]; seq.append(dict(after_adding=n, **hfset(acc)))
+        pooled[key]["sequential_union_in_order"] = seq
+        # rough extrapolation (labelled): if each further donor covered a random 'mean per-donor hosts / 118' share of the hosts independently, donors needed for 30 hosts; the observed pairwise overlap makes this optimistic
+        mean_p = sum(hfset(sets[n][key])["hosts"] for n in names) / len(names) / len(hosts)
+        pooled[key]["rough_independence_extrapolation"] = dict(mean_per_donor_host_share=round(mean_p, 4), donors_for_30_hosts_if_independent=(None if mean_p <= 0 else round(__import__("math").log(1 - 30 / len(hosts)) / __import__("math").log(1 - mean_p), 1)),
+                                                              observed_sum_of_donor_hosts=sum(hfset(sets[n][key])["hosts"] for n in names), observed_union_hosts=hfset(acc)["hosts"])
+    conv = {}
+    for d in donors:
+        n_el = A["stageA"][d]["headline"]["strong_or_name_not_near_donor_eligible"]["hosts"]; n_b = hfset(sets[d]["strong_or_name_bound_not_near_0_90"])["hosts"]
+        conv[d] = dict(stage_a_hosts_eligible_not_near=n_el, stage_b_hosts_bound_not_near=n_b, host_conversion=round(n_b / n_el, 3) if n_el else None)
+    summary = dict(stage_a_to_bound_conversion=conv, script="demo/harness/e20/donor_coverage.py", binder_frozen_commit="bb6c814", confirmatory_hosts=len(hosts), hosts_files=len({h["file"] for h in hosts}), stage_a=A["stageA"], stage_b_donors=donors, stage_b_meta=Bm, stage_b=stageB, pooled_projection=pooled,
                    stage_a_sealed_sha256=A["sealed_sha256"], suppression="cells with fewer than 3 hosts are null; no per-pair, per-host or per-file lists")
     json.dump(summary, open(REPO / "results/e20/DONOR_COVERAGE.json", "w"), indent=1); print("DONOR_COVERAGE.json written")
 if __name__ == "__main__":

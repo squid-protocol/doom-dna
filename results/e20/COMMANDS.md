@@ -29,3 +29,11 @@ Python = screen-venv with `-I` and `PYTHONPATH=/tmp/e20stub`; large outputs in `
 3. `synth_validate_exploratory.py`: analysis code validated on synthetic outcome tables only (all checks OK).
 4. Freeze commit: "FROZEN before the exploratory swaps run" (hash in the report); no real outcome was printed before it.
 5. Run (after freeze commit d361014): run_exploratory.py controls stage (228 alternates, 1,159 s; identity 113/113, stub fails 111/113) then main stage (272 alternates, 425 s; a 3-line driver fix for hosts whose identity alternate did not build, made before any non-control swap). Audit sheet (third-party function text, kept uncommitted) read by one model; verdicts applied; analysis re-run with --verdicts; results in EXPLORATORY_RESULTS.md.
+
+## Donor coverage check (2026-11-29; plan in `DONOR_COVERAGE_PLAN.md`, results in `DONOR_COVERAGE.md/.json`)
+Python = screen-venv with `-I`; sealed outputs in `/srv/storage_16tb/projects/doom-e7-work/e20/donor_coverage_sealed/`; nice 10, 6 jobs.
+1. `e17_pairs.main(out, port=<donor>)` (e11 venv, the existing helper) for woof, dsda-doom, nugget-doom, crispy-doom, doomretro, doomgeneric, doom-ascii (all scans existed, all gates passed). A first call with the helper's command-line default (port mochadoom) wrote two wrong CSVs that were deleted unread.
+2. `donor_fingerprints.py` (e11 venv): F0/F1c host-side top-1 partners -> sealed `fingerprint_top1.json`.
+3. `donor_coverage.py A` (Stage A, shim-free; no crash). Selected dsda-doom and doomretro by the fixed rule.
+4. Shims `e20_shim_ds.h`, `e20_shim_dr.h` written; plan and scripts committed as 2cdb8a8 ("FROZEN before the donor coverage check").
+5. `donor_coverage.py B . dsda-doom,doomretro` (Stage B, compile only; no crash); `donor_coverage.py report .` (re-run once after adding the sequential-union and conversion lines, aggregation only); `results/e20/DONOR_COVERAGE.md` from the json. No swap, no digest, no lesion screen.

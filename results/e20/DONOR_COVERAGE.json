@@ -1,0 +1,2402 @@
+{
+ "stage_a_to_bound_conversion": {
+  "dsda-doom": {
+   "stage_a_hosts_eligible_not_near": 37,
+   "stage_b_hosts_bound_not_near": 5,
+   "host_conversion": 0.135
+  },
+  "doomretro": {
+   "stage_a_hosts_eligible_not_near": 32,
+   "stage_b_hosts_bound_not_near": 6,
+   "host_conversion": 0.188
+  }
+ },
+ "script": "demo/harness/e20/donor_coverage.py",
+ "binder_frozen_commit": "bb6c814",
+ "confirmatory_hosts": 118,
+ "hosts_files": 15,
+ "stage_a": {
+  "woof": {
+   "donor_functions_in_16_files": 409,
+   "confirmatory_hosts": 118,
+   "channels": {
+    "E12 exact": null,
+    "E12 twin": {
+     "hosts_proposed": 15,
+     "pairs": 15,
+     "pairs_near_identical": 9,
+     "pairs_not_near_identical": 6,
+     "hosts_with_not_near_identical": 6,
+     "near_identical_share": 0.6,
+     "strict_signature_pairs": 11,
+     "arity_equal_pairs": 15,
+     "pairs_donor_eligible": 6,
+     "pairs_donor_eligible_not_near": 1,
+     "hosts_donor_eligible_not_near": 1,
+     "files_donor_eligible_not_near": 1
+    },
+    "E12 xtwin": {
+     "hosts_proposed": 12,
+     "pairs": 12,
+     "pairs_near_identical": 2,
+     "pairs_not_near_identical": 10,
+     "hosts_with_not_near_identical": 10,
+     "near_identical_share": 0.167,
+     "strict_signature_pairs": 8,
+     "arity_equal_pairs": 9,
+     "pairs_donor_eligible": 3,
+     "pairs_donor_eligible_not_near": 3,
+     "hosts_donor_eligible_not_near": 3,
+     "files_donor_eligible_not_near": 2
+    },
+    "E12 seed": {
+     "hosts_proposed": 5,
+     "pairs": 5,
+     "pairs_near_identical": 0,
+     "pairs_not_near_identical": 5,
+     "hosts_with_not_near_identical": 5,
+     "near_identical_share": 0.0,
+     "strict_signature_pairs": 1,
+     "arity_equal_pairs": 2,
+     "pairs_donor_eligible": 2,
+     "pairs_donor_eligible_not_near": 2,
+     "hosts_donor_eligible_not_near": 2,
+     "files_donor_eligible_not_near": 2
+    },
+    "E12 strong (any strong tier)": {
+     "hosts_proposed": 32,
+     "pairs": 32,
+     "pairs_near_identical": 11,
+     "pairs_not_near_identical": 21,
+     "hosts_with_not_near_identical": 21,
+     "near_identical_share": 0.344,
+     "strict_signature_pairs": 20,
+     "arity_equal_pairs": 26,
+     "pairs_donor_eligible": 11,
+     "pairs_donor_eligible_not_near": 6,
+     "hosts_donor_eligible_not_near": 6,
+     "files_donor_eligible_not_near": 3
+    },
+    "E12 ext1": {
+     "hosts_proposed": 28,
+     "pairs": 28,
+     "pairs_near_identical": 3,
+     "pairs_not_near_identical": 25,
+     "hosts_with_not_near_identical": 25,
+     "near_identical_share": 0.107,
+     "strict_signature_pairs": 16,
+     "arity_equal_pairs": 23,
+     "pairs_donor_eligible": 6,
+     "pairs_donor_eligible_not_near": 5,
+     "hosts_donor_eligible_not_near": 5,
+     "files_donor_eligible_not_near": 5
+    },
+    "E12 ext2": {
+     "hosts_proposed": 22,
+     "pairs": 22,
+     "pairs_near_identical": 3,
+     "pairs_not_near_identical": 19,
+     "hosts_with_not_near_identical": 19,
+     "near_identical_share": 0.136,
+     "strict_signature_pairs": 12,
+     "arity_equal_pairs": 12,
+     "pairs_donor_eligible": 9,
+     "pairs_donor_eligible_not_near": 8,
+     "hosts_donor_eligible_not_near": 8,
+     "files_donor_eligible_not_near": 4
+    },
+    "E12 ext3": {
+     "hosts_proposed": 6,
+     "pairs": 6,
+     "pairs_near_identical": 0,
+     "pairs_not_near_identical": 6,
+     "hosts_with_not_near_identical": 6,
+     "near_identical_share": 0.0,
+     "strict_signature_pairs": 2,
+     "arity_equal_pairs": 4,
+     "pairs_donor_eligible": 2,
+     "pairs_donor_eligible_not_near": 2,
+     "hosts_donor_eligible_not_near": 2,
+     "files_donor_eligible_not_near": 2
+    },
+    "E12 extension (any ext tier)": {
+     "hosts_proposed": 56,
+     "pairs": 56,
+     "pairs_near_identical": 6,
+     "pairs_not_near_identical": 50,
+     "hosts_with_not_near_identical": 50,
+     "near_identical_share": 0.107,
+     "strict_signature_pairs": 30,
+     "arity_equal_pairs": 39,
+     "pairs_donor_eligible": 17,
+     "pairs_donor_eligible_not_near": 15,
+     "hosts_donor_eligible_not_near": 15,
+     "files_donor_eligible_not_near": 6
+    },
+    "name-agree (exact name)": {
+     "hosts_proposed": 87,
+     "pairs": 87,
+     "pairs_near_identical": 26,
+     "pairs_not_near_identical": 61,
+     "hosts_with_not_near_identical": 61,
+     "near_identical_share": 0.299,
+     "strict_signature_pairs": 69,
+     "arity_equal_pairs": 74,
+     "pairs_donor_eligible": 34,
+     "pairs_donor_eligible_not_near": 20,
+     "hosts_donor_eligible_not_near": 20,
+     "files_donor_eligible_not_near": 7
+    },
+    "name-agree after prefix stripping (EV_ P_ A_ T_ PIT_ PTR_)": {
+     "hosts_proposed": 109,
+     "pairs": 115,
+     "pairs_near_identical": 28,
+     "pairs_not_near_identical": 87,
+     "hosts_with_not_near_identical": 82,
+     "near_identical_share": 0.243,
+     "strict_signature_pairs": 84,
+     "arity_equal_pairs": 90,
+     "pairs_donor_eligible": 48,
+     "pairs_donor_eligible_not_near": 32,
+     "hosts_donor_eligible_not_near": 31,
+     "files_donor_eligible_not_near": 8
+    },
+    "fingerprint F0 top-1": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 16,
+     "pairs_not_near_identical": 102,
+     "hosts_with_not_near_identical": 102,
+     "near_identical_share": 0.136,
+     "strict_signature_pairs": 49,
+     "arity_equal_pairs": 106,
+     "pairs_donor_eligible": 50,
+     "pairs_donor_eligible_not_near": 42,
+     "hosts_donor_eligible_not_near": 42,
+     "files_donor_eligible_not_near": 9
+    },
+    "fingerprint F1c top-1": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 18,
+     "pairs_not_near_identical": 100,
+     "hosts_with_not_near_identical": 100,
+     "near_identical_share": 0.153,
+     "strict_signature_pairs": 51,
+     "arity_equal_pairs": 94,
+     "pairs_donor_eligible": 51,
+     "pairs_donor_eligible_not_near": 41,
+     "hosts_donor_eligible_not_near": 41,
+     "files_donor_eligible_not_near": 12
+    }
+   },
+   "headline": {
+    "strong_or_name_not_near_donor_eligible": {
+     "hosts": 20,
+     "files": 7,
+     "pairs": 20
+    },
+    "strong_not_near_donor_eligible": {
+     "hosts": 6,
+     "files": 3,
+     "pairs": 6
+    },
+    "name_agree_exact_not_near_donor_eligible": {
+     "hosts": 20,
+     "files": 7,
+     "pairs": 20
+    },
+    "strong_or_name_or_namestrip_not_near_donor_eligible": {
+     "hosts": 31,
+     "files": 8,
+     "pairs": 32
+    },
+    "any_channel_not_near_donor_eligible": {
+     "hosts": 66,
+     "files": 12,
+     "pairs": 96
+    }
+   },
+   "post_hoc_similarity_alternatives": {
+    "sim<0.99": {
+     "hosts": 30,
+     "files": 9,
+     "pairs": 30
+    },
+    "sim<0.95": {
+     "hosts": 26,
+     "files": 9,
+     "pairs": 26
+    },
+    "sim<0.9": {
+     "hosts": 20,
+     "files": 7,
+     "pairs": 20
+    },
+    "any strong pair, donor-eligible": {
+     "hosts": 11,
+     "files": 3,
+     "pairs": 11
+    }
+   },
+   "donor_ineligibility_reasons_channel_pairs": {
+    "unbound callee (no host, library, helper or macro match)": 153,
+    "callee inactive in host": 6,
+    "helper limits": 7
+   },
+   "donor_ineligibility_reasons_all_pairs": {
+    "unbound callee (no host, library, helper or macro match)": 620,
+    "callee inactive in host": 8,
+    "helper limits": 28
+   },
+   "decoy_candidates_pre_binding": {
+    "unadjusted": {
+     "candidates_pre_binding": 580,
+     "hosts": 64,
+     "files": 10,
+     "distinct_donor_functions": 68
+    },
+    "exclusion_adjusted_proposal_pairs_only": {
+     "candidates_pre_binding": 565,
+     "hosts": 64,
+     "files": 10,
+     "distinct_donor_functions": 67
+    }
+   }
+  },
+  "dsda-doom": {
+   "donor_functions_in_16_files": 1008,
+   "confirmatory_hosts": 118,
+   "channels": {
+    "E12 exact": null,
+    "E12 twin": {
+     "hosts_proposed": 13,
+     "pairs": 13,
+     "pairs_near_identical": 5,
+     "pairs_not_near_identical": 8,
+     "hosts_with_not_near_identical": 8,
+     "near_identical_share": 0.385,
+     "strict_signature_pairs": 9,
+     "arity_equal_pairs": 13,
+     "pairs_donor_eligible": 6,
+     "pairs_donor_eligible_not_near": 2,
+     "hosts_donor_eligible_not_near": 2,
+     "files_donor_eligible_not_near": 2
+    },
+    "E12 xtwin": {
+     "hosts_proposed": 28,
+     "pairs": 28,
+     "pairs_near_identical": 2,
+     "pairs_not_near_identical": 26,
+     "hosts_with_not_near_identical": 26,
+     "near_identical_share": 0.071,
+     "strict_signature_pairs": 14,
+     "arity_equal_pairs": 23,
+     "pairs_donor_eligible": 9,
+     "pairs_donor_eligible_not_near": 9,
+     "hosts_donor_eligible_not_near": 9,
+     "files_donor_eligible_not_near": 5
+    },
+    "E12 seed": null,
+    "E12 strong (any strong tier)": {
+     "hosts_proposed": 44,
+     "pairs": 44,
+     "pairs_near_identical": 8,
+     "pairs_not_near_identical": 36,
+     "hosts_with_not_near_identical": 36,
+     "near_identical_share": 0.182,
+     "strict_signature_pairs": 25,
+     "arity_equal_pairs": 38,
+     "pairs_donor_eligible": 17,
+     "pairs_donor_eligible_not_near": 12,
+     "hosts_donor_eligible_not_near": 12,
+     "files_donor_eligible_not_near": 6
+    },
+    "E12 ext1": {
+     "hosts_proposed": 23,
+     "pairs": 23,
+     "pairs_near_identical": 1,
+     "pairs_not_near_identical": 22,
+     "hosts_with_not_near_identical": 22,
+     "near_identical_share": 0.043,
+     "strict_signature_pairs": 13,
+     "arity_equal_pairs": 20,
+     "pairs_donor_eligible": 4,
+     "pairs_donor_eligible_not_near": 4,
+     "hosts_donor_eligible_not_near": 4,
+     "files_donor_eligible_not_near": 2
+    },
+    "E12 ext2": {
+     "hosts_proposed": 14,
+     "pairs": 14,
+     "pairs_near_identical": 0,
+     "pairs_not_near_identical": 14,
+     "hosts_with_not_near_identical": 14,
+     "near_identical_share": 0.0,
+     "strict_signature_pairs": 3,
+     "arity_equal_pairs": 6,
+     "pairs_donor_eligible": 4,
+     "pairs_donor_eligible_not_near": 4,
+     "hosts_donor_eligible_not_near": 4,
+     "files_donor_eligible_not_near": 3
+    },
+    "E12 ext3": {
+     "hosts_proposed": 5,
+     "pairs": 5,
+     "pairs_near_identical": 0,
+     "pairs_not_near_identical": 5,
+     "hosts_with_not_near_identical": 5,
+     "near_identical_share": 0.0,
+     "strict_signature_pairs": 2,
+     "arity_equal_pairs": 4,
+     "pairs_donor_eligible": 1,
+     "pairs_donor_eligible_not_near": 1,
+     "hosts_donor_eligible_not_near": 1,
+     "files_donor_eligible_not_near": 1
+    },
+    "E12 extension (any ext tier)": {
+     "hosts_proposed": 42,
+     "pairs": 42,
+     "pairs_near_identical": 1,
+     "pairs_not_near_identical": 41,
+     "hosts_with_not_near_identical": 41,
+     "near_identical_share": 0.024,
+     "strict_signature_pairs": 18,
+     "arity_equal_pairs": 30,
+     "pairs_donor_eligible": 9,
+     "pairs_donor_eligible_not_near": 9,
+     "hosts_donor_eligible_not_near": 9,
+     "files_donor_eligible_not_near": 3
+    },
+    "name-agree (exact name)": {
+     "hosts_proposed": 111,
+     "pairs": 111,
+     "pairs_near_identical": 17,
+     "pairs_not_near_identical": 94,
+     "hosts_with_not_near_identical": 94,
+     "near_identical_share": 0.153,
+     "strict_signature_pairs": 90,
+     "arity_equal_pairs": 101,
+     "pairs_donor_eligible": 42,
+     "pairs_donor_eligible_not_near": 31,
+     "hosts_donor_eligible_not_near": 31,
+     "files_donor_eligible_not_near": 11
+    },
+    "name-agree after prefix stripping (EV_ P_ A_ T_ PIT_ PTR_)": {
+     "hosts_proposed": 112,
+     "pairs": 120,
+     "pairs_near_identical": 17,
+     "pairs_not_near_identical": 103,
+     "hosts_with_not_near_identical": 96,
+     "near_identical_share": 0.142,
+     "strict_signature_pairs": 90,
+     "arity_equal_pairs": 101,
+     "pairs_donor_eligible": 46,
+     "pairs_donor_eligible_not_near": 35,
+     "hosts_donor_eligible_not_near": 33,
+     "files_donor_eligible_not_near": 11
+    },
+    "fingerprint F0 top-1": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 10,
+     "pairs_not_near_identical": 108,
+     "hosts_with_not_near_identical": 108,
+     "near_identical_share": 0.085,
+     "strict_signature_pairs": 47,
+     "arity_equal_pairs": 110,
+     "pairs_donor_eligible": 37,
+     "pairs_donor_eligible_not_near": 30,
+     "hosts_donor_eligible_not_near": 30,
+     "files_donor_eligible_not_near": 9
+    },
+    "fingerprint F1c top-1": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 8,
+     "pairs_not_near_identical": 110,
+     "hosts_with_not_near_identical": 110,
+     "near_identical_share": 0.068,
+     "strict_signature_pairs": 53,
+     "arity_equal_pairs": 94,
+     "pairs_donor_eligible": 45,
+     "pairs_donor_eligible_not_near": 41,
+     "hosts_donor_eligible_not_near": 41,
+     "files_donor_eligible_not_near": 10
+    }
+   },
+   "headline": {
+    "strong_or_name_not_near_donor_eligible": {
+     "hosts": 37,
+     "files": 12,
+     "pairs": 39
+    },
+    "strong_not_near_donor_eligible": {
+     "hosts": 12,
+     "files": 6,
+     "pairs": 12
+    },
+    "name_agree_exact_not_near_donor_eligible": {
+     "hosts": 31,
+     "files": 11,
+     "pairs": 31
+    },
+    "strong_or_name_or_namestrip_not_near_donor_eligible": {
+     "hosts": 39,
+     "files": 12,
+     "pairs": 43
+    },
+    "any_channel_not_near_donor_eligible": {
+     "hosts": 67,
+     "files": 12,
+     "pairs": 104
+    }
+   },
+   "post_hoc_similarity_alternatives": {
+    "sim<0.99": {
+     "hosts": 43,
+     "files": 12,
+     "pairs": 48
+    },
+    "sim<0.95": {
+     "hosts": 41,
+     "files": 12,
+     "pairs": 44
+    },
+    "sim<0.9": {
+     "hosts": 37,
+     "files": 12,
+     "pairs": 39
+    },
+    "any strong pair, donor-eligible": {
+     "hosts": 17,
+     "files": 7,
+     "pairs": 17
+    }
+   },
+   "donor_ineligibility_reasons_channel_pairs": {
+    "unbound callee (no host, library, helper or macro match)": 192,
+    "helper limits": 14,
+    "callee inactive in host": 2
+   },
+   "donor_ineligibility_reasons_all_pairs": {
+    "unbound callee (no host, library, helper or macro match)": 2358,
+    "helper limits": 120,
+    "callee inactive in host": 5
+   },
+   "decoy_candidates_pre_binding": {
+    "unadjusted": {
+     "candidates_pre_binding": 1605,
+     "hosts": 71,
+     "files": 10,
+     "distinct_donor_functions": 175
+    },
+    "exclusion_adjusted_proposal_pairs_only": {
+     "candidates_pre_binding": 1585,
+     "hosts": 70,
+     "files": 10,
+     "distinct_donor_functions": 173
+    }
+   }
+  },
+  "nugget-doom": {
+   "donor_functions_in_16_files": 467,
+   "confirmatory_hosts": 118,
+   "channels": {
+    "E12 exact": null,
+    "E12 twin": {
+     "hosts_proposed": 13,
+     "pairs": 13,
+     "pairs_near_identical": 7,
+     "pairs_not_near_identical": 6,
+     "hosts_with_not_near_identical": 6,
+     "near_identical_share": 0.538,
+     "strict_signature_pairs": 10,
+     "arity_equal_pairs": 13,
+     "pairs_donor_eligible": 6,
+     "pairs_donor_eligible_not_near": 0,
+     "hosts_donor_eligible_not_near": 0,
+     "files_donor_eligible_not_near": 0
+    },
+    "E12 xtwin": {
+     "hosts_proposed": 12,
+     "pairs": 12,
+     "pairs_near_identical": 2,
+     "pairs_not_near_identical": 10,
+     "hosts_with_not_near_identical": 10,
+     "near_identical_share": 0.167,
+     "strict_signature_pairs": 8,
+     "arity_equal_pairs": 10,
+     "pairs_donor_eligible": 7,
+     "pairs_donor_eligible_not_near": 5,
+     "hosts_donor_eligible_not_near": 5,
+     "files_donor_eligible_not_near": 4
+    },
+    "E12 seed": {
+     "hosts_proposed": 4,
+     "pairs": 4,
+     "pairs_near_identical": 0,
+     "pairs_not_near_identical": 4,
+     "hosts_with_not_near_identical": 4,
+     "near_identical_share": 0.0,
+     "strict_signature_pairs": 1,
+     "arity_equal_pairs": 2,
+     "pairs_donor_eligible": 2,
+     "pairs_donor_eligible_not_near": 2,
+     "hosts_donor_eligible_not_near": 2,
+     "files_donor_eligible_not_near": 2
+    },
+    "E12 strong (any strong tier)": {
+     "hosts_proposed": 29,
+     "pairs": 29,
+     "pairs_near_identical": 9,
+     "pairs_not_near_identical": 20,
+     "hosts_with_not_near_identical": 20,
+     "near_identical_share": 0.31,
+     "strict_signature_pairs": 19,
+     "arity_equal_pairs": 25,
+     "pairs_donor_eligible": 15,
+     "pairs_donor_eligible_not_near": 7,
+     "hosts_donor_eligible_not_near": 7,
+     "files_donor_eligible_not_near": 5
+    },
+    "E12 ext1": {
+     "hosts_proposed": 25,
+     "pairs": 25,
+     "pairs_near_identical": 2,
+     "pairs_not_near_identical": 23,
+     "hosts_with_not_near_identical": 23,
+     "near_identical_share": 0.08,
+     "strict_signature_pairs": 16,
+     "arity_equal_pairs": 20,
+     "pairs_donor_eligible": 5,
+     "pairs_donor_eligible_not_near": 4,
+     "hosts_donor_eligible_not_near": 4,
+     "files_donor_eligible_not_near": 4
+    },
+    "E12 ext2": {
+     "hosts_proposed": 19,
+     "pairs": 19,
+     "pairs_near_identical": 0,
+     "pairs_not_near_identical": 19,
+     "hosts_with_not_near_identical": 19,
+     "near_identical_share": 0.0,
+     "strict_signature_pairs": 6,
+     "arity_equal_pairs": 12,
+     "pairs_donor_eligible": 4,
+     "pairs_donor_eligible_not_near": 4,
+     "hosts_donor_eligible_not_near": 4,
+     "files_donor_eligible_not_near": 3
+    },
+    "E12 ext3": {
+     "hosts_proposed": 5,
+     "pairs": 5,
+     "pairs_near_identical": 0,
+     "pairs_not_near_identical": 5,
+     "hosts_with_not_near_identical": 5,
+     "near_identical_share": 0.0,
+     "strict_signature_pairs": 1,
+     "arity_equal_pairs": 3,
+     "pairs_donor_eligible": 1,
+     "pairs_donor_eligible_not_near": 1,
+     "hosts_donor_eligible_not_near": 1,
+     "files_donor_eligible_not_near": 1
+    },
+    "E12 extension (any ext tier)": {
+     "hosts_proposed": 49,
+     "pairs": 49,
+     "pairs_near_identical": 2,
+     "pairs_not_near_identical": 47,
+     "hosts_with_not_near_identical": 47,
+     "near_identical_share": 0.041,
+     "strict_signature_pairs": 23,
+     "arity_equal_pairs": 35,
+     "pairs_donor_eligible": 10,
+     "pairs_donor_eligible_not_near": 9,
+     "hosts_donor_eligible_not_near": 9,
+     "files_donor_eligible_not_near": 6
+    },
+    "name-agree (exact name)": {
+     "hosts_proposed": 113,
+     "pairs": 113,
+     "pairs_near_identical": 23,
+     "pairs_not_near_identical": 90,
+     "hosts_with_not_near_identical": 90,
+     "near_identical_share": 0.204,
+     "strict_signature_pairs": 95,
+     "arity_equal_pairs": 101,
+     "pairs_donor_eligible": 41,
+     "pairs_donor_eligible_not_near": 24,
+     "hosts_donor_eligible_not_near": 24,
+     "files_donor_eligible_not_near": 8
+    },
+    "name-agree after prefix stripping (EV_ P_ A_ T_ PIT_ PTR_)": {
+     "hosts_proposed": 113,
+     "pairs": 121,
+     "pairs_near_identical": 23,
+     "pairs_not_near_identical": 98,
+     "hosts_with_not_near_identical": 91,
+     "near_identical_share": 0.19,
+     "strict_signature_pairs": 95,
+     "arity_equal_pairs": 101,
+     "pairs_donor_eligible": 44,
+     "pairs_donor_eligible_not_near": 27,
+     "hosts_donor_eligible_not_near": 26,
+     "files_donor_eligible_not_near": 8
+    },
+    "fingerprint F0 top-1": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 14,
+     "pairs_not_near_identical": 104,
+     "hosts_with_not_near_identical": 104,
+     "near_identical_share": 0.119,
+     "strict_signature_pairs": 51,
+     "arity_equal_pairs": 107,
+     "pairs_donor_eligible": 54,
+     "pairs_donor_eligible_not_near": 43,
+     "hosts_donor_eligible_not_near": 43,
+     "files_donor_eligible_not_near": 9
+    },
+    "fingerprint F1c top-1": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 13,
+     "pairs_not_near_identical": 105,
+     "hosts_with_not_near_identical": 105,
+     "near_identical_share": 0.11,
+     "strict_signature_pairs": 55,
+     "arity_equal_pairs": 99,
+     "pairs_donor_eligible": 60,
+     "pairs_donor_eligible_not_near": 49,
+     "hosts_donor_eligible_not_near": 49,
+     "files_donor_eligible_not_near": 11
+    }
+   },
+   "headline": {
+    "strong_or_name_not_near_donor_eligible": {
+     "hosts": 25,
+     "files": 9,
+     "pairs": 25
+    },
+    "strong_not_near_donor_eligible": {
+     "hosts": 7,
+     "files": 5,
+     "pairs": 7
+    },
+    "name_agree_exact_not_near_donor_eligible": {
+     "hosts": 24,
+     "files": 8,
+     "pairs": 24
+    },
+    "strong_or_name_or_namestrip_not_near_donor_eligible": {
+     "hosts": 27,
+     "files": 9,
+     "pairs": 28
+    },
+    "any_channel_not_near_donor_eligible": {
+     "hosts": 68,
+     "files": 12,
+     "pairs": 104
+    }
+   },
+   "post_hoc_similarity_alternatives": {
+    "sim<0.99": {
+     "hosts": 38,
+     "files": 11,
+     "pairs": 38
+    },
+    "sim<0.95": {
+     "hosts": 33,
+     "files": 10,
+     "pairs": 33
+    },
+    "sim<0.9": {
+     "hosts": 25,
+     "files": 9,
+     "pairs": 25
+    },
+    "any strong pair, donor-eligible": {
+     "hosts": 15,
+     "files": 5,
+     "pairs": 15
+    }
+   },
+   "donor_ineligibility_reasons_channel_pairs": {
+    "unbound callee (no host, library, helper or macro match)": 166,
+    "callee inactive in host": 4,
+    "helper limits": 4
+   },
+   "donor_ineligibility_reasons_all_pairs": {
+    "unbound callee (no host, library, helper or macro match)": 684,
+    "callee inactive in host": 4,
+    "helper limits": 27
+   },
+   "decoy_candidates_pre_binding": {
+    "unadjusted": {
+     "candidates_pre_binding": 551,
+     "hosts": 68,
+     "files": 9,
+     "distinct_donor_functions": 67
+    },
+    "exclusion_adjusted_proposal_pairs_only": {
+     "candidates_pre_binding": 530,
+     "hosts": 67,
+     "files": 9,
+     "distinct_donor_functions": 65
+    }
+   }
+  },
+  "crispy-doom": {
+   "donor_functions_in_16_files": 248,
+   "confirmatory_hosts": 118,
+   "channels": {
+    "E12 exact": {
+     "hosts_proposed": 54,
+     "pairs": 54,
+     "pairs_near_identical": 54,
+     "pairs_not_near_identical": 0,
+     "hosts_with_not_near_identical": 0,
+     "near_identical_share": 1.0,
+     "strict_signature_pairs": 54,
+     "arity_equal_pairs": 54,
+     "pairs_donor_eligible": 50,
+     "pairs_donor_eligible_not_near": 0,
+     "hosts_donor_eligible_not_near": 0,
+     "files_donor_eligible_not_near": 0
+    },
+    "E12 twin": {
+     "hosts_proposed": 27,
+     "pairs": 27,
+     "pairs_near_identical": 23,
+     "pairs_not_near_identical": 4,
+     "hosts_with_not_near_identical": 4,
+     "near_identical_share": 0.852,
+     "strict_signature_pairs": 27,
+     "arity_equal_pairs": 27,
+     "pairs_donor_eligible": 20,
+     "pairs_donor_eligible_not_near": 2,
+     "hosts_donor_eligible_not_near": 2,
+     "files_donor_eligible_not_near": 2
+    },
+    "E12 xtwin": {
+     "hosts_proposed": 8,
+     "pairs": 8,
+     "pairs_near_identical": 5,
+     "pairs_not_near_identical": 3,
+     "hosts_with_not_near_identical": 3,
+     "near_identical_share": 0.625,
+     "strict_signature_pairs": 4,
+     "arity_equal_pairs": 4,
+     "pairs_donor_eligible": 6,
+     "pairs_donor_eligible_not_near": 1,
+     "hosts_donor_eligible_not_near": 1,
+     "files_donor_eligible_not_near": 1
+    },
+    "E12 seed": null,
+    "E12 strong (any strong tier)": {
+     "hosts_proposed": 89,
+     "pairs": 89,
+     "pairs_near_identical": 82,
+     "pairs_not_near_identical": 7,
+     "hosts_with_not_near_identical": 7,
+     "near_identical_share": 0.921,
+     "strict_signature_pairs": 85,
+     "arity_equal_pairs": 85,
+     "pairs_donor_eligible": 76,
+     "pairs_donor_eligible_not_near": 3,
+     "hosts_donor_eligible_not_near": 3,
+     "files_donor_eligible_not_near": 2
+    },
+    "E12 ext1": {
+     "hosts_proposed": 9,
+     "pairs": 9,
+     "pairs_near_identical": 5,
+     "pairs_not_near_identical": 4,
+     "hosts_with_not_near_identical": 4,
+     "near_identical_share": 0.556,
+     "strict_signature_pairs": 8,
+     "arity_equal_pairs": 8,
+     "pairs_donor_eligible": 7,
+     "pairs_donor_eligible_not_near": 2,
+     "hosts_donor_eligible_not_near": 2,
+     "files_donor_eligible_not_near": 1
+    },
+    "E12 ext2": {
+     "hosts_proposed": 11,
+     "pairs": 11,
+     "pairs_near_identical": 1,
+     "pairs_not_near_identical": 10,
+     "hosts_with_not_near_identical": 10,
+     "near_identical_share": 0.091,
+     "strict_signature_pairs": 7,
+     "arity_equal_pairs": 7,
+     "pairs_donor_eligible": 6,
+     "pairs_donor_eligible_not_near": 5,
+     "hosts_donor_eligible_not_near": 5,
+     "files_donor_eligible_not_near": 2
+    },
+    "E12 ext3": null,
+    "E12 extension (any ext tier)": {
+     "hosts_proposed": 22,
+     "pairs": 22,
+     "pairs_near_identical": 7,
+     "pairs_not_near_identical": 15,
+     "hosts_with_not_near_identical": 15,
+     "near_identical_share": 0.318,
+     "strict_signature_pairs": 16,
+     "arity_equal_pairs": 16,
+     "pairs_donor_eligible": 15,
+     "pairs_donor_eligible_not_near": 8,
+     "hosts_donor_eligible_not_near": 8,
+     "files_donor_eligible_not_near": 3
+    },
+    "name-agree (exact name)": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 91,
+     "pairs_not_near_identical": 27,
+     "hosts_with_not_near_identical": 27,
+     "near_identical_share": 0.771,
+     "strict_signature_pairs": 110,
+     "arity_equal_pairs": 110,
+     "pairs_donor_eligible": 94,
+     "pairs_donor_eligible_not_near": 12,
+     "hosts_donor_eligible_not_near": 12,
+     "files_donor_eligible_not_near": 6
+    },
+    "name-agree after prefix stripping (EV_ P_ A_ T_ PIT_ PTR_)": {
+     "hosts_proposed": 118,
+     "pairs": 124,
+     "pairs_near_identical": 91,
+     "pairs_not_near_identical": 33,
+     "hosts_with_not_near_identical": 31,
+     "near_identical_share": 0.734,
+     "strict_signature_pairs": 110,
+     "arity_equal_pairs": 110,
+     "pairs_donor_eligible": 99,
+     "pairs_donor_eligible_not_near": 17,
+     "hosts_donor_eligible_not_near": 16,
+     "files_donor_eligible_not_near": 7
+    },
+    "fingerprint F0 top-1": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 85,
+     "pairs_not_near_identical": 33,
+     "hosts_with_not_near_identical": 33,
+     "near_identical_share": 0.72,
+     "strict_signature_pairs": 104,
+     "arity_equal_pairs": 114,
+     "pairs_donor_eligible": 100,
+     "pairs_donor_eligible_not_near": 24,
+     "hosts_donor_eligible_not_near": 24,
+     "files_donor_eligible_not_near": 8
+    },
+    "fingerprint F1c top-1": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 88,
+     "pairs_not_near_identical": 30,
+     "hosts_with_not_near_identical": 30,
+     "near_identical_share": 0.746,
+     "strict_signature_pairs": 99,
+     "arity_equal_pairs": 109,
+     "pairs_donor_eligible": 99,
+     "pairs_donor_eligible_not_near": 20,
+     "hosts_donor_eligible_not_near": 20,
+     "files_donor_eligible_not_near": 8
+    }
+   },
+   "headline": {
+    "strong_or_name_not_near_donor_eligible": {
+     "hosts": 13,
+     "files": 6,
+     "pairs": 13
+    },
+    "strong_not_near_donor_eligible": {
+     "hosts": 3,
+     "files": 2,
+     "pairs": 3
+    },
+    "name_agree_exact_not_near_donor_eligible": {
+     "hosts": 12,
+     "files": 6,
+     "pairs": 12
+    },
+    "strong_or_name_or_namestrip_not_near_donor_eligible": {
+     "hosts": 17,
+     "files": 7,
+     "pairs": 18
+    },
+    "any_channel_not_near_donor_eligible": {
+     "hosts": 30,
+     "files": 9,
+     "pairs": 43
+    }
+   },
+   "post_hoc_similarity_alternatives": {
+    "sim<0.99": {
+     "hosts": 39,
+     "files": 13,
+     "pairs": 39
+    },
+    "sim<0.95": {
+     "hosts": 24,
+     "files": 9,
+     "pairs": 24
+    },
+    "sim<0.9": {
+     "hosts": 13,
+     "files": 6,
+     "pairs": 13
+    },
+    "any strong pair, donor-eligible": {
+     "hosts": 76,
+     "files": 15,
+     "pairs": 76
+    }
+   },
+   "donor_ineligibility_reasons_channel_pairs": {
+    "unbound callee (no host, library, helper or macro match)": 28,
+    "callee inactive in host": 2
+   },
+   "donor_ineligibility_reasons_all_pairs": {
+    "unbound callee (no host, library, helper or macro match)": 116,
+    "callee inactive in host": 13
+   },
+   "decoy_candidates_pre_binding": {
+    "unadjusted": {
+     "candidates_pre_binding": 662,
+     "hosts": 66,
+     "files": 11,
+     "distinct_donor_functions": 88
+    },
+    "exclusion_adjusted_proposal_pairs_only": {
+     "candidates_pre_binding": 651,
+     "hosts": 66,
+     "files": 11,
+     "distinct_donor_functions": 88
+    }
+   }
+  },
+  "doomretro": {
+   "donor_functions_in_16_files": 397,
+   "confirmatory_hosts": 118,
+   "channels": {
+    "E12 exact": null,
+    "E12 twin": {
+     "hosts_proposed": 3,
+     "pairs": 3,
+     "pairs_near_identical": 1,
+     "pairs_not_near_identical": 2,
+     "hosts_with_not_near_identical": 2,
+     "near_identical_share": 0.333,
+     "strict_signature_pairs": 1,
+     "arity_equal_pairs": 3,
+     "pairs_donor_eligible": 1,
+     "pairs_donor_eligible_not_near": 1,
+     "hosts_donor_eligible_not_near": 1,
+     "files_donor_eligible_not_near": 1
+    },
+    "E12 xtwin": {
+     "hosts_proposed": 13,
+     "pairs": 13,
+     "pairs_near_identical": 0,
+     "pairs_not_near_identical": 13,
+     "hosts_with_not_near_identical": 13,
+     "near_identical_share": 0.0,
+     "strict_signature_pairs": 3,
+     "arity_equal_pairs": 8,
+     "pairs_donor_eligible": 0,
+     "pairs_donor_eligible_not_near": 0,
+     "hosts_donor_eligible_not_near": 0,
+     "files_donor_eligible_not_near": 0
+    },
+    "E12 seed": {
+     "hosts_proposed": 6,
+     "pairs": 6,
+     "pairs_near_identical": 1,
+     "pairs_not_near_identical": 5,
+     "hosts_with_not_near_identical": 5,
+     "near_identical_share": 0.167,
+     "strict_signature_pairs": 2,
+     "arity_equal_pairs": 4,
+     "pairs_donor_eligible": 3,
+     "pairs_donor_eligible_not_near": 2,
+     "hosts_donor_eligible_not_near": 2,
+     "files_donor_eligible_not_near": 2
+    },
+    "E12 strong (any strong tier)": {
+     "hosts_proposed": 22,
+     "pairs": 22,
+     "pairs_near_identical": 2,
+     "pairs_not_near_identical": 20,
+     "hosts_with_not_near_identical": 20,
+     "near_identical_share": 0.091,
+     "strict_signature_pairs": 6,
+     "arity_equal_pairs": 15,
+     "pairs_donor_eligible": 4,
+     "pairs_donor_eligible_not_near": 3,
+     "hosts_donor_eligible_not_near": 3,
+     "files_donor_eligible_not_near": 3
+    },
+    "E12 ext1": {
+     "hosts_proposed": 31,
+     "pairs": 31,
+     "pairs_near_identical": 0,
+     "pairs_not_near_identical": 31,
+     "hosts_with_not_near_identical": 31,
+     "near_identical_share": 0.0,
+     "strict_signature_pairs": 3,
+     "arity_equal_pairs": 16,
+     "pairs_donor_eligible": 12,
+     "pairs_donor_eligible_not_near": 12,
+     "hosts_donor_eligible_not_near": 12,
+     "files_donor_eligible_not_near": 6
+    },
+    "E12 ext2": {
+     "hosts_proposed": 17,
+     "pairs": 17,
+     "pairs_near_identical": 0,
+     "pairs_not_near_identical": 17,
+     "hosts_with_not_near_identical": 17,
+     "near_identical_share": 0.0,
+     "strict_signature_pairs": 3,
+     "arity_equal_pairs": 6,
+     "pairs_donor_eligible": 6,
+     "pairs_donor_eligible_not_near": 6,
+     "hosts_donor_eligible_not_near": 6,
+     "files_donor_eligible_not_near": 5
+    },
+    "E12 ext3": {
+     "hosts_proposed": 6,
+     "pairs": 6,
+     "pairs_near_identical": 0,
+     "pairs_not_near_identical": 6,
+     "hosts_with_not_near_identical": 6,
+     "near_identical_share": 0.0,
+     "strict_signature_pairs": 0,
+     "arity_equal_pairs": 2,
+     "pairs_donor_eligible": 1,
+     "pairs_donor_eligible_not_near": 1,
+     "hosts_donor_eligible_not_near": 1,
+     "files_donor_eligible_not_near": 1
+    },
+    "E12 extension (any ext tier)": {
+     "hosts_proposed": 54,
+     "pairs": 54,
+     "pairs_near_identical": 0,
+     "pairs_not_near_identical": 54,
+     "hosts_with_not_near_identical": 54,
+     "near_identical_share": 0.0,
+     "strict_signature_pairs": 6,
+     "arity_equal_pairs": 24,
+     "pairs_donor_eligible": 19,
+     "pairs_donor_eligible_not_near": 19,
+     "hosts_donor_eligible_not_near": 19,
+     "files_donor_eligible_not_near": 7
+    },
+    "name-agree (exact name)": {
+     "hosts_proposed": 109,
+     "pairs": 109,
+     "pairs_near_identical": 2,
+     "pairs_not_near_identical": 107,
+     "hosts_with_not_near_identical": 107,
+     "near_identical_share": 0.018,
+     "strict_signature_pairs": 21,
+     "arity_equal_pairs": 66,
+     "pairs_donor_eligible": 32,
+     "pairs_donor_eligible_not_near": 31,
+     "hosts_donor_eligible_not_near": 31,
+     "files_donor_eligible_not_near": 10
+    },
+    "name-agree after prefix stripping (EV_ P_ A_ T_ PIT_ PTR_)": {
+     "hosts_proposed": 109,
+     "pairs": 117,
+     "pairs_near_identical": 2,
+     "pairs_not_near_identical": 115,
+     "hosts_with_not_near_identical": 107,
+     "near_identical_share": 0.017,
+     "strict_signature_pairs": 21,
+     "arity_equal_pairs": 66,
+     "pairs_donor_eligible": 36,
+     "pairs_donor_eligible_not_near": 35,
+     "hosts_donor_eligible_not_near": 33,
+     "files_donor_eligible_not_near": 10
+    },
+    "fingerprint F0 top-1": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 1,
+     "pairs_not_near_identical": 117,
+     "hosts_with_not_near_identical": 117,
+     "near_identical_share": 0.008,
+     "strict_signature_pairs": 13,
+     "arity_equal_pairs": 92,
+     "pairs_donor_eligible": 28,
+     "pairs_donor_eligible_not_near": 28,
+     "hosts_donor_eligible_not_near": 28,
+     "files_donor_eligible_not_near": 10
+    },
+    "fingerprint F1c top-1": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 0,
+     "pairs_not_near_identical": 118,
+     "hosts_with_not_near_identical": 118,
+     "near_identical_share": 0.0,
+     "strict_signature_pairs": 10,
+     "arity_equal_pairs": 58,
+     "pairs_donor_eligible": 42,
+     "pairs_donor_eligible_not_near": 42,
+     "hosts_donor_eligible_not_near": 42,
+     "files_donor_eligible_not_near": 11
+    }
+   },
+   "headline": {
+    "strong_or_name_not_near_donor_eligible": {
+     "hosts": 32,
+     "files": 10,
+     "pairs": 32
+    },
+    "strong_not_near_donor_eligible": {
+     "hosts": 3,
+     "files": 3,
+     "pairs": 3
+    },
+    "name_agree_exact_not_near_donor_eligible": {
+     "hosts": 31,
+     "files": 10,
+     "pairs": 31
+    },
+    "strong_or_name_or_namestrip_not_near_donor_eligible": {
+     "hosts": 34,
+     "files": 10,
+     "pairs": 36
+    },
+    "any_channel_not_near_donor_eligible": {
+     "hosts": 75,
+     "files": 12,
+     "pairs": 111
+    }
+   },
+   "post_hoc_similarity_alternatives": {
+    "sim<0.99": {
+     "hosts": 33,
+     "files": 10,
+     "pairs": 33
+    },
+    "sim<0.95": {
+     "hosts": 33,
+     "files": 10,
+     "pairs": 33
+    },
+    "sim<0.9": {
+     "hosts": 32,
+     "files": 10,
+     "pairs": 32
+    },
+    "any strong pair, donor-eligible": {
+     "hosts": 4,
+     "files": 3,
+     "pairs": 4
+    }
+   },
+   "donor_ineligibility_reasons_channel_pairs": {
+    "unbound callee (no host, library, helper or macro match)": 237,
+    "helper limits": 1,
+    "callee inactive in host": 1
+   },
+   "donor_ineligibility_reasons_all_pairs": {
+    "unbound callee (no host, library, helper or macro match)": 381,
+    "helper limits": 7,
+    "callee inactive in host": 1
+   },
+   "decoy_candidates_pre_binding": {
+    "unadjusted": {
+     "candidates_pre_binding": 47,
+     "hosts": 23,
+     "files": 6,
+     "distinct_donor_functions": 14
+    },
+    "exclusion_adjusted_proposal_pairs_only": {
+     "candidates_pre_binding": 45,
+     "hosts": 23,
+     "files": 6,
+     "distinct_donor_functions": 14
+    }
+   }
+  },
+  "doomgeneric": {
+   "donor_functions_in_16_files": 231,
+   "confirmatory_hosts": 118,
+   "channels": {
+    "E12 exact": {
+     "hosts_proposed": 95,
+     "pairs": 95,
+     "pairs_near_identical": 95,
+     "pairs_not_near_identical": 0,
+     "hosts_with_not_near_identical": 0,
+     "near_identical_share": 1.0,
+     "strict_signature_pairs": 95,
+     "arity_equal_pairs": 95,
+     "pairs_donor_eligible": 93,
+     "pairs_donor_eligible_not_near": 0,
+     "hosts_donor_eligible_not_near": 0,
+     "files_donor_eligible_not_near": 0
+    },
+    "E12 twin": {
+     "hosts_proposed": 15,
+     "pairs": 15,
+     "pairs_near_identical": 15,
+     "pairs_not_near_identical": 0,
+     "hosts_with_not_near_identical": 0,
+     "near_identical_share": 1.0,
+     "strict_signature_pairs": 15,
+     "arity_equal_pairs": 15,
+     "pairs_donor_eligible": 14,
+     "pairs_donor_eligible_not_near": 0,
+     "hosts_donor_eligible_not_near": 0,
+     "files_donor_eligible_not_near": 0
+    },
+    "E12 xtwin": null,
+    "E12 seed": null,
+    "E12 strong (any strong tier)": {
+     "hosts_proposed": 110,
+     "pairs": 110,
+     "pairs_near_identical": 110,
+     "pairs_not_near_identical": 0,
+     "hosts_with_not_near_identical": 0,
+     "near_identical_share": 1.0,
+     "strict_signature_pairs": 110,
+     "arity_equal_pairs": 110,
+     "pairs_donor_eligible": 107,
+     "pairs_donor_eligible_not_near": 0,
+     "hosts_donor_eligible_not_near": 0,
+     "files_donor_eligible_not_near": 0
+    },
+    "E12 ext1": {
+     "hosts_proposed": 6,
+     "pairs": 6,
+     "pairs_near_identical": 4,
+     "pairs_not_near_identical": 2,
+     "hosts_with_not_near_identical": 2,
+     "near_identical_share": 0.667,
+     "strict_signature_pairs": 6,
+     "arity_equal_pairs": 6,
+     "pairs_donor_eligible": 6,
+     "pairs_donor_eligible_not_near": 2,
+     "hosts_donor_eligible_not_near": 2,
+     "files_donor_eligible_not_near": 1
+    },
+    "E12 ext2": null,
+    "E12 ext3": null,
+    "E12 extension (any ext tier)": {
+     "hosts_proposed": 8,
+     "pairs": 8,
+     "pairs_near_identical": 6,
+     "pairs_not_near_identical": 2,
+     "hosts_with_not_near_identical": 2,
+     "near_identical_share": 0.75,
+     "strict_signature_pairs": 8,
+     "arity_equal_pairs": 8,
+     "pairs_donor_eligible": 8,
+     "pairs_donor_eligible_not_near": 2,
+     "hosts_donor_eligible_not_near": 2,
+     "files_donor_eligible_not_near": 1
+    },
+    "name-agree (exact name)": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 116,
+     "pairs_not_near_identical": 2,
+     "hosts_with_not_near_identical": 2,
+     "near_identical_share": 0.983,
+     "strict_signature_pairs": 118,
+     "arity_equal_pairs": 118,
+     "pairs_donor_eligible": 115,
+     "pairs_donor_eligible_not_near": 2,
+     "hosts_donor_eligible_not_near": 2,
+     "files_donor_eligible_not_near": 1
+    },
+    "name-agree after prefix stripping (EV_ P_ A_ T_ PIT_ PTR_)": {
+     "hosts_proposed": 118,
+     "pairs": 124,
+     "pairs_near_identical": 116,
+     "pairs_not_near_identical": 8,
+     "hosts_with_not_near_identical": 8,
+     "near_identical_share": 0.935,
+     "strict_signature_pairs": 118,
+     "arity_equal_pairs": 118,
+     "pairs_donor_eligible": 121,
+     "pairs_donor_eligible_not_near": 8,
+     "hosts_donor_eligible_not_near": 8,
+     "files_donor_eligible_not_near": 3
+    },
+    "fingerprint F0 top-1": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 115,
+     "pairs_not_near_identical": 3,
+     "hosts_with_not_near_identical": 3,
+     "near_identical_share": 0.975,
+     "strict_signature_pairs": 118,
+     "arity_equal_pairs": 118,
+     "pairs_donor_eligible": 115,
+     "pairs_donor_eligible_not_near": 3,
+     "hosts_donor_eligible_not_near": 3,
+     "files_donor_eligible_not_near": 1
+    },
+    "fingerprint F1c top-1": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 113,
+     "pairs_not_near_identical": 5,
+     "hosts_with_not_near_identical": 5,
+     "near_identical_share": 0.958,
+     "strict_signature_pairs": 118,
+     "arity_equal_pairs": 118,
+     "pairs_donor_eligible": 115,
+     "pairs_donor_eligible_not_near": 5,
+     "hosts_donor_eligible_not_near": 5,
+     "files_donor_eligible_not_near": 3
+    }
+   },
+   "headline": {
+    "strong_or_name_not_near_donor_eligible": {
+     "hosts": null,
+     "files": null,
+     "pairs": null
+    },
+    "strong_not_near_donor_eligible": {
+     "hosts": null,
+     "files": null,
+     "pairs": null
+    },
+    "name_agree_exact_not_near_donor_eligible": {
+     "hosts": null,
+     "files": null,
+     "pairs": null
+    },
+    "strong_or_name_or_namestrip_not_near_donor_eligible": {
+     "hosts": 8,
+     "files": 3,
+     "pairs": 8
+    },
+    "any_channel_not_near_donor_eligible": {
+     "hosts": 11,
+     "files": 5,
+     "pairs": 14
+    }
+   },
+   "post_hoc_similarity_alternatives": {
+    "sim<0.99": {
+     "hosts": 18,
+     "files": 8,
+     "pairs": 18
+    },
+    "sim<0.95": {
+     "hosts": 8,
+     "files": 5,
+     "pairs": 8
+    },
+    "sim<0.9": {
+     "hosts": null,
+     "files": null,
+     "pairs": null
+    },
+    "any strong pair, donor-eligible": {
+     "hosts": 107,
+     "files": 15,
+     "pairs": 107
+    }
+   },
+   "donor_ineligibility_reasons_channel_pairs": {
+    "unbound callee (no host, library, helper or macro match)": 3
+   },
+   "donor_ineligibility_reasons_all_pairs": {
+    "unbound callee (no host, library, helper or macro match)": 5,
+    "callee inactive in host": 11
+   },
+   "decoy_candidates_pre_binding": {
+    "unadjusted": {
+     "candidates_pre_binding": 821,
+     "hosts": 71,
+     "files": 10,
+     "distinct_donor_functions": 109
+    },
+    "exclusion_adjusted_proposal_pairs_only": {
+     "candidates_pre_binding": 812,
+     "hosts": 71,
+     "files": 10,
+     "distinct_donor_functions": 109
+    }
+   }
+  },
+  "doom-ascii": {
+   "donor_functions_in_16_files": 231,
+   "confirmatory_hosts": 118,
+   "channels": {
+    "E12 exact": {
+     "hosts_proposed": 67,
+     "pairs": 67,
+     "pairs_near_identical": 67,
+     "pairs_not_near_identical": 0,
+     "hosts_with_not_near_identical": 0,
+     "near_identical_share": 1.0,
+     "strict_signature_pairs": 67,
+     "arity_equal_pairs": 67,
+     "pairs_donor_eligible": 67,
+     "pairs_donor_eligible_not_near": 0,
+     "hosts_donor_eligible_not_near": 0,
+     "files_donor_eligible_not_near": 0
+    },
+    "E12 twin": {
+     "hosts_proposed": 40,
+     "pairs": 40,
+     "pairs_near_identical": 40,
+     "pairs_not_near_identical": 0,
+     "hosts_with_not_near_identical": 0,
+     "near_identical_share": 1.0,
+     "strict_signature_pairs": 9,
+     "arity_equal_pairs": 40,
+     "pairs_donor_eligible": 38,
+     "pairs_donor_eligible_not_near": 0,
+     "hosts_donor_eligible_not_near": 0,
+     "files_donor_eligible_not_near": 0
+    },
+    "E12 xtwin": null,
+    "E12 seed": null,
+    "E12 strong (any strong tier)": {
+     "hosts_proposed": 107,
+     "pairs": 107,
+     "pairs_near_identical": 107,
+     "pairs_not_near_identical": 0,
+     "hosts_with_not_near_identical": 0,
+     "near_identical_share": 1.0,
+     "strict_signature_pairs": 76,
+     "arity_equal_pairs": 107,
+     "pairs_donor_eligible": 105,
+     "pairs_donor_eligible_not_near": 0,
+     "hosts_donor_eligible_not_near": 0,
+     "files_donor_eligible_not_near": 0
+    },
+    "E12 ext1": {
+     "hosts_proposed": 10,
+     "pairs": 10,
+     "pairs_near_identical": 7,
+     "pairs_not_near_identical": 3,
+     "hosts_with_not_near_identical": 3,
+     "near_identical_share": 0.7,
+     "strict_signature_pairs": 7,
+     "arity_equal_pairs": 10,
+     "pairs_donor_eligible": 9,
+     "pairs_donor_eligible_not_near": 2,
+     "hosts_donor_eligible_not_near": 2,
+     "files_donor_eligible_not_near": 1
+    },
+    "E12 ext2": null,
+    "E12 ext3": null,
+    "E12 extension (any ext tier)": {
+     "hosts_proposed": 11,
+     "pairs": 11,
+     "pairs_near_identical": 8,
+     "pairs_not_near_identical": 3,
+     "hosts_with_not_near_identical": 3,
+     "near_identical_share": 0.727,
+     "strict_signature_pairs": 7,
+     "arity_equal_pairs": 11,
+     "pairs_donor_eligible": 10,
+     "pairs_donor_eligible_not_near": 2,
+     "hosts_donor_eligible_not_near": 2,
+     "files_donor_eligible_not_near": 1
+    },
+    "name-agree (exact name)": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 115,
+     "pairs_not_near_identical": 3,
+     "hosts_with_not_near_identical": 3,
+     "near_identical_share": 0.975,
+     "strict_signature_pairs": 83,
+     "arity_equal_pairs": 118,
+     "pairs_donor_eligible": 115,
+     "pairs_donor_eligible_not_near": 2,
+     "hosts_donor_eligible_not_near": 2,
+     "files_donor_eligible_not_near": 1
+    },
+    "name-agree after prefix stripping (EV_ P_ A_ T_ PIT_ PTR_)": {
+     "hosts_proposed": 118,
+     "pairs": 124,
+     "pairs_near_identical": 115,
+     "pairs_not_near_identical": 9,
+     "hosts_with_not_near_identical": 9,
+     "near_identical_share": 0.927,
+     "strict_signature_pairs": 83,
+     "arity_equal_pairs": 118,
+     "pairs_donor_eligible": 121,
+     "pairs_donor_eligible_not_near": 8,
+     "hosts_donor_eligible_not_near": 8,
+     "files_donor_eligible_not_near": 3
+    },
+    "fingerprint F0 top-1": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 113,
+     "pairs_not_near_identical": 5,
+     "hosts_with_not_near_identical": 5,
+     "near_identical_share": 0.958,
+     "strict_signature_pairs": 83,
+     "arity_equal_pairs": 118,
+     "pairs_donor_eligible": 115,
+     "pairs_donor_eligible_not_near": 4,
+     "hosts_donor_eligible_not_near": 4,
+     "files_donor_eligible_not_near": 2
+    },
+    "fingerprint F1c top-1": {
+     "hosts_proposed": 118,
+     "pairs": 118,
+     "pairs_near_identical": 109,
+     "pairs_not_near_identical": 9,
+     "hosts_with_not_near_identical": 9,
+     "near_identical_share": 0.924,
+     "strict_signature_pairs": 82,
+     "arity_equal_pairs": 118,
+     "pairs_donor_eligible": 115,
+     "pairs_donor_eligible_not_near": 8,
+     "hosts_donor_eligible_not_near": 8,
+     "files_donor_eligible_not_near": 3
+    }
+   },
+   "headline": {
+    "strong_or_name_not_near_donor_eligible": {
+     "hosts": null,
+     "files": null,
+     "pairs": null
+    },
+    "strong_not_near_donor_eligible": {
+     "hosts": null,
+     "files": null,
+     "pairs": null
+    },
+    "name_agree_exact_not_near_donor_eligible": {
+     "hosts": null,
+     "files": null,
+     "pairs": null
+    },
+    "strong_or_name_or_namestrip_not_near_donor_eligible": {
+     "hosts": 8,
+     "files": 3,
+     "pairs": 8
+    },
+    "any_channel_not_near_donor_eligible": {
+     "hosts": 13,
+     "files": 4,
+     "pairs": 18
+    }
+   },
+   "post_hoc_similarity_alternatives": {
+    "sim<0.99": {
+     "hosts": 27,
+     "files": 9,
+     "pairs": 27
+    },
+    "sim<0.95": {
+     "hosts": 8,
+     "files": 5,
+     "pairs": 8
+    },
+    "sim<0.9": {
+     "hosts": null,
+     "files": null,
+     "pairs": null
+    },
+    "any strong pair, donor-eligible": {
+     "hosts": 105,
+     "files": 15,
+     "pairs": 105
+    }
+   },
+   "donor_ineligibility_reasons_channel_pairs": {
+    "unbound callee (no host, library, helper or macro match)": 3
+   },
+   "donor_ineligibility_reasons_all_pairs": {
+    "unbound callee (no host, library, helper or macro match)": 3,
+    "callee inactive in host": 10
+   },
+   "decoy_candidates_pre_binding": {
+    "unadjusted": {
+     "candidates_pre_binding": 754,
+     "hosts": 53,
+     "files": 9,
+     "distinct_donor_functions": 90
+    },
+    "exclusion_adjusted_proposal_pairs_only": {
+     "candidates_pre_binding": 746,
+     "hosts": 53,
+     "files": 9,
+     "distinct_donor_functions": 90
+    }
+   }
+  }
+ },
+ "stage_b_donors": [
+  "dsda-doom",
+  "doomretro"
+ ],
+ "stage_b_meta": {
+  "dsda-doom": {
+   "sealed_sha256": "436caa734e39a29b0329adb2ca590a7950f207aaea71d3721e47fc7e7df5b64e",
+   "pairs_bind_tested": 1701,
+   "shim": "e20_shim_ds.h",
+   "shim_lines": 86
+  },
+  "doomretro": {
+   "sealed_sha256": "d94c047d293c15d83749ec9d1d5e4c6e828d1cf8a11129d800a8d651efe7f4ab",
+   "pairs_bind_tested": 157,
+   "shim": "e20_shim_dr.h",
+   "shim_lines": 13
+  }
+ },
+ "stage_b": {
+  "dsda-doom": {
+   "tiers_and_channels": {
+    "E12 exact": null,
+    "E12 twin": {
+     "hosts_proposed": 13,
+     "pairs_donor_eligible": 6,
+     "pairs_bound": 2,
+     "hosts_with_bound": 2,
+     "bind_rate": 0.3333,
+     "pairs_bound_not_near": 0,
+     "hosts_bound_not_near": 0,
+     "files_bound_not_near": 0
+    },
+    "E12 xtwin": {
+     "hosts_proposed": 28,
+     "pairs_donor_eligible": 9,
+     "pairs_bound": 2,
+     "hosts_with_bound": 2,
+     "bind_rate": 0.2222,
+     "pairs_bound_not_near": 2,
+     "hosts_bound_not_near": 2,
+     "files_bound_not_near": 2
+    },
+    "E12 seed": null,
+    "E12 strong (any strong tier)": {
+     "hosts_proposed": 44,
+     "pairs_donor_eligible": 17,
+     "pairs_bound": 5,
+     "hosts_with_bound": 5,
+     "bind_rate": 0.2941,
+     "pairs_bound_not_near": 2,
+     "hosts_bound_not_near": 2,
+     "files_bound_not_near": 2
+    },
+    "E12 ext1": {
+     "hosts_proposed": 23,
+     "pairs_donor_eligible": 4,
+     "pairs_bound": 0,
+     "hosts_with_bound": 0,
+     "bind_rate": 0.0,
+     "pairs_bound_not_near": 0,
+     "hosts_bound_not_near": 0,
+     "files_bound_not_near": 0
+    },
+    "E12 ext2": {
+     "hosts_proposed": 14,
+     "pairs_donor_eligible": 4,
+     "pairs_bound": 0,
+     "hosts_with_bound": 0,
+     "bind_rate": 0.0,
+     "pairs_bound_not_near": 0,
+     "hosts_bound_not_near": 0,
+     "files_bound_not_near": 0
+    },
+    "E12 ext3": {
+     "hosts_proposed": 5,
+     "pairs_donor_eligible": 1,
+     "pairs_bound": 0,
+     "hosts_with_bound": 0,
+     "bind_rate": 0.0,
+     "pairs_bound_not_near": 0,
+     "hosts_bound_not_near": 0,
+     "files_bound_not_near": 0
+    },
+    "E12 extension (any ext tier)": {
+     "hosts_proposed": 42,
+     "pairs_donor_eligible": 9,
+     "pairs_bound": 0,
+     "hosts_with_bound": 0,
+     "bind_rate": 0.0,
+     "pairs_bound_not_near": 0,
+     "hosts_bound_not_near": 0,
+     "files_bound_not_near": 0
+    },
+    "name-agree (exact name)": {
+     "hosts_proposed": 111,
+     "pairs_donor_eligible": 42,
+     "pairs_bound": 13,
+     "hosts_with_bound": 13,
+     "bind_rate": 0.3095,
+     "pairs_bound_not_near": 5,
+     "hosts_bound_not_near": 5,
+     "files_bound_not_near": 3
+    },
+    "name-agree after prefix stripping (EV_ P_ A_ T_ PIT_ PTR_)": {
+     "hosts_proposed": 112,
+     "pairs_donor_eligible": 46,
+     "pairs_bound": 13,
+     "hosts_with_bound": 13,
+     "bind_rate": 0.2826,
+     "pairs_bound_not_near": 5,
+     "hosts_bound_not_near": 5,
+     "files_bound_not_near": 3
+    },
+    "fingerprint F0 top-1": {
+     "hosts_proposed": 118,
+     "pairs_donor_eligible": 37,
+     "pairs_bound": 9,
+     "hosts_with_bound": 9,
+     "bind_rate": 0.2432,
+     "pairs_bound_not_near": 5,
+     "hosts_bound_not_near": 5,
+     "files_bound_not_near": 5
+    },
+    "fingerprint F1c top-1": {
+     "hosts_proposed": 118,
+     "pairs_donor_eligible": 45,
+     "pairs_bound": 12,
+     "hosts_with_bound": 12,
+     "bind_rate": 0.2667,
+     "pairs_bound_not_near": 8,
+     "hosts_bound_not_near": 8,
+     "files_bound_not_near": 5
+    }
+   },
+   "bind_rate_by_donor_struct_field_use_channel_pairs": {
+    "fields none": null,
+    "fields all in host": {
+     "hosts": 46,
+     "pairs": 68,
+     "bound": 22,
+     "rate": 0.3235
+    },
+    "fields some missing": {
+     "hosts": 39,
+     "pairs": 46,
+     "bound": 0,
+     "rate": 0.0
+    }
+   },
+   "bind_rate_by_donor_struct_field_use_decoy_candidates": {
+    "fields none": {
+     "hosts": 20,
+     "pairs": 46,
+     "bound": 31,
+     "rate": 0.6739
+    },
+    "fields all in host": {
+     "hosts": 62,
+     "pairs": 782,
+     "bound": 208,
+     "rate": 0.266
+    },
+    "fields some missing": {
+     "hosts": 58,
+     "pairs": 777,
+     "bound": 0,
+     "rate": 0.0
+    }
+   },
+   "decoy_candidates": {
+    "unadjusted": {
+     "candidates_pre_binding": 1605,
+     "candidates_bound": 239,
+     "hosts_with_bound": 46,
+     "files_with_bound": 8,
+     "distinct_donor_functions_bound": 30,
+     "bind_rate": 0.1489
+    },
+    "exclusion_adjusted_proposal_pairs_only": {
+     "candidates_pre_binding": 1585,
+     "candidates_bound": 234,
+     "hosts_with_bound": 45,
+     "files_with_bound": 8,
+     "distinct_donor_functions_bound": 28,
+     "bind_rate": 0.1476
+    }
+   },
+   "binder_failures_by_category": {
+    "all": {
+     "undeclared identifier": 670,
+     "missing struct field": 645,
+     "arity/type mismatch": 111,
+     "other": 18
+    },
+    "channel_pairs": {
+     "undeclared identifier": 37,
+     "missing struct field": 36,
+     "arity/type mismatch": 10,
+     "other": 10
+    },
+    "decoy_candidates_only": {
+     "missing struct field": 609,
+     "undeclared identifier": 633,
+     "arity/type mismatch": 101,
+     "other": 8
+    }
+   },
+   "headline_sets": {
+    "strong_or_name_bound_not_near_0_90": {
+     "hosts": 5,
+     "files": 3,
+     "pairs": 5
+    },
+    "strong_or_name_bound_sim_lt_0_95": {
+     "hosts": 8,
+     "files": 3,
+     "pairs": 8
+    },
+    "strong_or_name_bound_sim_lt_0_99": {
+     "hosts": 12,
+     "files": 4,
+     "pairs": 12
+    },
+    "strong_bound_not_near_0_90": {
+     "hosts": null,
+     "files": null,
+     "pairs": null
+    },
+    "any_bound_strong_pair": {
+     "hosts": 5,
+     "files": 3,
+     "pairs": 5
+    },
+    "name_agree_bound_not_near_0_90": {
+     "hosts": 5,
+     "files": 3,
+     "pairs": 5
+    }
+   }
+  },
+  "doomretro": {
+   "tiers_and_channels": {
+    "E12 exact": null,
+    "E12 twin": {
+     "hosts_proposed": 3,
+     "pairs_donor_eligible": 1,
+     "pairs_bound": 1,
+     "hosts_with_bound": 1,
+     "bind_rate": 1.0,
+     "pairs_bound_not_near": 1,
+     "hosts_bound_not_near": 1,
+     "files_bound_not_near": 1
+    },
+    "E12 xtwin": {
+     "hosts_proposed": 13,
+     "pairs_donor_eligible": 0,
+     "pairs_bound": 0,
+     "hosts_with_bound": 0,
+     "bind_rate": null,
+     "pairs_bound_not_near": 0,
+     "hosts_bound_not_near": 0,
+     "files_bound_not_near": 0
+    },
+    "E12 seed": {
+     "hosts_proposed": 6,
+     "pairs_donor_eligible": 3,
+     "pairs_bound": 0,
+     "hosts_with_bound": 0,
+     "bind_rate": 0.0,
+     "pairs_bound_not_near": 0,
+     "hosts_bound_not_near": 0,
+     "files_bound_not_near": 0
+    },
+    "E12 strong (any strong tier)": {
+     "hosts_proposed": 22,
+     "pairs_donor_eligible": 4,
+     "pairs_bound": 1,
+     "hosts_with_bound": 1,
+     "bind_rate": 0.25,
+     "pairs_bound_not_near": 1,
+     "hosts_bound_not_near": 1,
+     "files_bound_not_near": 1
+    },
+    "E12 ext1": {
+     "hosts_proposed": 31,
+     "pairs_donor_eligible": 12,
+     "pairs_bound": 1,
+     "hosts_with_bound": 1,
+     "bind_rate": 0.0833,
+     "pairs_bound_not_near": 1,
+     "hosts_bound_not_near": 1,
+     "files_bound_not_near": 1
+    },
+    "E12 ext2": {
+     "hosts_proposed": 17,
+     "pairs_donor_eligible": 6,
+     "pairs_bound": 2,
+     "hosts_with_bound": 2,
+     "bind_rate": 0.3333,
+     "pairs_bound_not_near": 2,
+     "hosts_bound_not_near": 2,
+     "files_bound_not_near": 1
+    },
+    "E12 ext3": {
+     "hosts_proposed": 6,
+     "pairs_donor_eligible": 1,
+     "pairs_bound": 0,
+     "hosts_with_bound": 0,
+     "bind_rate": 0.0,
+     "pairs_bound_not_near": 0,
+     "hosts_bound_not_near": 0,
+     "files_bound_not_near": 0
+    },
+    "E12 extension (any ext tier)": {
+     "hosts_proposed": 54,
+     "pairs_donor_eligible": 19,
+     "pairs_bound": 3,
+     "hosts_with_bound": 3,
+     "bind_rate": 0.1579,
+     "pairs_bound_not_near": 3,
+     "hosts_bound_not_near": 3,
+     "files_bound_not_near": 1
+    },
+    "name-agree (exact name)": {
+     "hosts_proposed": 109,
+     "pairs_donor_eligible": 32,
+     "pairs_bound": 5,
+     "hosts_with_bound": 5,
+     "bind_rate": 0.1562,
+     "pairs_bound_not_near": 5,
+     "hosts_bound_not_near": 5,
+     "files_bound_not_near": 2
+    },
+    "name-agree after prefix stripping (EV_ P_ A_ T_ PIT_ PTR_)": {
+     "hosts_proposed": 109,
+     "pairs_donor_eligible": 36,
+     "pairs_bound": 5,
+     "hosts_with_bound": 5,
+     "bind_rate": 0.1389,
+     "pairs_bound_not_near": 5,
+     "hosts_bound_not_near": 5,
+     "files_bound_not_near": 2
+    },
+    "fingerprint F0 top-1": {
+     "hosts_proposed": 118,
+     "pairs_donor_eligible": 28,
+     "pairs_bound": 3,
+     "hosts_with_bound": 3,
+     "bind_rate": 0.1071,
+     "pairs_bound_not_near": 3,
+     "hosts_bound_not_near": 3,
+     "files_bound_not_near": 2
+    },
+    "fingerprint F1c top-1": {
+     "hosts_proposed": 118,
+     "pairs_donor_eligible": 42,
+     "pairs_bound": 1,
+     "hosts_with_bound": 1,
+     "bind_rate": 0.0238,
+     "pairs_bound_not_near": 1,
+     "hosts_bound_not_near": 1,
+     "files_bound_not_near": 1
+    }
+   },
+   "bind_rate_by_donor_struct_field_use_channel_pairs": {
+    "fields none": {
+     "hosts": 4,
+     "pairs": 4,
+     "bound": 2,
+     "rate": 0.5
+    },
+    "fields all in host": {
+     "hosts": 47,
+     "pairs": 59,
+     "bound": 9,
+     "rate": 0.1525
+    },
+    "fields some missing": {
+     "hosts": 42,
+     "pairs": 49,
+     "bound": 0,
+     "rate": 0.0
+    }
+   },
+   "bind_rate_by_donor_struct_field_use_decoy_candidates": {
+    "fields none": null,
+    "fields all in host": {
+     "hosts": 3,
+     "pairs": 7,
+     "bound": 6,
+     "rate": 0.8571
+    },
+    "fields some missing": {
+     "hosts": 21,
+     "pairs": 40,
+     "bound": 0,
+     "rate": 0.0
+    }
+   },
+   "decoy_candidates": {
+    "unadjusted": {
+     "candidates_pre_binding": 47,
+     "candidates_bound": 6,
+     "hosts_with_bound": 2,
+     "files_with_bound": 1,
+     "distinct_donor_functions_bound": 4,
+     "bind_rate": 0.1277
+    },
+    "exclusion_adjusted_proposal_pairs_only": {
+     "candidates_pre_binding": 45,
+     "candidates_bound": 5,
+     "hosts_with_bound": 2,
+     "files_with_bound": 1,
+     "distinct_donor_functions_bound": 4,
+     "bind_rate": 0.1111
+    }
+   },
+   "binder_failures_by_category": {
+    "all": {
+     "missing struct field": 73,
+     "arity/type mismatch": 26,
+     "undeclared identifier": 40,
+     "other": 2
+    },
+    "channel_pairs": {
+     "missing struct field": 55,
+     "arity/type mismatch": 24,
+     "undeclared identifier": 20,
+     "other": 2
+    },
+    "decoy_candidates_only": {
+     "missing struct field": 18,
+     "undeclared identifier": 20,
+     "arity/type mismatch": 2
+    }
+   },
+   "headline_sets": {
+    "strong_or_name_bound_not_near_0_90": {
+     "hosts": 6,
+     "files": 3,
+     "pairs": 6
+    },
+    "strong_or_name_bound_sim_lt_0_95": {
+     "hosts": 6,
+     "files": 3,
+     "pairs": 6
+    },
+    "strong_or_name_bound_sim_lt_0_99": {
+     "hosts": 6,
+     "files": 3,
+     "pairs": 6
+    },
+    "strong_bound_not_near_0_90": {
+     "hosts": null,
+     "files": null,
+     "pairs": null
+    },
+    "any_bound_strong_pair": {
+     "hosts": null,
+     "files": null,
+     "pairs": null
+    },
+    "name_agree_bound_not_near_0_90": {
+     "hosts": 5,
+     "files": 2,
+     "pairs": 5
+    }
+   }
+  }
+ },
+ "pooled_projection": {
+  "strong_or_name_bound_not_near_0_90": {
+   "per_donor": {
+    "prboom-plus": {
+     "hosts": 6,
+     "files": 4
+    },
+    "dsda-doom": {
+     "hosts": 5,
+     "files": 3
+    },
+    "doomretro": {
+     "hosts": 6,
+     "files": 3
+    }
+   },
+   "pooled_union": {
+    "hosts": 12,
+    "files": 5
+   },
+   "reaches_30_hosts_10_files": false,
+   "smallest_donor_subsets_reaching_30_hosts_10_files": "none of the checked donor combinations",
+   "hosts_available_in_total": 118,
+   "sequential_union_in_order": [
+    {
+     "after_adding": "prboom-plus",
+     "hosts": 6,
+     "files": 4
+    },
+    {
+     "after_adding": "dsda-doom",
+     "hosts": 7,
+     "files": 4
+    },
+    {
+     "after_adding": "doomretro",
+     "hosts": 12,
+     "files": 5
+    }
+   ],
+   "rough_independence_extrapolation": {
+    "mean_per_donor_host_share": 0.048,
+    "donors_for_30_hosts_if_independent": 6.0,
+    "observed_sum_of_donor_hosts": 17,
+    "observed_union_hosts": 12
+   }
+  },
+  "strong_or_name_bound_sim_lt_0_95": {
+   "per_donor": {
+    "prboom-plus": {
+     "hosts": 15,
+     "files": 6
+    },
+    "dsda-doom": {
+     "hosts": 8,
+     "files": 3
+    },
+    "doomretro": {
+     "hosts": 6,
+     "files": 3
+    }
+   },
+   "pooled_union": {
+    "hosts": 19,
+    "files": 7
+   },
+   "reaches_30_hosts_10_files": false,
+   "smallest_donor_subsets_reaching_30_hosts_10_files": "none of the checked donor combinations",
+   "hosts_available_in_total": 118,
+   "sequential_union_in_order": [
+    {
+     "after_adding": "prboom-plus",
+     "hosts": 15,
+     "files": 6
+    },
+    {
+     "after_adding": "dsda-doom",
+     "hosts": 16,
+     "files": 6
+    },
+    {
+     "after_adding": "doomretro",
+     "hosts": 19,
+     "files": 7
+    }
+   ],
+   "rough_independence_extrapolation": {
+    "mean_per_donor_host_share": 0.0819,
+    "donors_for_30_hosts_if_independent": 3.4,
+    "observed_sum_of_donor_hosts": 29,
+    "observed_union_hosts": 19
+   }
+  },
+  "strong_or_name_bound_sim_lt_0_99": {
+   "per_donor": {
+    "prboom-plus": {
+     "hosts": 27,
+     "files": 8
+    },
+    "dsda-doom": {
+     "hosts": 12,
+     "files": 4
+    },
+    "doomretro": {
+     "hosts": 6,
+     "files": 3
+    }
+   },
+   "pooled_union": {
+    "hosts": 31,
+    "files": 8
+   },
+   "reaches_30_hosts_10_files": false,
+   "smallest_donor_subsets_reaching_30_hosts_10_files": "none of the checked donor combinations",
+   "hosts_available_in_total": 118,
+   "sequential_union_in_order": [
+    {
+     "after_adding": "prboom-plus",
+     "hosts": 27,
+     "files": 8
+    },
+    {
+     "after_adding": "dsda-doom",
+     "hosts": 28,
+     "files": 8
+    },
+    {
+     "after_adding": "doomretro",
+     "hosts": 31,
+     "files": 8
+    }
+   ],
+   "rough_independence_extrapolation": {
+    "mean_per_donor_host_share": 0.1271,
+    "donors_for_30_hosts_if_independent": 2.2,
+    "observed_sum_of_donor_hosts": 45,
+    "observed_union_hosts": 31
+   }
+  },
+  "strong_bound_not_near_0_90": {
+   "per_donor": {
+    "prboom-plus": {
+     "hosts": 3,
+     "files": 2
+    },
+    "dsda-doom": {
+     "hosts": 2,
+     "files": 2
+    },
+    "doomretro": {
+     "hosts": 1,
+     "files": 1
+    }
+   },
+   "pooled_union": {
+    "hosts": 4,
+    "files": 3
+   },
+   "reaches_30_hosts_10_files": false,
+   "smallest_donor_subsets_reaching_30_hosts_10_files": "none of the checked donor combinations",
+   "hosts_available_in_total": 118,
+   "sequential_union_in_order": [
+    {
+     "after_adding": "prboom-plus",
+     "hosts": 3,
+     "files": 2
+    },
+    {
+     "after_adding": "dsda-doom",
+     "hosts": 4,
+     "files": 3
+    },
+    {
+     "after_adding": "doomretro",
+     "hosts": 4,
+     "files": 3
+    }
+   ],
+   "rough_independence_extrapolation": {
+    "mean_per_donor_host_share": 0.0169,
+    "donors_for_30_hosts_if_independent": 17.2,
+    "observed_sum_of_donor_hosts": 6,
+    "observed_union_hosts": 4
+   }
+  },
+  "any_bound_strong_pair": {
+   "per_donor": {
+    "prboom-plus": {
+     "hosts": 16,
+     "files": 8
+    },
+    "dsda-doom": {
+     "hosts": 5,
+     "files": 3
+    },
+    "doomretro": {
+     "hosts": 1,
+     "files": 1
+    }
+   },
+   "pooled_union": {
+    "hosts": 17,
+    "files": 8
+   },
+   "reaches_30_hosts_10_files": false,
+   "smallest_donor_subsets_reaching_30_hosts_10_files": "none of the checked donor combinations",
+   "hosts_available_in_total": 118,
+   "sequential_union_in_order": [
+    {
+     "after_adding": "prboom-plus",
+     "hosts": 16,
+     "files": 8
+    },
+    {
+     "after_adding": "dsda-doom",
+     "hosts": 17,
+     "files": 8
+    },
+    {
+     "after_adding": "doomretro",
+     "hosts": 17,
+     "files": 8
+    }
+   ],
+   "rough_independence_extrapolation": {
+    "mean_per_donor_host_share": 0.0621,
+    "donors_for_30_hosts_if_independent": 4.6,
+    "observed_sum_of_donor_hosts": 22,
+    "observed_union_hosts": 17
+   }
+  },
+  "name_agree_bound_not_near_0_90": {
+   "per_donor": {
+    "prboom-plus": {
+     "hosts": 6,
+     "files": 4
+    },
+    "dsda-doom": {
+     "hosts": 5,
+     "files": 3
+    },
+    "doomretro": {
+     "hosts": 5,
+     "files": 2
+    }
+   },
+   "pooled_union": {
+    "hosts": 12,
+    "files": 5
+   },
+   "reaches_30_hosts_10_files": false,
+   "smallest_donor_subsets_reaching_30_hosts_10_files": "none of the checked donor combinations",
+   "hosts_available_in_total": 118,
+   "sequential_union_in_order": [
+    {
+     "after_adding": "prboom-plus",
+     "hosts": 6,
+     "files": 4
+    },
+    {
+     "after_adding": "dsda-doom",
+     "hosts": 7,
+     "files": 4
+    },
+    {
+     "after_adding": "doomretro",
+     "hosts": 12,
+     "files": 5
+    }
+   ],
+   "rough_independence_extrapolation": {
+    "mean_per_donor_host_share": 0.0452,
+    "donors_for_30_hosts_if_independent": 6.3,
+    "observed_sum_of_donor_hosts": 16,
+    "observed_union_hosts": 12
+   }
+  }
+ },
+ "stage_a_sealed_sha256": {
+  "woof": "4e9f80469aed4d4dd114f9a3c0defca3e80a8fdda69d192550f330b13b983a17",
+  "dsda-doom": "3c711899c9bbd5b9febe2cc7a36901af2ea7df8d43c41d0a5c84127255bc1161",
+  "nugget-doom": "53c47909f2918c06fc194c6ca4015ca6a2de606f49f3397f2b49f2ac13218ea7",
+  "crispy-doom": "32a20bfb1c556b089e4dbbf0139a35d57c17bf4ee787f7b45c5be312b1e1fdb9",
+  "doomretro": "1b0e9f6a3ea3b272f58bcad89b332d98a471a96a253d4473640d8ae20ac9a16c",
+  "doomgeneric": "0d60fb92c4608843113fdf1abda3120e7be7d7614b6da6fe8114d5dbe366357d",
+  "doom-ascii": "29df366e674e902f6edc3822e52fd9125c51c4b981a22b8dbc585ac54fe66faf"
+ },
+ "suppression": "cells with fewer than 3 hosts are null; no per-pair, per-host or per-file lists"
+}
