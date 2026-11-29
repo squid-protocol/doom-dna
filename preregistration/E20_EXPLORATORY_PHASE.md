@@ -16,3 +16,6 @@
 
 ## Limits (stated now)
 Exploratory, not a confirmatory S1; the strong-tier primary stratum has about 3 hosts, so claims about structure-found twins that are not near-copies cannot be made; the scorable set is the vanilla-compatible, bindable subset (Boom-diverged twins are censored by binding); pass means interchangeable on these demos, not equivalent; decoys are interface-compatible so the decoy rate is a bound for easy non-twins only; E15 to E19 results are known to the authors; same-language (C) and one host.
+
+## Correction (2026-11-29, after the run)
+The plan above says "every method-proposed pair that bound in the coverage check (about 270)". **That figure was wrong** (a misreading of the coverage aggregates by the author): the sealed coverage file holds **55 bound method-proposed pairs** (of 251 donor-eligible proposals), plus bound decoy candidates. The run used all 55. Results: `results/e20/EXPLORATORY_RESULTS.md` (freeze d361014, results be7ef21).
