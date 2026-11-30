@@ -1,0 +1,57 @@
+{
+ "program": "doom-fx",
+ "cls": "LA",
+ "eligible": 1468,
+ "V_primary": {
+  "layer": "V",
+  "minsz": 3,
+  "ref_obs": 316,
+  "port_obs": 0,
+  "ambiguous": 0,
+  "cutoff": null,
+  "identical_decoys": 0,
+  "n_emitted": 0
+ },
+ "V_s2": {
+  "layer": "V",
+  "minsz": 2,
+  "ref_obs": 432,
+  "port_obs": 0,
+  "ambiguous": 0,
+  "cutoff": null,
+  "identical_decoys": 0,
+  "n_emitted": 0
+ },
+ "F_primary": {
+  "layer": "F",
+  "minsz": 3,
+  "ref_obs": 310,
+  "port_obs": 133,
+  "ambiguous": 16,
+  "cutoff": null,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "F_s2": {
+  "layer": "F",
+  "minsz": 2,
+  "ref_obs": 379,
+  "port_obs": 265,
+  "ambiguous": 21,
+  "cutoff": null,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ }
+}

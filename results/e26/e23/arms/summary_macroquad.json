@@ -1,0 +1,70 @@
+{
+ "program": "macroquad",
+ "cls": "UN",
+ "eligible": 606,
+ "stat_test_functions": 8,
+ "V_primary": {
+  "layer": "V",
+  "minsz": 3,
+  "ref_obs": 316,
+  "port_obs": 315,
+  "ambiguous": 0,
+  "cutoff": null,
+  "identical_decoys": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": 0.10454738631188798
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "V_s2": {
+  "layer": "V",
+  "minsz": 2,
+  "ref_obs": 432,
+  "port_obs": 400,
+  "ambiguous": 0,
+  "cutoff": null,
+  "identical_decoys": 25,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.10450792919432383,
+   "0.1": 0.10450792919432383
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "F_primary": {
+  "layer": "F",
+  "minsz": 3,
+  "ref_obs": 310,
+  "port_obs": 240,
+  "ambiguous": 20,
+  "cutoff": null,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "F_s2": {
+  "layer": "F",
+  "minsz": 2,
+  "ref_obs": 379,
+  "port_obs": 304,
+  "ambiguous": 104,
+  "cutoff": null,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ }
+}

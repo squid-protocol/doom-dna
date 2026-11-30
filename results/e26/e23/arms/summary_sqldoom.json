@@ -1,0 +1,69 @@
+{
+ "program": "sqldoom",
+ "cls": "RW",
+ "eligible": 389,
+ "V_primary": {
+  "layer": "V",
+  "minsz": 3,
+  "ref_obs": 316,
+  "port_obs": 232,
+  "ambiguous": 1,
+  "cutoff": null,
+  "identical_decoys": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.3487848200651651,
+   "0.1": 0.2983222274471762
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "V_s2": {
+  "layer": "V",
+  "minsz": 2,
+  "ref_obs": 432,
+  "port_obs": 283,
+  "ambiguous": 0,
+  "cutoff": null,
+  "identical_decoys": 25,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.3516165915443814,
+   "0.1": 0.3032448016815922
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "F_primary": {
+  "layer": "F",
+  "minsz": 3,
+  "ref_obs": 310,
+  "port_obs": 155,
+  "ambiguous": 2,
+  "cutoff": null,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": 0.7652964090029302
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ },
+ "F_s2": {
+  "layer": "F",
+  "minsz": 2,
+  "ref_obs": 379,
+  "port_obs": 196,
+  "ambiguous": 15,
+  "cutoff": null,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 0
+ }
+}

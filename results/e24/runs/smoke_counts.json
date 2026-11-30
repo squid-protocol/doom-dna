@@ -1,0 +1,66 @@
+{
+ "snapshots": [
+  "66a2cc66d750__b0a9d0",
+  "e920b33fe51d__b0a9d0"
+ ],
+ "B_observable": true,
+ "cohorts": {
+  "N": {
+   "cohort": 594,
+   "anchor_mix": {
+    "B+C+T": 377,
+    "B+T": 211,
+    "C+T": 6
+   }
+  },
+  "T": {
+   "cohort": 605,
+   "anchor_mix": {
+    "B+C+N": 381,
+    "B+N": 215,
+    "C+N": 6,
+    "B+C": 3
+   }
+  },
+  "B": {
+   "cohort": 635,
+   "anchor_mix": {
+    "N+T": 245,
+    "C+N+T": 387,
+    "C+T": 3
+   }
+  },
+  "C": {
+   "cohort": 406,
+   "anchor_mix": {
+    "N+T": 11,
+    "B+N+T": 391,
+    "B+T": 4
+   }
+  },
+  "V": {
+   "cohort": 244,
+   "anchor_mix": {
+    "B+C+T": 175,
+    "B+T": 68,
+    "C+T": 1
+   }
+  },
+  "F": {
+   "cohort": 295,
+   "anchor_mix": {
+    "B+C+N+T": 215,
+    "B+N+T": 70,
+    "N+T": 8,
+    "C+N+T": 1,
+    "B+C+T": 1
+   }
+  }
+ },
+ "cuts_nonempty": {
+  "B": true,
+  "C": true,
+  "V": true,
+  "F": true
+ }
+}

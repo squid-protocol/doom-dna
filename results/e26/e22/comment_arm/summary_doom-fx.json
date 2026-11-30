@@ -1,0 +1,95 @@
+{
+ "program": "doom-fx",
+ "class": "LA",
+ "functions": 2004,
+ "eligible": 1468,
+ "functions_with_lines": 376,
+ "banners": 469,
+ "stat_lines_unattached": 376,
+ "stat_blocks_file_level": 39,
+ "stat_headers": 280,
+ "stat_lines_on_ineligible": 163,
+ "leak_ref_docs": {
+  "name": 275,
+  "prose": 160
+ },
+ "primary": {
+  "ref_docs": 435,
+  "port_docs": 116,
+  "ambiguous": 40,
+  "rbh": 44,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "entrapment": {
+  "emitted": 0,
+  "quake_ref": 0
+ },
+ "unmasked": {
+  "ref_docs": 457,
+  "port_docs": 138,
+  "ambiguous": 18,
+  "rbh": 54,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": 0.4664935517741593
+  },
+  "single_doc_files": 6,
+  "decoy_emitted_mean": 0.0
+ },
+ "strict": {
+  "ref_docs": 427,
+  "port_docs": 108,
+  "ambiguous": 31,
+  "rbh": 39,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "codekept": {
+  "ref_docs": 436,
+  "port_docs": 116,
+  "ambiguous": 41,
+  "rbh": 44,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "fullgap": {
+  "ref_docs": 453,
+  "port_docs": 116,
+  "ambiguous": 42,
+  "rbh": 39,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ }
+}

@@ -55,3 +55,15 @@ These experiments close the open questions documented in `RESULTS.md` and `artic
 ## `DOOM-E22`: The layer monitor, an extension of E7 with a comment arm (REGISTERED 2026-11-29)
 * **Question:** at one chosen partner per (linuxdoom function, program), which identity layers (name, code text, body shape, wiring, comments) are kept, changed, in conflict or unobservable? And how far do identifier-masked comments alone match functions across ports?
 * **Full protocol:** [E22_LAYER_MONITOR.md](E22_LAYER_MONITOR.md). Reviews are in `results/e22/`. E13 to E21 are on branch `e13-demo-pilot`.
+
+## `DOOM-E23`: Call vocabulary and fields touched as identity layers (REGISTERED 2026-11-29)
+* **Question:** matched on callee names alone, or on struct fields alone, how precisely do linuxdoom's functions find their counterparts across forks and translations, and where do these layers sit in E22's stability order?
+* **Full protocol:** [E23_VOCAB_FIELDS.md](E23_VOCAB_FIELDS.md). Reviews are in `results/e23/`. The branch stacks on E22 (`e22-layer-monitor`).
+
+## `DOOM-E24`: Layer half-life, E8 with every identity layer (REGISTERED 2026-11-29)
+* **Question:** within each port's history, how fast does each identity layer (name, code text, body shape, comments, call vocabulary, fields) lose its hold on linuxdoom's functions? Do comments outlast code text, and names outlast comments, over time as well as across ports?
+* **Full protocol:** [E24_LAYER_HALFLIFE.md](E24_LAYER_HALFLIFE.md). Reviews are in `results/e24/`. The branch stacks on E23.
+
+## `DOOM-E25`: Are the layers distinct? Reader-verified double dissociation (REGISTERED 2026-11-29)
+* **Question:** for comments against code text, and fields against comments, are there functions verified to be the same routine in which one layer is unchanged while the other changed, in both directions?
+* **Full protocol:** [E25_LAYER_DISSOCIATION.md](E25_LAYER_DISSOCIATION.md). Reviews are in `results/e25/`.

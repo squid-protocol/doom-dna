@@ -1,0 +1,72 @@
+{
+ "V:gore": {
+  "emitted": 123,
+  "dis": 1,
+  "agr": 122,
+  "sampled_dis": 1,
+  "sampled_agr": 31
+ },
+ "V:dartdoom": {
+  "emitted": 79,
+  "dis": 2,
+  "agr": 77,
+  "sampled_dis": 2,
+  "sampled_agr": 30
+ },
+ "V:mochadoom": {
+  "emitted": 93,
+  "dis": 22,
+  "agr": 71,
+  "sampled_dis": 8,
+  "sampled_agr": 24
+ },
+ "V:kocoa-doom": {
+  "emitted": 92,
+  "dis": 21,
+  "agr": 71,
+  "sampled_dis": 8,
+  "sampled_agr": 24
+ },
+ "V:managed-doom": {
+  "emitted": 40,
+  "dis": 9,
+  "agr": 31,
+  "sampled_dis": 8,
+  "sampled_agr": 24
+ },
+ "F:dartdoom": {
+  "emitted": 120,
+  "dis": 6,
+  "agr": 114,
+  "sampled_dis": 6,
+  "sampled_agr": 26
+ },
+ "F:mochadoom": {
+  "emitted": 67,
+  "dis": 11,
+  "agr": 56,
+  "sampled_dis": 8,
+  "sampled_agr": 24
+ },
+ "F:kocoa-doom": {
+  "emitted": 43,
+  "dis": 7,
+  "agr": 36,
+  "sampled_dis": 7,
+  "sampled_agr": 25
+ },
+ "F:managed-doom": {
+  "emitted": 50,
+  "dis": 15,
+  "agr": 35,
+  "sampled_dis": 10,
+  "sampled_agr": 22
+ },
+ "F:room4doom": {
+  "emitted": 35,
+  "dis": 16,
+  "agr": 19,
+  "sampled_dis": 15,
+  "sampled_agr": 17
+ }
+}

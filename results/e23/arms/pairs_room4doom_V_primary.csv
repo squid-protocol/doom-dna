@@ -1,0 +1,10 @@
+ref_row,ref_name,port_row,port_name,port_file,cosine,shared,ref_size,port_size,margin_ref,margin_port,ratio
+398,P_TryMove,656,p_try_move,gameplay/src/thing/movement.rs,0.874437,5,5,7,0.534333,0.473041,1.0
+446,P_CheckMissileSpawn,626,check_missile_spawn,gameplay/src/thing/mod.rs,0.818048,3,3,5,0.505825,0.382511,0.9375
+469,P_FireWeapon,399,fire_weapon,gameplay/src/player.rs,0.773784,3,4,5,0.29033,0.529381,0.75
+334,A_HeadAttack,562,a_bruisattack,gameplay/src/thing/enemy.rs,0.708661,4,5,6,0.034957,0.039633,0.8333333333333334
+100,G_Ticker,816,ticker,gamestate/src/lib.rs,0.698693,11,19,16,0.58587,0.582821,0.8263888888888888
+472,A_FirePlasma,429,a_fireplasma,gameplay/src/player_sprite.rs,0.687056,3,3,6,0.280881,0.328985,0.7647058823529411
+337,A_SkelFist,564,a_skelfist,gameplay/src/thing/enemy.rs,0.67731,4,5,6,0.063494,0.072232,0.75
+416,P_PathTraverse,360,path_traverse_blockmap,gameplay/src/maputl.rs,0.664609,6,7,12,0.382734,0.24487,0.8081395348837209
+419,PIT_AddLineIntercepts,362,add_line_intercepts,gameplay/src/maputl.rs,0.66358,3,4,7,0.08369,0.421132,0.8032786885245902

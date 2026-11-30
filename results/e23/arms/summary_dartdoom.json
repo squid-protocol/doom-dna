@@ -1,0 +1,78 @@
+{
+ "program": "dartdoom",
+ "cls": "TR",
+ "eligible": 541,
+ "stat_test_functions": 35,
+ "V_primary": {
+  "layer": "V",
+  "minsz": 3,
+  "ref_obs": 316,
+  "port_obs": 260,
+  "ambiguous": 27,
+  "cutoff": 0.7043192183160963,
+  "identical_decoys": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.6312894043951076,
+   "0.1": 0.5338074914765515
+  },
+  "decoy_emitted_mean": 0.64,
+  "entrapment": {
+   "emitted": 78,
+   "quake": 0
+  },
+  "n_emitted": 79
+ },
+ "V_s2": {
+  "layer": "V",
+  "minsz": 2,
+  "ref_obs": 432,
+  "port_obs": 369,
+  "ambiguous": 45,
+  "cutoff": 1.0000000000000004,
+  "identical_decoys": 25,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.7157137380342797,
+   "0.1": 0.588383818847773
+  },
+  "decoy_emitted_mean": 0.0,
+  "n_emitted": 47
+ },
+ "F_primary": {
+  "layer": "F",
+  "minsz": 3,
+  "ref_obs": 310,
+  "port_obs": 269,
+  "ambiguous": 40,
+  "cutoff": 0.7217560182649432,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.6497090091586452,
+   "0.1": 0.5621925032672834
+  },
+  "decoy_emitted_mean": 1.08,
+  "entrapment": {
+   "emitted": 122,
+   "quake": 0
+  },
+  "n_emitted": 120
+ },
+ "F_s2": {
+  "layer": "F",
+  "minsz": 2,
+  "ref_obs": 379,
+  "port_obs": 334,
+  "ambiguous": 83,
+  "cutoff": 0.8423434435677896,
+  "identical_decoys": 50,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.660593841781852,
+   "0.1": 0.5695442327790059
+  },
+  "decoy_emitted_mean": 1.0,
+  "n_emitted": 112
+ }
+}

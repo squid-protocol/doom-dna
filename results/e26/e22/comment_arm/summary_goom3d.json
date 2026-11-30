@@ -1,0 +1,95 @@
+{
+ "program": "goom3d",
+ "class": "DS",
+ "functions": 83,
+ "eligible": 47,
+ "functions_with_lines": 41,
+ "banners": 5,
+ "stat_headers": 73,
+ "stat_lines_unattached": 16,
+ "stat_blocks_file_level": 3,
+ "stat_lines_on_ineligible": 34,
+ "leak_ref_docs": {
+  "name": 286,
+  "prose": 149
+ },
+ "primary": {
+  "ref_docs": 435,
+  "port_docs": 35,
+  "ambiguous": 0,
+  "rbh": 22,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": 0.3988007332217448
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "entrapment": {
+  "emitted": 0,
+  "quake_ref": 0
+ },
+ "unmasked": {
+  "ref_docs": 457,
+  "port_docs": 36,
+  "ambiguous": 0,
+  "rbh": 25,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 6,
+  "decoy_emitted_mean": 0.0
+ },
+ "strict": {
+  "ref_docs": 427,
+  "port_docs": 32,
+  "ambiguous": 0,
+  "rbh": 20,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "codekept": {
+  "ref_docs": 436,
+  "port_docs": 35,
+  "ambiguous": 0,
+  "rbh": 22,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": 0.39881471375598854,
+   "0.1": 0.39881471375598854
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "fullgap": {
+  "ref_docs": 453,
+  "port_docs": 38,
+  "ambiguous": 0,
+  "rbh": 23,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ }
+}

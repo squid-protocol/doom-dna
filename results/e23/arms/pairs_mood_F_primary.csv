@@ -1,0 +1,11 @@
+ref_row,ref_name,port_row,port_name,port_file,cosine,shared,ref_size,port_size,margin_ref,margin_port,ratio
+1,GetPacket,1098,GetPacket,ipx/IPXNET.C,1.0,7,7,7,0.270806,0.270806,1.0
+2,InitNetwork,1099,InitNetwork,ipx/IPXNET.C,1.0,5,5,5,0.363161,0.363161,1.0
+3,SendPacket,1100,SendPacket,ipx/IPXNET.C,1.0,5,5,5,0.270806,0.270806,1.0
+10,LookForNodes,1107,LookForNodes,ipx/IPXSETUP.C,1.0,10,10,10,0.566128,0.566128,1.0
+12,main,1109,main,ipx/IPXSETUP.C,1.0,7,7,7,0.680242,0.680242,1.0
+741,Connect,1840,Connect,sersrc/SERSETUP.C,1.0,3,3,3,0.643638,0.643638,1.0
+742,main,1841,main,sersrc/SERSETUP.C,1.0,5,5,5,0.466786,0.466786,1.0
+748,NetISR,1847,NetISR,sersrc/SERSETUP.C,1.0,4,4,4,0.386117,0.386117,1.0
+771,loadlump,1870,loadlump,sndserv/wadread.c,1.0,4,4,4,0.321157,0.321157,1.0
+772,openwad,1871,openwad,sndserv/wadread.c,1.0,7,7,7,0.073541,0.073541,1.0

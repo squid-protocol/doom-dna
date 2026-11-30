@@ -1,0 +1,79 @@
+{
+ "program": "c-raycasting",
+ "cls": "DS",
+ "B_observable": false,
+ "B_accepted": 0,
+ "B_cutoff": 0.0,
+ "elig_p": 21,
+ "T_observable": true,
+ "C_observable": false,
+ "C_cutoff": null,
+ "rewire_draws": 100,
+ "p_edges": 22,
+ "hyb": {
+  "anchor": {
+   "unanchored": 687,
+   "ok": 2
+  },
+  "kinds": {
+   "namesake": 2
+  },
+  "states": {
+   "N": {
+    "kept": 2
+   },
+   "T": {
+    "changed": 2
+   },
+   "B": {
+    "unobservable": 2
+   },
+   "W": {
+    "unobservable": 2
+   },
+   "C": {
+    "unobservable": 2
+   },
+   "W_N": {
+    "unobservable": 2
+   }
+  },
+  "sources": {
+   "N": 2
+  },
+  "null": {
+   "real": {
+    "N": 1.0,
+    "T": 0.0,
+    "C": null
+   },
+   "shuffled_mean": {
+    "N": 1.0,
+    "T": 0.0,
+    "C": null
+   },
+   "harder": {
+    "N": 0.0,
+    "T": 0.0,
+    "C": null
+   },
+   "n": 2
+  }
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 689
+  },
+  "kinds": {},
+  "states": {
+   "N": {},
+   "T": {},
+   "B": {},
+   "W": {},
+   "C": {},
+   "W_N": {}
+  },
+  "sources": {},
+  "null": {}
+ }
+}

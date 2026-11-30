@@ -1,0 +1,17 @@
+ref_row,ref_name,port_row,port_name,port_file,cosine,shared,ref_size,port_size,margin_ref,margin_port,ratio
+20,AM_drawLineCharacter,125,AM_drawLineCharacter,src/am_map.c,1.0,3,3,3,0.864118,0.871842,0.9583333333333334
+30,AM_changeWindowScale,136,AM_changeWindowScale,src/am_map.c,1.0,5,5,5,0.72728,0.796114,0.9285714285714286
+17,AM_clipMline,122,AM_clipMline,src/am_map.c,1.0,4,4,4,0.885141,0.283358,0.928
+547,R_RenderBSPNode,5308,R_RenderBSPNode,src/r_bsp.c,1.0,3,3,3,0.692696,1.0,0.7941176470588235
+34,AM_doFollowPlayer,141,AM_doFollowPlayer,src/am_map.c,1.0,3,3,3,0.484847,0.583887,0.6
+592,R_MapPlane,5559,R_MapFogPlane,src/r_plane.c,1.0,3,3,3,0.454653,0.714272,0.4915254237288136
+91,wipe_shittyColMajorXform,1446,F_DoColormapWipe,src/f_wipe.c,1.0,3,3,3,0.322102,0.548505,0.20192307692307693
+503,P_CrossSubsector,4936,P_CrossSubsecPolyObj,src/p_sight.c,0.956836,3,4,3,0.401951,0.801817,0.5964912280701754
+27,AM_Ticker,131,AM_Ticker,src/am_map.c,0.897982,3,3,4,0.519628,0.623546,0.8260869565217391
+57,D_AddFile,1027,D_AddFile,src/d_main.c,0.88438,3,3,4,0.111229,0.313387,0.9285714285714286
+416,P_PathTraverse,4382,P_PathTraverse,src/p_maputl.c,0.881836,6,7,6,0.555233,0.266711,0.7697841726618705
+419,PIT_AddLineIntercepts,4388,PIT_AddLineIntercepts,src/p_maputl.c,0.880636,4,4,5,0.288345,0.637958,0.9183673469387755
+31,AM_Drawer,135,AM_Drawer,src/am_map.c,0.872771,6,8,6,0.872771,0.872771,0.9473684210526315
+289,M_WriteFile,1769,saveTGA,src/hardware/hw_draw.c,0.862884,3,3,5,0.31136,0.396258,0.5641025641025641
+408,P_HitSlideLine,4353,P_HitCameraSlideLine,src/p_map.c,0.842292,4,4,6,0.217808,0.425475,0.8297872340425532
+29,AM_initVariables,133,AM_initVariables,src/am_map.c,0.807747,3,4,3,0.391634,0.292594,0.85
