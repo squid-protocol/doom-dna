@@ -1,71 +1,126 @@
-# DOOM's DNA (`doom-dna`)
+# How many ways can you build DOOM?
 
-A standalone, reproducible study of **44 DOOM ports** across ~20 programming languages, measured by structural geometry and call-graph wiring without reading identifiers or comments.
+*How many ways can you build a byte-for-byte perfect copy of DOOM, and when two programs play the same game, what of the original's code is still in there?*
 
-> **Separation of concerns:** [gitgalaxy](https://github.com/squid-protocol/gitgalaxy) (`tests/doom_rosetta/`) owns the engine CI regression gate. This repository owns the **scientific study**: manifests, keyword-interpretation standards, preregistered follow-up experiments, measurement scripts, results, and the interactive article.
+In 1997 id Software released the source code of DOOM (`linuxdoom`, about 780 C functions). Since then people have rebuilt it hundreds of times. This repository studies **53 of those programs, written in 17 languages**:
 
-## The Method, Shown: Match, Extend, Fingerprint
+| how it was built | programs | examples |
+|---|---:|---|
+| the original | 1 | `linuxdoom` (C, 1997) |
+| ports and forks that kept the C/C++ code | 29 | Chocolate Doom, Crispy, PrBoom+, GZDoom, Doom 3 BFG's DOOM Classic |
+| **translated** into another language | 9 | Go, C#, Java, Kotlin, Scheme, Dart, Crystal, Fortran, SQL |
+| engines **rebuilt from scratch** that play the same game files | 9 | Rust, C#, F#, JavaScript (rendered in CSS), SNES assembly (one is a thin Rust wrapper) |
+| DOOM-like games written by people | 3 | a COBOL raycaster, a Python and a Go 3D shooter |
+| DOOM-like games written by **AI coding agents** | 2 | COBOL raycasters written by Claude and by Codex |
+
+Twelve unrelated programs serve as controls: Quake, Quake II, Lua, nginx, curl, LevelDB and others.
+
+How close is "the same"? It varies. Among the 44 programs in the original manifest, what each README claims:
+* **3 claim to be faithful.** Chocolate Doom promises an "accurate reproduction of the original DOS versions of the games, including bugs".
+* **9 claim to be compatible.** Five of them (Crispy Doom, PrBoom+, Odamex, Inter-Doom and room4doom) say they replay the original's recorded demos. A demo stays in sync only if every game tic is computed exactly as the original computed it.
+* **10 call themselves enhanced** and **9 say they diverge.**
+* **The raycasters only look like DOOM.**
+
+So there are many ways to build DOOM, and a few ways to build an exact copy. One of those copies, room4doom, is a Rust rewrite that shares almost no code with the original. The question this study asks is **what survives**: when two programs demonstrably do the same thing, do the function names survive? The call graph? The comments? The data structures?
+
+## The family tree they claim
+
+![The declared family tree: linuxdoom at the root, C/C++ forks in blue, translations in orange, from-scratch engines in green, DOOM-like games in yellow and pink](docs/media/family_tree.png)
+
+This is the tree the programs **claim**, drawn from what each README says about its parent (`manifest/`). Chocolate Doom and PrBoom+ are the great-grandparents of most modern ports; Mocha Doom (Java) begat a Kotlin port; a Crystal port descends from PureDOOM. The boxed programs name no parent in the corpus. Two dashed lines are declared ancestries that were rebuilt from scratch: iron-doom says it ports Chocolate Doom, room4doom says it worked from the 3DO source.
+
+Most of the experiments below ask whether **the code itself** confirms this tree, without trusting the READMEs.
+
+## What we learned
+
+### 1. Unrelated code shares nothing on the calibrated layers
+Every measurement here is checked against code that is not DOOM. Quake, Lua, nginx, curl, a Go terminal library, a Rust game library and three independent DOOM look-alikes give **zero matches** on comments, call vocabulary and fields touched (E22, E23, and the held-out replication E26). So when these layers find something, it was inherited, not coincidence.
+
+Raw structure is the exception. Name-blind shape matching can pair unrelated functions: in E9 it flagged 60 of them, and E12's extension step emits pairs even on control programs. That is why every structural pair must beat shuffled decoys before it counts.
+
+### 2. A copied function stays recognisable through several separate layers
+A function is more than its code. We measure each of these on its own, with its own calibrated cutoff:
+
+| layer | what it is | erased by |
+|---|---|---|
+| **name** | `P_DamageMobj` | renaming (rare); but rewrites reuse names without the code |
+| **code text** | the tokens of the body | any edit, reformat or translation |
+| **body shape** | size, arguments and keyword counts, language-free | restructuring |
+| **wiring** | which functions it calls and is called by | re-architecture |
+| **comments** | the prose around it | rewriting by a new author |
+| **call vocabulary** | the names of the functions it calls | API redesign |
+| **fields touched** | the struct members it reads and writes (`mo->momx`) | a new data model |
+
+![Heatmap: share of linuxdoom functions whose layer was kept, port by port and layer by layer](docs/media/layer_atlas.png)
+
+Close forks keep almost everything. Translations lose code text and body shape (they can't be compared across languages) but keep names, comments, call vocabulary and fields. Re-architected engines keep names and little else. *The name column runs high partly because names help choose each function's partner, so read it as an upper bound.*
+
+### 3. Comments are a Rosetta stone
+![Bar chart: share of linuxdoom's comment paragraphs found again in each program](docs/media/comment_survival.png)
+
+When people port code, they carry the comments across, even into another language. The Java port keeps **81%** of linuxdoom's comment paragraphs, its Kotlin descendant 78%, the Crystal port 73%, the Go port 53%. Every from-scratch engine, every look-alike, both AI-written COBOL games and every control sit at or near **0%**. Matched comment by comment, the comment layer's matches were 96–100% correct under blind audit (E22). A human spot check agreed on 14 of 14 real pairs.
+
+### 4. Names survive best, and they also lie
+Names are almost never changed in a port (Chocolate Doom keeps 99.5%). But rewrites reuse DOOM's names for code they wrote themselves: the "false friend". A name match alone does not prove inheritance; it needs a second layer beside it.
+
+### 5. The call graph survives translation, but not a new architecture
+Go and Scheme ports keep linuxdoom's cross-subsystem wiring about as well as Chocolate Doom does, and name-blind seed-and-extend matching recovers 76% of the Go port's functions from shape and wiring alone. iron-doom, which declares itself a Chocolate Doom port but was rebuilt in an entity-component (ECS) design, keeps **none** of it.
+
+### 6. You can build the same game with none of the original's DNA
+The engines rebuilt from scratch play DOOM's own game files; room4doom even claims complete demo compatibility. The AI agents built working DOOM-like games. Yet they share almost nothing with linuxdoom's code. The rest share nothing beyond reused names. room4doom, which worked from the 3DO source, keeps a trace: 14% of comment paragraphs, and a minority of fields at its matched functions. **Inheritance in code is a fact about copying, not about behaviour.** The number of ways to build DOOM is unbounded; the number of ways to *inherit* it is the tree above.
+
+### 7. Byte-for-byte behaviour can be tested one function at a time
+DOOM records demos as player inputs, so a demo replays correctly only if every game tic is computed exactly as the original computed it. That gives a behavioural ground truth (E20, on the [`e13-demo-pilot`](https://github.com/squid-protocol/doom-dna/blob/e13-demo-pilot/results/e20/E20_REPORT.md) branch). A port's version of a function is swapped into Chocolate Doom and the demos are replayed:
+* **The test works:** identity swaps pass 113 of 113, and strict decoys pass 0 of 44.
+* **Of 55 swaps that compiled, 31 kept every demo in sync,** almost all of them near-copies (24 of 25).
+* **Only 22% of proposed swaps compile,** so the confirmatory version could not be run.
+
+Related experiments break functions on purpose (E13–E17). Matched functions break the same way when given the same one-token bug (E14). A break dictionary finds a faulty function far better than standard fault localisation in managed-doom (top-5 0.97 against 0.36, E16).
+
+### 8. Borrowing between ports is visible
+Ports borrow from cousins, not just parents: Eternity and Odamex carry Chocolate Doom's text-mode UI library, found name-blind (76–84% of it recovered). The comment and call-vocabulary layers also found **Quake's code inside two DOOM ports** (doom-ios and odamex), across files no name match would flag.
+
+### 9. Layers fade over time, at different rates, in bursts
+Followed through 21 years of Chocolate Doom's history (E24), the share of linuxdoom functions still kept is: fields 0.87, names 0.78, code text 0.71, comments 0.70, call vocabulary 0.66, body shape 0.61. The losses come in bursts tied to growth and rewrites, not as a steady clock.
+
+### 10. What did not hold up
+We expected the layers to be lost in a fixed order: code text first, then comments, then fields. On the programs the method was developed on, blind readers confirmed that order (E25). On 30 programs never measured before, they did not: the expected direction was confirmed in only about a third of cases, and the reverse appeared in a fifth (E26). **The layers are distinct, calibrated instruments, each reliable in its own range, not a ladder.** Most apparent disagreements between layers were measurement, not real dissociation.
+
+## How a port is found without reading a name
 
 ![How the method finds a port: linuxdoom (C) against its Go port gore](docs/media/seed-extend.gif)
 
-How a port is found without reading a single name: linuxdoom (C, 777 functions) against gore, its Go port (996
-functions), run through [structural-fingerprint-scanner](https://github.com/squid-protocol/structural-fingerprint-scanner)
-(`sfs lattice-compare`). [MP4](docs/media/seed-extend.mp4)
+linuxdoom (C, 777 functions) against gore, its Go port (996 functions), run through [structural-fingerprint-scanner](https://github.com/squid-protocol/structural-fingerprint-scanner) (`sfs lattice-compare`). [MP4](docs/media/seed-extend.mp4)
 
-1. **Read.** Each function becomes a shape: its size, arguments and 32 keyword-family counts, at a place in its call
-   graph. Names are hidden.
-2. **Match.** Optimal transport (FGW) pairs functions whose shape *and* call-graph position agree. The strongest 15%
-   of the pairs that pick each other become anchors (66).
-3. **Extend.** The C → Go offset is measured on the anchors. Then, for 3 hops, a caller or callee of a matched function
-   pairs with its partner's closest unclaimed neighbour (598 matched).
-4. **Fingerprint check.** Matching finds partners even in unrelated code, so each pair's keyword fingerprint and shape
-   must beat decoys (shuffled look-alike functions) to count as sufficient evidence:
+1. **Read.** Each function becomes a shape: its size, arguments and 32 keyword-family counts, at a place in its call graph. Names are hidden.
+2. **Match.** Optimal transport (FGW) pairs functions whose shape *and* call-graph position agree. The strongest pairs that pick each other become anchors.
+3. **Extend.** For 3 hops, a caller or callee of a matched function pairs with its partner's closest unclaimed neighbour.
+4. **Check against decoys.** Each pair must beat shuffled look-alike functions to count (gore: 121 of 598 pairs; rust-doom, a rewrite: 0 of 123; random pairing: 0 of 777).
+5. **Grade with the answer key.** Names, never used, grade it: 108 of the 121 are the same function.
 
-   | | pairs with sufficient evidence |
-   |---|---:|
-   | gore (Go port) | 121 of 598 |
-   | rust-doom (Rust rewrite) | 0 of 123 |
-   | random one-to-one pairing (same function) | 0 of 777 |
+The film's numbers come from the `sfs` library at engine `9f213ab83`; this study's own sweeps differ slightly (see [sfs `docs/media/README.md`](https://github.com/squid-protocol/structural-fingerprint-scanner/blob/main/docs/media/README.md)).
 
-5. **Answer key.** Names, never used, grade it: 108 of the 121 are the same function. The film ends on all 777
-   linuxdoom functions coloured by verdict.
+## How the study is run
+* **Registered first.** Every confirmatory experiment is written down before it is run (`preregistration/`), reviewed by two independent reviewers (Gemini and Claude), and frozen. Code is committed and hashed before results exist.
+* **Failures are reported.** Several headline predictions failed (E22 P3, E23 C1, E24's controls, E25, E26 P3); each failure is written up with what it changed.
+* **Decoy-calibrated cutoffs.** Each layer's match threshold comes from a target-decoy false-discovery estimate, borrowed from proteomics, not from tuning.
+* **Blind audits.** Model readers, and the owner for a spot check, judge masked pairs without knowing which are decoys.
 
-**These numbers are the `sfs` library's, not this study's tables.** The film runs `sfs` at engine `9f213ab83` with its
-decoy-calibrated evidence check. This study's own sweep (`followups/seed-and-extend/measure.py`) differs in three ways:
-- it uses engine `6c7c6c1bc` scans;
-- it drops complexity features;
-- it applies its own quality gate.
+**Every experiment, its question and its outcome: [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md).**
+The framework note: [docs/notes/FUNCTION_IDENTITY_LAYERS.md](docs/notes/FUNCTION_IDENTITY_LAYERS.md).
 
-Its gore result is therefore 430 of 561, not 364 of 598. Method details, caveats and how the film is rendered:
-[sfs `docs/media/README.md`](https://github.com/squid-protocol/structural-fingerprint-scanner/blob/main/docs/media/README.md).
-
-## Repository Layout
+## Repository layout
 
 | Directory | Purpose |
 |---|---|
-| `manifest/` | Pinned 44-port corpus (`manifest.csv`, `scope.csv`), `declared_lineage.csv`, `subsystems.json`, `timeline_events.csv` |
-| `docs/` | Canonical measurement contracts, starting with [docs/KEYWORD_MODES.md](docs/KEYWORD_MODES.md); the method film in `docs/media/` |
-| `preregistration/` | Registered hypotheses for open questions (`DOOM-E1`..`DOOM-E4`) |
-| `measure/` | Study-side measurement, lineage, fidelity, and report-generation scripts |
-| `results/` | Generated evidence artifacts (`blind_placement.*`) and [RESULTS.md](RESULTS.md) |
-| `followups/` | Exploratory & registered follow-up experiments (`oop-function-collapse/`, `composition-lens/`) |
-| `article/` | Interactive HTML article (`index.html`, `data.json`, media) and text edition (`teardown-of-doom.md`) |
-| `tests/` | Structural integrity & schema checks (`pytest`) |
+| `manifest/` | Pinned corpus (`manifest.csv`, `e7_new.csv`, `e7_groups.csv`, `scope.csv`), declared lineage, subsystems |
+| `preregistration/` | Registered experiments and their amendments (`E7`–`E26`; `EXPERIMENTS.md` for E1–E6) |
+| `measure/` | Measurement, scoring and figure scripts (`readme_figures.py` draws the figures on this page) |
+| `results/` | Results per experiment (`e7/` … `e26/`), each with a hand-written `*_RESULTS.md` |
+| `followups/` | Exploratory studies (seed-and-extend, comment and literal survival, cross-language twins) |
+| `docs/` | The experiments page, the framework note, keyword-mode contracts and media |
+| `article/` | The interactive article (`index.html`), the function finder and the subsystem map |
+| `tests/` | Structural integrity and schema checks (`pytest`) |
 
-## Headline Conclusions
-
-1. **Name-blind twins work within a language:** `sfs twins` achieves **93% precision** (65% recall) against source-text function diffs (Spearman ρ = 0.83–0.84 across 43–44 programs), while unrelated C controls (Quake, Quake II, Lua) sit at 0–0.6%.
-2. **Unsupervised Seed-and-Extend recovers 1-to-1 DOOM DNA across translations:** Using `composition` mode, FGW reciprocal-best-hit seeding, `delta` translation-offset calibration, and 3-hop call-graph extension (zero names or paths read), we recover **95.3%** (`687/721`) of `mood` (C+COBOL), **89.0%** (`590/663`) of `puredoom` (single-header C), **84.9%** (`547/644`) of `doomgeneric`, **75.9%** (`426/561`) of `gore` (**Go**, even with flat directory layout), and **65.0%** (`433/666`) of `chocolate-doom`, while unrelated C controls (`lua` 0.0%, `quake` 0.6%, `quake2` 0.6%) and from-scratch reimplementations (`room4doom`, `rust-doom`, `helion` all **0.0%**) sit at noise ([FINDING.md](followups/seed-and-extend/FINDING.md)).
-3. **Cross-pair permutations & expanded language/architecture controls confirm zero false DNA:** Across **66** pairwise permutations of novel/from-scratch/COBOL repos (`agentic-cobol-doom-cc`, `agentic-cobol-doom-codex`, `fps-cob`, `fsharp-doom`, `doomf77`, `cssdoom`, `sqldoom`, `rust-doom`) and **6** new permissive controls (`carddemo-cobol-ctrl`, `c-raycasting`, `c-raycasting2`, `goom3d`, `bubbletea`, `macroquad`), every non-DOOM pair scores **0–1** SE name hits. Meanwhile, the three COBOL raycasters cluster in FGW cost (**`0.670–0.706`** vs. **`0.748–0.775`** against same-size business COBOL `carddemo-cobol-ctrl`) and align analogous raycaster roles without names ([CONTROLS_CROSSPAIRS.md](followups/seed-and-extend/CONTROLS_CROSSPAIRS.md)).
-4. **Preregistered held-out test (`DOOM-E5`):** On 5 held-out repos preregistered prior to cloning ([EXPERIMENTS.md](preregistration/EXPERIMENTS.md), [DOOM_E5_RESULTS.md](followups/seed-and-extend/DOOM_E5_RESULTS.md)), Seed-and-Extend confirmed `cydoomgeneric` (`100.0%` Tier-1 to `doomgeneric`, `FGW_cost=0.313`), `DOOM-style-Game` (`0.0%`), and `doome` (`0.0%`), while falsifications on `iron-doom` (`0.0%` — rewritten into **Bevy ECS**) and `doomarkable` (`0.0%` — 41-function Rust wrapper around external `doomgeneric-rs`) revealed that **ECS architectural rewrites erase call-graph DNA** even when ported from Chocolate Doom.
-4. **Horizontal borrowing is visible without names — and Seed-and-Extend isolates the exact borrowed graph:** `eternity` (SMMU/MBF branch) and `odamex` (ZDoom branch) score only 6–12 Tier-1 hits against `linuxdoom`, yet blind Seed-and-Extend recovers **210/276** (`76.1%`, `eternity ↔ chocolate-doom`), **220/271** (`81.2%`, `eternity ↔ doom-wasm`), **178/212** (`84.0%`, `odamex ↔ chocolate-doom`), and **190/228** (`83.3%`, `eternity ↔ odamex`) Tier-1 matches directly inside Chocolate Doom's horizontally borrowed `textscreen` (`TXT_*`) UI library ([HORIZONTAL_BORROWING.md](followups/seed-and-extend/HORIZONTAL_BORROWING.md)).
-5. **Architecture survives some translations above chance:** `doom-scheme` (+0.51) and `gore` (+0.50) preserve `linuxdoom`'s cross-subsystem call wiring on par with `chocolate-doom` (+0.51), and blind placement hits 60% (`κ = 0.50`) on Go vs. 20% chance.
-6. **Raw wiring and graph-shape distance mislead without nulls:** Raw wiring flatters every port (`0.72–0.95`), and raw graph-shape distance does not separate DOOM ports (`0.30–3.25`) from unrelated controls (`1.04–2.30`).
-
-## Open Questions
-
-See [preregistration/EXPERIMENTS.md](preregistration/EXPERIMENTS.md) for the registered experiments addressing tiny OOP function splitting (`mochadoom`, `kocoa-doom`, `managed-doom`), cross-language composition matching, and subsystem `other %` coverage gates.
-
-## Licensing & Attribution
-
-Measurements only: no third-party source code or WAD/game data is committed. Every port in `manifest/manifest.csv` carries an explicit OSI or CC0 license. "DOOM" is used descriptively; this project is not affiliated with or endorsed by id Software, ZeniMax Media, or Microsoft.
+## Licensing and attribution
+Measurements only: no third-party source code, comment text or WAD/game data is committed. Every program in the manifests carries an explicit OSI or CC0 licence. "DOOM" is used descriptively; this project is not affiliated with or endorsed by id Software, ZeniMax Media or Microsoft.
