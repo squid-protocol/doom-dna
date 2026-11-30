@@ -1,0 +1,16 @@
+rank,cosine,ref_program,ref_row,ref_fid,ref_name,ref_loc,ref_leak,port_row,port_fid,port_name,port_loc,port_file
+1,1.000000,linuxdoom,510,511,P_PlayerInSpecialSector,63,name,17118,17119,P_PlayerInSpecialSector,61,doomsday/libs/gamekit/libs/doom/src/p_spec.cpp
+2,1.000000,linuxdoom,456,457,A_Saw,43,name,23987,23988,A_Saw,47,doomsday/libs/gamekit/libs/doom/src/p_pspr.c
+3,1.000000,linuxdoom,317,318,P_RecursiveSound,45,name,16606,16607,P_RecursiveSound,24,doomsday/libs/gamekit/libs/common/src/world/p_mapspec.cpp
+4,1.000000,linuxdoom,574,575,R_PointToAngle,84,name,23282,23283,M_PointToAngle,48,doomsday/libs/core/src/legacy/mathutil.c
+5,0.985032,linuxdoom,311,312,A_SpawnFly,55,name,23887,23888,A_SpawnFly,56,doomsday/libs/gamekit/libs/doom/src/p_enemy.c
+6,0.951698,linuxdoom,459,460,P_MovePsprites,27,name,24153,24154,P_MovePsprites,27,doomsday/libs/gamekit/libs/doom64/src/p_pspr.c
+7,0.949909,linuxdoom,455,456,P_SetPsprite,45,name,24146,24147,P_SetPsprite,46,doomsday/libs/gamekit/libs/doom64/src/p_pspr.c
+8,0.932317,linuxdoom,470,471,P_SetupPsprites,12,name,24159,24160,P_SetupPsprites,13,doomsday/libs/gamekit/libs/doom64/src/p_pspr.c
+9,0.921819,linuxdoom,512,513,P_ShootSpecialLine,43,name,17293,17294,P_ShootSpecialLine,41,doomsday/libs/gamekit/libs/doom64/src/p_spec.cpp
+10,0.909693,linuxdoom,313,314,P_CheckMissileRange,60,name,23891,23892,checkMissileRange,53,doomsday/libs/gamekit/libs/doom/src/p_enemy.c
+11,0.900128,linuxdoom,325,326,A_VileAttack,29,name,23905,23906,A_VileAttack,30,doomsday/libs/gamekit/libs/doom/src/p_enemy.c
+12,0.876432,linuxdoom,508,509,P_CrossSpecialLine,460,name,17117,17118,crossSpecialLine,457,doomsday/libs/gamekit/libs/doom/src/p_spec.cpp
+13,0.864945,linuxdoom,644,645,ST_doPaletteStuff,53,prose,17201,17202,R_UpdateViewFilter,58,doomsday/libs/gamekit/libs/doom64/src/d_refresh.cpp
+14,0.847628,linuxdoom,382,383,P_GiveBody,15,name,24121,24122,P_GiveBody,17,doomsday/libs/gamekit/libs/doom64/src/p_inter.c
+15,0.847612,linuxdoom,444,445,P_SpawnPuff,21,name,16531,16532,spawnPuff,90,doomsday/libs/gamekit/libs/common/src/world/p_map.cpp

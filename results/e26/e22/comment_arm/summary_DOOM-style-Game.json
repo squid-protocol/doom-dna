@@ -1,0 +1,93 @@
+{
+ "program": "DOOM-style-Game",
+ "class": "DS",
+ "functions": 79,
+ "eligible": 39,
+ "functions_with_lines": 9,
+ "banners": 0,
+ "stat_headers": 3,
+ "stat_lines_on_ineligible": 2,
+ "leak_ref_docs": {
+  "name": 294,
+  "prose": 140
+ },
+ "primary": {
+  "ref_docs": 434,
+  "port_docs": 6,
+  "ambiguous": 0,
+  "rbh": 4,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "entrapment": {
+  "emitted": 0,
+  "quake_ref": 0
+ },
+ "unmasked": {
+  "ref_docs": 457,
+  "port_docs": 6,
+  "ambiguous": 0,
+  "rbh": 4,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 6,
+  "decoy_emitted_mean": 0.0
+ },
+ "strict": {
+  "ref_docs": 426,
+  "port_docs": 6,
+  "ambiguous": 0,
+  "rbh": 6,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "codekept": {
+  "ref_docs": 435,
+  "port_docs": 6,
+  "ambiguous": 0,
+  "rbh": 4,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "fullgap": {
+  "ref_docs": 452,
+  "port_docs": 6,
+  "ambiguous": 0,
+  "rbh": 5,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ }
+}
