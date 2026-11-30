@@ -3,6 +3,8 @@
   docs/media/family_tree.png       the family tree the programs claim (declared lineage), coloured by how each was built
   docs/media/comment_survival.png  share of linuxdoom's comment paragraphs found again in each program
   docs/media/layer_atlas.png       per port and layer, the share of linuxdoom functions whose layer was kept (E22/E23)
+  docs/media/layer_stages.png      the same, averaged by kind of port: layers come off in stages as ports drift
+  docs/media/progenitors.png       per subsystem of linuxdoom's call graph, which progenitor each port's functions trace to
 
 usage: python3 -I measure/readme_figures.py
 """
@@ -151,5 +153,65 @@ def layer_atlas():
     fig.tight_layout(); fig.savefig(OUT / "layer_atlas.png", facecolor="white", bbox_inches="tight"); plt.close(fig)
 
 
+def layer_stages():
+    a = json.load(open(REPO / "results" / "e23" / "atlas" / "atlas.json"))["rows"]
+    classes = ["Vanilla forks", "Boom family", "Translations", "Re-architected engines", "From-scratch rewrites"]
+    layers = sorted({(r["layer_order"], r["layer"]) for r in a if r["layer_code"] != "W_N"})
+    from collections import defaultdict
+    acc = defaultdict(list)
+    for r in a:
+        if r["class_label"] in classes and r["share"] is not None: acc[(r["class_label"], r["layer"])].append(r["share"])
+    cmap = LinearSegmentedColormap.from_list("blue", ["#eef4fc", "#9dc3f0", "#257de0", "#0d3d7a"])
+    fig, ax = plt.subplots(figsize=(8.6, 3.5), dpi=150)
+    for i, c in enumerate(classes):
+        for j, (_, l) in enumerate(layers):
+            v = acc.get((c, l))
+            if not v:
+                ax.add_patch(plt.Rectangle((j, i), 0.94, 0.88, facecolor="white", edgecolor=GRID, hatch="///", linewidth=0.6)); continue
+            m = sum(v) / len(v)
+            ax.add_patch(plt.Rectangle((j, i), 0.94, 0.88, facecolor=cmap(m), linewidth=0))
+            ax.text(j + 0.47, i + 0.46, f"{m:.2f}", ha="center", va="center", fontsize=8, color="white" if m > 0.55 else INK)
+    ax.set_xlim(0, len(layers)); ax.set_ylim(len(classes), -0.1)
+    ax.set_xticks([j + 0.47 for j in range(len(layers))]); ax.set_xticklabels([l.replace(" ", "\n", 1) for _, l in layers], fontsize=8.5, color=INK)
+    ax.xaxis.tick_top(); ax.set_yticks([i + 0.44 for i in range(len(classes))])
+    ax.set_yticklabels(["Close C forks", "Boom-family forks", "Translations\n(Go, Java, Kotlin, C#, Dart, Scheme)", "Re-architected engines", "Rust rewrite (room4doom)"], fontsize=8.5, color=INK)
+    for sp in ax.spines.values(): sp.set_visible(False)
+    ax.tick_params(length=0)
+    ax.set_title("Layers come off in stages as a port drifts: average share of linuxdoom functions whose layer was kept\n"
+                 "(hatched = cannot be measured there, e.g. code text across languages; names help pick partners, so read names as an upper bound)",
+                 fontsize=9, color=INK, loc="left", pad=26)
+    fig.tight_layout(); fig.savefig(OUT / "layer_stages.png", facecolor="white", bbox_inches="tight"); plt.close(fig)
+
+
+PROG = [("linuxdoom", "linuxdoom (direct)", INK), ("chocolate-doom", "Chocolate Doom", "#257de0"), ("prboom-plus", "PrBoom+", "#f47230"),
+        ("doomgeneric", "doomgeneric", "#00b894"), ("woof", "Woof", "#f2a600")]
+
+
+def progenitors():
+    d = json.load(open(REPO / "article" / "subsystem_map_data.json"))
+    subs = [s.split(": ", 1)[1] for s in d["subsystems"]]
+    ports = [("crispy-doom", "crispy-doom: mostly Chocolate Doom, its parent"), ("nugget-doom", "nugget-doom: mostly Woof, its parent"),
+             ("doom-ios", "doom-ios: id's iPhone port, carrying PrBoom+ it never declares"), ("gore", "gore (Go): straight from linuxdoom")]
+    fig, axes = plt.subplots(len(ports), 1, figsize=(8.8, 2.05 * len(ports) + 0.9), dpi=150, sharex=True)
+    for ax, (p, title) in zip(axes, ports):
+        tr = d["ports"][p]["tracks"]
+        for k, track in enumerate(tr):
+            bottom = 0
+            for src, _, col in PROG:
+                n = sum(1 for f in track if f[2] == src)
+                if n: ax.bar(k, n, bottom=bottom, width=0.78, color=col, edgecolor="white", linewidth=0.8)
+                bottom += n
+        ax.set_title(title, fontsize=9.5, color=INK, loc="left")
+        ax.yaxis.grid(True, color=GRID, linewidth=0.8); ax.set_axisbelow(True); style(ax)
+        ax.tick_params(axis="y", labelsize=7.5)
+    axes[-1].set_xticks(range(len(subs))); axes[-1].set_xticklabels(subs, rotation=55, ha="right", fontsize=8, color=INK)
+    handles = [plt.Rectangle((0, 0), 1, 1, color=c) for _, _, c in PROG]
+    fig.legend(handles, [l for _, l, _ in PROG], loc="upper center", ncol=5, fontsize=8.5, frameon=False, bbox_to_anchor=(0.5, 1.0))
+    fig.supylabel("functions traced", fontsize=8.5, color=INK2)
+    fig.suptitle("Each port's functions, sorted into linuxdoom's 16 call-graph subsystems and coloured by the progenitor they trace to",
+                 fontsize=9.5, color=INK, y=1.035)
+    fig.tight_layout(); fig.savefig(OUT / "progenitors.png", facecolor="white", bbox_inches="tight"); plt.close(fig)
+
+
 if __name__ == "__main__":
-    family_tree(); comment_survival(); layer_atlas(); print("written to", OUT)
+    family_tree(); comment_survival(); layer_atlas(); layer_stages(); progenitors(); print("written to", OUT)
