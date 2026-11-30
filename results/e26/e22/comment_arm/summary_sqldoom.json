@@ -1,0 +1,95 @@
+{
+ "program": "sqldoom",
+ "class": "RW",
+ "functions": 542,
+ "eligible": 389,
+ "functions_with_lines": 187,
+ "banners": 3,
+ "stat_lines_unattached": 261,
+ "stat_blocks_file_level": 58,
+ "stat_headers": 74,
+ "stat_lines_on_ineligible": 27,
+ "leak_ref_docs": {
+  "name": 328,
+  "prose": 106
+ },
+ "primary": {
+  "ref_docs": 434,
+  "port_docs": 177,
+  "ambiguous": 0,
+  "rbh": 80,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "entrapment": {
+  "emitted": 0,
+  "quake_ref": 0
+ },
+ "unmasked": {
+  "ref_docs": 457,
+  "port_docs": 178,
+  "ambiguous": 0,
+  "rbh": 83,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 6,
+  "decoy_emitted_mean": 0.0
+ },
+ "strict": {
+  "ref_docs": 425,
+  "port_docs": 177,
+  "ambiguous": 0,
+  "rbh": 82,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 6,
+  "decoy_emitted_mean": 0.0
+ },
+ "codekept": {
+  "ref_docs": 435,
+  "port_docs": 177,
+  "ambiguous": 0,
+  "rbh": 79,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "fullgap": {
+  "ref_docs": 452,
+  "port_docs": 190,
+  "ambiguous": 0,
+  "rbh": 86,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ }
+}

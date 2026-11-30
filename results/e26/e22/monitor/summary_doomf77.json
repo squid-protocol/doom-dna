@@ -1,0 +1,113 @@
+{
+ "program": "doomf77",
+ "cls": "DS",
+ "B_observable": false,
+ "B_accepted": 0,
+ "B_cutoff": 0.0,
+ "elig_p": 144,
+ "T_observable": false,
+ "C_observable": false,
+ "C_cutoff": null,
+ "rewire_draws": 100,
+ "p_edges": 327,
+ "hyb": {
+  "anchor": {
+   "unanchored": 684,
+   "ok": 5
+  },
+  "kinds": {
+   "too_thin": 5
+  },
+  "states": {
+   "N": {
+    "kept": 5
+   },
+   "T": {
+    "unobservable": 5
+   },
+   "B": {
+    "unobservable": 5
+   },
+   "W": {
+    "unobservable": 5
+   },
+   "C": {
+    "unobservable": 5
+   },
+   "W_N": {
+    "unobservable": 5
+   }
+  },
+  "sources": {
+   "N": 5
+  },
+  "null": {
+   "real": {
+    "N": 1.0,
+    "T": null,
+    "C": null
+   },
+   "shuffled_mean": {
+    "N": 1.0,
+    "T": null,
+    "C": null
+   },
+   "harder": {
+    "N": 0.0,
+    "T": null,
+    "C": null
+   },
+   "n": 5
+  }
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 684,
+   "ok": 5
+  },
+  "kinds": {
+   "too_thin": 5
+  },
+  "states": {
+   "N": {
+    "kept": 5
+   },
+   "T": {
+    "unobservable": 5
+   },
+   "B": {
+    "unobservable": 5
+   },
+   "W": {
+    "unobservable": 5
+   },
+   "C": {
+    "unobservable": 5
+   },
+   "W_N": {
+    "unobservable": 5
+   }
+  },
+  "sources": {
+   "N": 5
+  },
+  "null": {
+   "real": {
+    "N": 1.0,
+    "T": null,
+    "C": null
+   },
+   "shuffled_mean": {
+    "N": 1.0,
+    "T": null,
+    "C": null
+   },
+   "harder": {
+    "N": 0.0,
+    "T": null,
+    "C": null
+   },
+   "n": 5
+  }
+ }
+}

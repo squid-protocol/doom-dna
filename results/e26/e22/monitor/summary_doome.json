@@ -1,0 +1,45 @@
+{
+ "program": "doome",
+ "cls": "LA",
+ "B_observable": false,
+ "B_accepted": 0,
+ "B_cutoff": 0.0,
+ "elig_p": 380,
+ "T_observable": false,
+ "C_observable": false,
+ "C_cutoff": null,
+ "rewire_draws": 100,
+ "p_edges": 1056,
+ "hyb": {
+  "anchor": {
+   "unanchored": 689
+  },
+  "kinds": {},
+  "states": {
+   "N": {},
+   "T": {},
+   "B": {},
+   "W": {},
+   "C": {},
+   "W_N": {}
+  },
+  "sources": {},
+  "null": {}
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 689
+  },
+  "kinds": {},
+  "states": {
+   "N": {},
+   "T": {},
+   "B": {},
+   "W": {},
+   "C": {},
+   "W_N": {}
+  },
+  "sources": {},
+  "null": {}
+ }
+}

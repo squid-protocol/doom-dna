@@ -1,0 +1,95 @@
+{
+ "program": "carddemo-cobol-ctrl",
+ "class": "DS",
+ "functions": 55,
+ "eligible": 37,
+ "functions_with_lines": 27,
+ "banners": 0,
+ "stat_blocks_boiler": 2,
+ "stat_headers": 17,
+ "stat_lines_unattached": 28,
+ "stat_lines_on_ineligible": 1,
+ "leak_ref_docs": {
+  "name": 273,
+  "prose": 162
+ },
+ "primary": {
+  "ref_docs": 435,
+  "port_docs": 8,
+  "ambiguous": 0,
+  "rbh": 7,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "entrapment": {
+  "emitted": 0,
+  "quake_ref": 0
+ },
+ "unmasked": {
+  "ref_docs": 457,
+  "port_docs": 16,
+  "ambiguous": 23,
+  "rbh": 6,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 6,
+  "decoy_emitted_mean": 0.0
+ },
+ "strict": {
+  "ref_docs": 427,
+  "port_docs": 8,
+  "ambiguous": 0,
+  "rbh": 6,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "codekept": {
+  "ref_docs": 436,
+  "port_docs": 8,
+  "ambiguous": 0,
+  "rbh": 7,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ },
+ "fullgap": {
+  "ref_docs": 453,
+  "port_docs": 8,
+  "ambiguous": 0,
+  "rbh": 7,
+  "cutoff": null,
+  "emitted": 0,
+  "sweep": {
+   "0.001": null,
+   "0.05": null,
+   "0.1": null
+  },
+  "single_doc_files": 5,
+  "decoy_emitted_mean": 0.0
+ }
+}

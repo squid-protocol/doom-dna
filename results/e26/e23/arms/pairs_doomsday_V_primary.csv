@@ -1,0 +1,6 @@
+ref_row,ref_name,port_row,port_name,port_file,cosine,shared,ref_size,port_size,margin_ref,margin_port,ratio
+343,A_VileTarget,23918,A_VileTarget,doomsday/libs/gamekit/libs/doom/src/p_enemy.c,1.0,3,3,3,0.695858,0.709882,0.9444444444444444
+333,A_TroopAttack,23914,A_TroopAttack,doomsday/libs/gamekit/libs/doom/src/p_enemy.c,1.0,6,6,6,0.061847,0.061847,0.9
+57,D_AddFile,23347,Z_StrDup,doomsday/libs/core/src/legacy/memoryzone.c,1.0,3,3,3,0.175233,0.355314,0.7692307692307693
+91,wipe_shittyColMajorXform,23370,NP_New,doomsday/libs/core/src/legacy/nodepile.c,0.807468,3,3,5,0.128893,0.326583,0.3333333333333333
+509,P_SpawnSpecials,17119,P_SpawnSectorSpecialThinkers,doomsday/libs/gamekit/libs/doom/src/p_spec.cpp,0.784892,6,10,8,0.059632,0.784892,0.4838709677419355

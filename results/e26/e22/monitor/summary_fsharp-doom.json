@@ -1,0 +1,79 @@
+{
+ "program": "fsharp-doom",
+ "cls": "DS",
+ "B_observable": false,
+ "B_accepted": 0,
+ "B_cutoff": 0.0,
+ "elig_p": 39,
+ "T_observable": false,
+ "C_observable": false,
+ "C_cutoff": null,
+ "rewire_draws": 100,
+ "p_edges": 18,
+ "hyb": {
+  "anchor": {
+   "unanchored": 682,
+   "ok": 7
+  },
+  "kinds": {
+   "too_thin": 7
+  },
+  "states": {
+   "N": {
+    "kept": 7
+   },
+   "T": {
+    "unobservable": 7
+   },
+   "B": {
+    "unobservable": 7
+   },
+   "W": {
+    "unobservable": 7
+   },
+   "C": {
+    "unobservable": 7
+   },
+   "W_N": {
+    "unobservable": 7
+   }
+  },
+  "sources": {
+   "N": 7
+  },
+  "null": {
+   "real": {
+    "N": 1.0,
+    "T": null,
+    "C": null
+   },
+   "shuffled_mean": {
+    "N": 0.8285714285714286,
+    "T": null,
+    "C": null
+   },
+   "harder": {
+    "N": 0.0,
+    "T": null,
+    "C": null
+   },
+   "n": 7
+  }
+ },
+ "e12": {
+  "anchor": {
+   "unanchored": 689
+  },
+  "kinds": {},
+  "states": {
+   "N": {},
+   "T": {},
+   "B": {},
+   "W": {},
+   "C": {},
+   "W_N": {}
+  },
+  "sources": {},
+  "null": {}
+ }
+}
